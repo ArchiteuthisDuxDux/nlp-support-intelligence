@@ -103,7 +103,7 @@
       summary.append(node("p", "Черновик составлен из дословных фрагментов источников. Релевантность цитат вопросу автоматически не подтверждена.", "info-note"));
       if (data.escalate_to_human) summary.append(node("span", "Нужна передача оператору", "badge warn"));
     }
-    if (result.error) summary.append(node("p", result.message, "reason"));
+    if (result.error) { const errorText = node("p", result.message, "reason"); errorText.dataset.localizeUi = "true"; summary.append(errorText); }
     $("analysis").append(summary);
     if (classification) {
       const model = block("ПРЕДСКАЗАНИЕ АНСАМБЛЯ");
@@ -178,7 +178,9 @@
     else { result.label = "Неизвестный результат API"; message = "Откройте JSON для проверки контракта ответа."; }
     header.append(node("span", result.label, "badge" + (result.error ? " error" : result.mode === "answer" ? " warn" : "")));
     header.append(node("span", result.seconds.toFixed(1) + " с", "metadata"));
-    card.append(header, node("p", message, "result-text"));
+    const responseText = node("p", message, "result-text");
+    if (result.error || result.mode === "retrieve") responseText.dataset.localizeUi = "true";
+    card.append(header, responseText);
     if (result.mode === "answer" && !result.error) card.append(node("div", {
       draft: "Не отправляйте клиенту без проверки источников и содержания.",
       out_of_scope: "Модель определила запрос как посторонний. Передача банковскому оператору не назначена.",
@@ -206,7 +208,7 @@
     const text = $("question").value.trim();
     if (state.busy) return;
     if (!text || text.length > 4000) {
-      $("question").setCustomValidity("Введите от 1 до 4000 символов, кроме пробелов.");
+      $("question").setCustomValidity(window.SupportI18n.translate("Введите от 1 до 4000 символов, кроме пробелов."));
       $("question").reportValidity(); return;
     }
     const mode = state.mode;

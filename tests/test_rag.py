@@ -107,6 +107,64 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(row["claims"][0]["quote"], DOC["content"])
         self.assertEqual(llm.complete.call_count, 2)
 
+    def test_missing_predicted_intent_cannot_borrow_fraud_guidance(self):
+        from unittest.mock import Mock
+        for text, intent, confidence, unrelated_intent in (
+                ("I made a cash withdrawal abroad and was charged an extra fee.",
+                 "cash_withdrawal_charge", .702, "cash_withdrawal_not_recognised"),
+                ("Why was I charged twice for the same card payment?",
+                 "transaction_charged_twice", .975, "card_payment_not_recognised")):
+            with self.subTest(intent=intent):
+                doc = {**DOC, "intent": unrelated_intent, "document_id": "kb." + unrelated_intent,
+                       "requires_human": True}
+                classification = {"intent": intent, "confidence": confidence}
+                llm = LocalLLM(model="fixture")
+                llm.complete = Mock(return_value={"route": "knowledge"})
+                classifier = Mock()
+                classifier.classify.return_value = classification
+                search = Mock()
+                search.search.return_value = {"documents": [doc], "kb_version": "fixture"}
+                row = RagPipeline(classifier, search, llm).answer(text)
+                self.assertEqual(row["status"], "unsupported")
+                self.assertEqual(row["classification"], classification)
+                self.assertEqual(row["claims"], [])
+                self.assertEqual(row["sources"], [])
+                self.assertIsNone(row["suggested_reply"])
+                self.assertFalse(row["escalate_to_human"])
+                llm.complete.assert_called_once()
+
+    def test_confident_knowledge_only_exposes_matching_intent_to_selector(self):
+        from unittest.mock import Mock
+        unrelated = {**DOC, "intent": "cash_withdrawal_not_recognised",
+                     "document_id": "kb.cash_withdrawal_not_recognised"}
+        llm = LocalLLM(model="fixture")
+        llm.complete = Mock(side_effect=[{"route": "knowledge"}, {
+            "action": "draft", "claims": [{"evidence_id": "e0"}],
+            "clarification": "", "reason": "Relevant source"}])
+        row = llm.generate("ATM retained card", {"intent": "card_swallowed", "confidence": .60}, [unrelated, DOC])
+        context = json.loads(llm.complete.call_args_list[1].args[0][1]["content"])
+        self.assertEqual([d["document_id"] for d in context["documents"]], [DOC["document_id"]])
+        self.assertEqual(row["claims"][0]["document_id"], DOC["document_id"])
+
+    def test_low_confidence_does_not_discard_a_retrieved_instruction(self):
+        from unittest.mock import Mock
+        llm = LocalLLM(model="fixture")
+        llm.complete = Mock(side_effect=[{"route": "knowledge"}, {
+            "action": "draft", "claims": [{"evidence_id": "e0"}],
+            "clarification": "", "reason": "Relevant source"}])
+        row = llm.generate("ATM retained card", {"intent": "another_intent", "confidence": .599}, [DOC])
+        self.assertEqual(row["action"], "draft")
+        self.assertEqual(row["claims"][0]["document_id"], DOC["document_id"])
+
+    def test_intent_gate_does_not_override_question_only_triage(self):
+        from unittest.mock import Mock
+        for route in ("out_of_scope", "clarify", "escalate"):
+            llm = LocalLLM(model="fixture")
+            llm.complete = Mock(return_value={"route": route})
+            row = llm.generate("fixture", {"intent": "missing", "confidence": .99}, [DOC])
+            self.assertEqual(row["action"], route)
+            llm.complete.assert_called_once()
+
 
 class PipelineTests(unittest.TestCase):
     def pipeline(self):

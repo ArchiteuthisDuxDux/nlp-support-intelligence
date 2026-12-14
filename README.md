@@ -4,7 +4,19 @@ A local banking-support service combining **77-class intent classification**, do
 retrieval, and operator-reviewed RAG drafts. It includes a web workspace, a FastAPI API,
 and a CUDA-enabled Mistral provider running in Docker Compose.
 
-**Scope:** English, independent requests; 10 unverified demonstration articles.
+| BANKING77 accuracy | Macro-F1 | Demo knowledge base | Latest authored regression |
+|---:|---:|---:|---:|
+| 92.53% | 92.50% | 77 articles | 17/17 cases |
+
+Classifier metrics and authored regression results measure different things; neither establishes RAG correctness. See [Verification](#verification).
+
+![RAG-assisted operator workspace](images/rag-answer.png)
+
+*Duplicate-payment request: intent prediction, extractive draft, and mandatory operator review.*
+
+**Scope:** English, independent requests; 77 unverified demonstration articles,
+one for each classifier intent. Coverage of an intent does not guarantee that every
+question about it is answerable; live rates, tariffs and account data are absent.
 Automatic sending, authenticated account access, and real banking operations are not implemented.
 
 ## Features
@@ -14,8 +26,11 @@ Automatic sending, authenticated account access, and real banking operations are
 - **Mistral Nemo Instruct 12B, Q3_K_M GGUF**, served by **llama.cpp / CUDA**.
 - Question-only triage separated from evidence selection: forced banking predictions
   are not treated as proof that an unrelated request is in scope.
+- After knowledge triage, predictions with confidence at least 0.60 restrict evidence
+  to the predicted intent; a missing matching retrieved article produces `unsupported`.
 - Constrained evidence-ID selection and server-side assembly of exact quotations.
   Provenance is checked; semantic relevance still needs human review.
+- Bilingual operator workspace (EN/RU), with a persistent language preference.
 - Typed responses, request IDs, stage timings, Prometheus-format metrics, bounded
   HTTP metric labels, and failure/recovery checks.
 
@@ -27,16 +42,102 @@ flowchart LR
     API --> C[MiniLM + CatBoost / DistilBERT]
     API --> R[Dense document retrieval]
     API --> T[Mistral: question-only triage]
-    T -->|knowledge| E[Mistral: select evidence IDs]
-    R -->|articles and fragment catalog| E
+    T -->|knowledge| G[Intent evidence gate]
+    C --> G
+    R --> G
+    G -->|eligible articles| E[Mistral: select evidence IDs]
+    G -->|no matching instruction| V
     T -->|other routes| V[Validation and API response]
     E --> V
     C -->|separate intent prediction| V
 ```
 
 The diagram shows data dependencies. In the current code, classification and retrieval
-run sequentially before LLM triage. The classifier does not filter retrieved articles.
-`/v1/answer` always invokes the LLM; a confidence-gated bypass is **not** implemented.
+run sequentially before LLM triage. For knowledge requests with classifier confidence
+at least 0.60, only retrieved articles matching the predicted intent reach evidence
+selection. With no match, the server abstains; below 0.60, all retrieved candidates
+remain eligible. The scores are uncalibrated. A confident classification error or a
+retrieval miss can therefore suppress a valid answer. This gate does not verify
+semantic relevance within an intent. `/v1/answer` always invokes question-only LLM
+triage; successful classification alone does not bypass the LLM or produce an answer.
+
+## Operator workspace
+
+The workspace supports three independent modes: RAG drafting, intent classification,
+and document retrieval. The interface defaults to English and can switch to Russian;
+only the language preference is saved in `localStorage`. Requests, model output,
+source quotations and raw JSON remain untranslated. The pipeline expects English input.
+
+### Intent classification
+
+![Standalone intent classification](images/classification.png)
+
+*Predicted banking intent, uncalibrated confidence and alternative classes, without retrieval or LLM generation.*
+
+### Hybrid retrieval
+
+![Hybrid RRF document retrieval](images/hybrid-retrieval.png)
+
+*Dense and BM25 rankings combined with RRF. The operator can inspect ranked documents, scores and full articles independently of classification and generation.*
+
+### Evidence inspection
+
+![RAG source inspection](images/evidence-sources.png)
+
+*The extractive draft is linked to its source document, version and exact quotation. Provenance checks do not establish semantic relevance or policy correctness.*
+
+### Decision transparency
+
+The analysis panel exposes routing decisions, review requirements, top-five classifier
+candidates, per-stage latency, request IDs, component versions and raw JSON.
+
+Example trace for `Why was I charged twice for the same card payment?`:
+
+| Decision | Value |
+|---|---|
+| Outcome | Extractive draft · review required |
+| Predicted intent | `transaction_charged_twice` |
+| Uncalibrated confidence | 98.2% |
+| Automatic sending | Disabled |
+| Classification / retrieval | 0.05 s / 0.01 s |
+| Generation / evidence validation | 5.70 s / 0.00 s (display precision) |
+| Total | 5.75 s |
+
+<details>
+<summary>Example classifier candidates and trace metadata</summary>
+
+| Candidate | Score |
+|---|---:|
+| `transaction_charged_twice` | 98.2% |
+| `card_payment_fee_charged` | 0.5% |
+| `extra_charge_on_statement` | 0.3% |
+| `direct_debit_payment_not_recognised` | 0.2% |
+| `card_payment_not_recognised` | 0.2% |
+
+| Component | Identifier |
+|---|---|
+| Request | `59c1fd1b-c56a-4bd1-8889-24514d49b769` |
+| Model | `support-mistral` |
+| Ensemble | `banking77-ensemble-7863656d8271ef43` |
+| Knowledge base | `demo-kb-8d5eec2a57ecb2d9` |
+| Prompt | `rag-routing-v8` |
+
+</details>
+
+This trace is from a separate demonstration run; screenshot timings may differ.
+It is not a latency benchmark. Confidence does not establish answer correctness.
+
+### Request routing examples
+
+| Customer request | Observed outcome |
+|---|---|
+| Why was I charged twice for the same card payment? | Extractive draft · review required |
+| I'm hungry | Out of scope |
+| What is the current balance of my account? | Bank staff required; no automatic handoff |
+
+Submit with Enter or the action button; Shift+Enter inserts a newline. The visible
+conversation is an in-memory journal of independent requests, **not multi-turn context**.
+Reloading or clearing it does not delete server or Docker logs.
 
 ## Quick start on the prepared workstation
 
@@ -57,6 +158,15 @@ python run_22_ui_start.py
 python run_24_service_acceptance.py
 python run_08_docker_stop.py
 ```
+
+### Knowledge base maintenance
+
+The editable knowledge source is `knowledge/articles.json`. Existing intent names,
+including `Refund_not_showing_up` and `reverted_card_payment?`, match the classifier
+labels exactly. After editing articles, run `run_12_kb_build.py`, then restart the
+stack with `run_22_ui_start.py` and run `run_24_service_acceptance.py`. The index
+has already been rebuilt for the 77-article version. Article metadata remains
+`demo_unverified`; none of these texts is an approved policy of a real bank.
 
 ### Prerequisites and artifacts
 
@@ -96,16 +206,23 @@ The llama.cpp image is resolved and retained by digest in a local manifest.
 | `GET /health/ready` | Component availability, not answer quality | Provider probe |
 | `GET /metrics` | Process-local metrics in Prometheus text format | No |
 
+<details>
+<summary>Interactive OpenAPI documentation (Swagger UI)</summary>
+
+![FastAPI Swagger UI](images/swagger.png)
+
+</details>
+
 Example for `/v1/answer`:
 
 ```json
-{"text":"The cash machine kept my card"}
+{"text":"Why was I charged twice for the same card payment?"}
 ```
 
 Example for `/v1/retrieve`:
 
 ```json
-{"text":"The cash machine kept my card","method":"dense","top_k":5}
+{"text":"How do I activate my new debit card?","method":"hybrid","top_k":5}
 ```
 
 `/v1/answer` calls the components internally; callers do not need to invoke the
@@ -128,21 +245,12 @@ Classifier `confidence`, retrieval `score`, and response correctness are differe
 quantities. A `fallback=true` flag does not invoke RAG when calling `/v1/classify`.
 A high intent confidence does not establish answerability.
 
-## Operator workspace
-
-Choose RAG drafting, classification, or retrieval. Enter an English request, submit
-with Enter or the button, and inspect the decision, sources, quotations, timings,
-and JSON. Shift+Enter inserts a newline.
-
-The visible conversation is an in-memory journal of independent requests, **not
-multi-turn context**. Reloading or clearing it does not delete server or Docker logs.
-
 ## Verification
 
 | Entry point | Scope |
 |---|---|
 | `run_23_ui_verify.py` | Real Docker delivery of UI assets and one RAG request; not browser automation |
-| `run_24_service_acceptance.py` | 15 authored cases, timings, confusion matrix, KB coverage, metrics, review CSV |
+| `run_24_service_acceptance.py` | Authored cases, timings, confusion matrix, KB coverage, metrics, review CSV |
 | `run_21_llm_docker_verify.py` | GPU offload, GGUF hash, read-only mount, RAG, ML/retrieval regression, recovery |
 | `run_core_checks.py` | Portable CPU/HTTP contracts without model weights or datasets |
 
@@ -160,7 +268,7 @@ CPU PyTorch separately and uses `requirements-inference.txt`.
 
 ### Saved evidence
 
-These are saved results, not fresh measurements from this documentation update.
+Results have different dates and scopes; intent metrics do not measure RAG correctness.
 
 - [Classifier report](reports/final_test_results.csv): ensemble accuracy **92.53%**,
   macro-F1 **92.50%** on the saved BANKING77 test evaluation. These measure intent
@@ -169,16 +277,26 @@ These are saved results, not fresh measurements from this documentation update.
   **15/15 authored cases**, zero technical errors, sequential p50 **1.532 s**,
   p95 **12.063 s**. The examples were used during tuning: this is not independent
   accuracy, production OOD recall, a load test, or an SLA.
+- [Intent-gate regression, 2026-12-14](reports/acceptance/20261214T152019Z/report.json):
+  **17/17 authored cases**, zero technical errors, including the reported withdrawal-fee
+  and duplicate-payment failures. In that ten-article version, both returned
+  `unsupported` without unrelated fraud guidance. The CPU contract suite passed **43 tests**.
+  These are development regressions, not an independent semantic benchmark.
+- [77-article regression, 2026-12-14](reports/acceptance/20261214T153045Z/report.json):
+  **17/17 authored cases**, zero missing classifier intents and zero technical errors.
+  The withdrawal-fee and duplicate-payment examples now produce drafts citing their
+  respective new articles. The portable CPU suite passed **44 tests**. This checks
+  selected scenarios, not answer quality across all 77 topics.
 - [Release validation](reports/checks/release_validation.json): 39 Linux contract
   tests; the local suite had 59 executed tests and 16 HTTP tests skipped in `study`
   and covered separately in Linux.
 - [Provider recovery](reports/checks/provider_recovery.json): unavailable LLM returns
   an error without a fabricated draft, classification remains available, readiness recovers.
 
-Semantic review remains pending in the [review sheet](reports/acceptance/20261211T161524Z/human_review.csv).
+Semantic review remains pending in the [review sheet](reports/acceptance/20261214T153045Z/human_review.csv).
 The GitHub Actions workflow is configured; a hosted CI run has not been verified.
-The latest visual browser recheck was not performed because localhost browser access
-was declined. Historical browser checks do not prove the latest UI rendering.
+The screenshots above document manually supplied UI examples; they do not establish
+a completed automated browser regression suite.
 
 ## Repository layout
 
@@ -192,6 +310,7 @@ models/                  Local trained artifacts (ignored)
 reports/                 Selected evidence and generated evaluation reports
 compose*.yaml            Bootstrap, ML, retrieval and provider profiles
 run_*.py                 VS Code-friendly launch and verification scripts
+images/                  Operator workspace and API screenshots
 docs/                    Architecture, operations, evaluation and interview guide
 .github/workflows/       CPU contract CI configuration
 ```

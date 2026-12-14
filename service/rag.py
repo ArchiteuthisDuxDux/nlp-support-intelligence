@@ -10,7 +10,8 @@ from threading import Lock
 from time import perf_counter
 from service.metrics import METRICS
 
-PROMPT_VERSION = "rag-routing-v7"
+PROMPT_VERSION = "rag-routing-v8"
+EVIDENCE_INTENT_THRESHOLD = 0.60
 ACTIONS = ("draft", "clarify", "out_of_scope", "unsupported", "escalate")
 SCHEMA = {
     "type": "object", "additionalProperties": False,
@@ -145,8 +146,6 @@ class LocalLLM:
             raise RagError("llm_invalid_response", 502) from error
 
     def generate(self, text, classification, documents):
-        # Closed-world BANKING77 scores and retrieved documents must not bias
-        # domain/capability triage. The ensemble is returned separately to operators.
         routes = ("knowledge", "clarify", "out_of_scope", "escalate")
         triage_schema = {"type": "object", "additionalProperties": False,
                          "properties": {"route": {"type": "string", "enum": list(routes)}},
@@ -164,6 +163,13 @@ class LocalLLM:
                     "reason": {"out_of_scope": "The request is unrelated to banking support.",
                                "clarify": "The question does not identify a specific banking problem.",
                                "escalate": "Private account access or a banking operation requires bank staff."}[action]}
+        if classification.get("confidence", 0) >= EVIDENCE_INTENT_THRESHOLD:
+            intent = classification["intent"]
+            documents = [doc for doc in documents if doc["intent"] == intent]
+            if not documents:
+                return {"action": "unsupported", "claims": [], "clarification": "",
+                        "reason": "No retrieved instruction matches the classifier's predicted intent "
+                                  + intent + ". Related topics cannot substitute for missing guidance."}
         catalog = build_evidence_catalog(documents)
         if not catalog:
             raise RagError("knowledge_empty")
@@ -269,7 +275,8 @@ class RagPipeline:
                 "classification": classification, "kb_version": retrieved["kb_version"],
                 "retrieved_document_ids": [d["document_id"] for d in documents],
                 "llm_model": self.llm.model, "prompt_version": PROMPT_VERSION,
-                "prompt_sha256": hashlib.sha256((TRIAGE_SYSTEM + SYSTEM + "isolated_triage_catalog_v1" + json.dumps(SCHEMA, sort_keys=True)).encode()).hexdigest(),
+                "prompt_sha256": hashlib.sha256((TRIAGE_SYSTEM + SYSTEM + "intent_evidence_gate_v1:"
+                    + str(EVIDENCE_INTENT_THRESHOLD) + json.dumps(SCHEMA, sort_keys=True)).encode()).hexdigest(),
                 "requires_human_review": True, "auto_response_allowed": False,
                 "escalate_to_human": value["action"] == "escalate" or any(d["requires_human"] for d in sources),
                 "draft_mode": "extractive", "evidence_validation": "catalog_ids_resolved_to_source_quotes",
