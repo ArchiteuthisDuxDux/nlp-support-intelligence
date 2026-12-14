@@ -70,5 +70,5 @@ node_modules/
 Thumbs.db
 Desktop.ini
 
-# Keep source knowledge, tests, CI, label metadata, and curated evidence reports.
-# This does not redact reports or untrack previously committed files.
+# Folders
+docs/
