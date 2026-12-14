@@ -35,10 +35,6 @@ CATBOOST_WEIGHT = 0.80
 TRANSFORMER_WEIGHT = 0.20
 
 
-# =========================
-# Test data
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 test_texts = list(dataset["test"]["text"])
@@ -46,11 +42,6 @@ test_texts = list(dataset["test"]["text"])
 test_labels = np.array(
     dataset["test"]["label"]
 )
-
-
-# =========================
-# CatBoost
-# =========================
 
 X_test = np.load(
     TEST_EMBEDDINGS_PATH
@@ -66,10 +57,6 @@ cat_probs = catboost.predict_proba(
     X_test
 )
 
-
-# =========================
-# Transformer
-# =========================
 
 device = torch.device(
     "cuda"
@@ -142,11 +129,6 @@ transformer_probs = np.concatenate(
     axis=0,
 )
 
-
-# =========================
-# Ensemble
-# =========================
-
 ensemble_probs = (
     CATBOOST_WEIGHT * cat_probs
     + TRANSFORMER_WEIGHT * transformer_probs
@@ -161,11 +143,6 @@ confidence = np.max(
     ensemble_probs,
     axis=1,
 )
-
-
-# =========================
-# Fallback policy
-# =========================
 
 accepted = confidence >= THRESHOLD
 

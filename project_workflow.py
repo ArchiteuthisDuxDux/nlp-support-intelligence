@@ -89,7 +89,6 @@ def _check(settings, directory):
     _write(directory / "environment.json", report)
     for model in caches:
         print("CACHE OK:", model["model_id"], model["weight_bytes"], "bytes", flush=True)
-    # unittest.main exits with the appropriate status; no model downloads in tests.
     _run("run_tests.py", [], directory)
     _run("src/predict_intent.py", [], directory)
 
@@ -156,7 +155,6 @@ def _compare(settings, directory):
 
 
 def run_stage(stage):
-    # Windows consoles can default to cp1251; model progress bars contain Unicode.
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="replace")

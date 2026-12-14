@@ -37,11 +37,6 @@ device = torch.device(
 
 print("Device:", device)
 
-
-# =========================
-# Load full train dataset
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 train_texts = list(dataset["train"]["text"])
@@ -64,11 +59,6 @@ if selection_path.exists():
 else:
     print("No selected best epoch metadata; using the legacy 5 epochs.")
 
-
-
-# =========================
-# Tokenizer
-# =========================
 
 tokenizer = AutoTokenizer.from_pretrained(
     MODEL_NAME
@@ -95,11 +85,6 @@ train_loader = DataLoader(
     shuffle=True,
 )
 
-
-# =========================
-# Model
-# =========================
-
 model = AutoModelForSequenceClassification.from_pretrained(
     MODEL_NAME,
     num_labels=NUM_LABELS,
@@ -114,11 +99,6 @@ optimizer = AdamW(
     model.parameters(),
     lr=LEARNING_RATE,
 )
-
-
-# =========================
-# Train on ALL training data
-# =========================
 
 for epoch in range(EPOCHS):
 
@@ -159,10 +139,6 @@ for epoch in range(EPOCHS):
                 f"- loss: {avg_loss:.4f}"
             )
 
-
-# =========================
-# Save final model
-# =========================
 
 model.save_pretrained(
     MODEL_DIR

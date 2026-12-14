@@ -14,11 +14,6 @@ CENTROIDS_PATH = (
     ROOT / "data" / "knowledge_base_centroids.npy"
 )
 
-
-# =========================
-# Load dataset
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 train_labels = np.array(
@@ -31,11 +26,6 @@ label_names = (
     .names
 )
 
-
-# =========================
-# Load train embeddings
-# =========================
-
 train_embeddings = np.load(
     TRAIN_EMBEDDINGS_PATH
 )
@@ -44,11 +34,6 @@ print(
     "Train embeddings:",
     train_embeddings.shape,
 )
-
-
-# =========================
-# Build intent centroids
-# =========================
 
 centroids = []
 
@@ -65,7 +50,6 @@ for label_id in range(len(label_names)):
         axis=0
     )
 
-    # Normalize centroid
     centroid = centroid / np.linalg.norm(
         centroid
     )
@@ -78,11 +62,6 @@ for label_id in range(len(label_names)):
 centroids = np.stack(
     centroids
 )
-
-
-# =========================
-# Save
-# =========================
 
 np.save(
     CENTROIDS_PATH,

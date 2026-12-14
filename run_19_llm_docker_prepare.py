@@ -50,7 +50,6 @@ def prepare():
     prepare_classifier()
     docker = preflight()
     previous = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
-    # Keep the first resolved digest across later runs; do not silently update runtime.
     image = previous.get("image_digest") if previous.get("image_tag") == config["image"] else config["image"]
     inspect = subprocess.run([docker, "image", "inspect", image], capture_output=True, text=True)
     if inspect.returncode:

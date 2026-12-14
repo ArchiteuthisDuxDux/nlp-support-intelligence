@@ -9,7 +9,6 @@ from run_05_docker_check import ROOT, preflight
 def prepare():
     home = Path(os.environ.get("HF_HOME", str(Path.home() / ".cache/huggingface")))
     hub = Path(os.environ.get("HF_HUB_CACHE", str(home / "hub")))
-    # Normalize filesystem paths, never copy or download the HF cache.
     hub = hub.expanduser().resolve()
     minilm = hub / "models--sentence-transformers--all-MiniLM-L6-v2"
     if not minilm.is_dir():

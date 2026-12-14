@@ -4,11 +4,6 @@ import numpy as np
 from datasets import load_dataset
 from rank_bm25 import BM25Okapi
 
-
-# =========================
-# Load dataset
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 train_texts = list(dataset["train"]["text"])
@@ -21,11 +16,6 @@ train_labels = np.array(
 test_labels = np.array(
     dataset["test"]["label"]
 )
-
-
-# =========================
-# Simple tokenizer
-# =========================
 
 def tokenize(text):
     return re.findall(
@@ -44,19 +34,9 @@ tokenized_test = [
     for text in test_texts
 ]
 
-
-# =========================
-# Build BM25 index
-# =========================
-
 bm25 = BM25Okapi(
     tokenized_train
 )
-
-
-# =========================
-# Retrieval metrics
-# =========================
 
 ks = [1, 3, 5]
 
@@ -107,11 +87,6 @@ for i, query_tokens in enumerate(tokenized_test):
 
     else:
         reciprocal_ranks.append(0.0)
-
-
-# =========================
-# Results
-# =========================
 
 print("\nBM25 retrieval results")
 

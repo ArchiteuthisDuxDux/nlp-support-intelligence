@@ -19,11 +19,6 @@ MODEL_PATH = (
     ROOT / "models" / "catboost_minilm_best.cbm"
 )
 
-
-# =========================
-# Load data
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 X_embeddings = np.load(EMBEDDINGS_PATH)
@@ -31,10 +26,6 @@ y = list(dataset["train"]["label"])
 
 label_names = dataset["train"].features["label"].names
 
-
-# =========================
-# Same validation split
-# =========================
 
 _, X_val, _, y_val = train_test_split(
     X_embeddings,
@@ -44,30 +35,15 @@ _, X_val, _, y_val = train_test_split(
     stratify=y,
 )
 
-
-# =========================
-# Load model
-# =========================
-
 model = CatBoostClassifier()
 
 model.load_model(MODEL_PATH)
-
-
-# =========================
-# Prediction
-# =========================
 
 y_pred = (
     model.predict(X_val)
     .reshape(-1)
     .astype(int)
 )
-
-
-# =========================
-# Classification report
-# =========================
 
 report = classification_report(
     y_val,

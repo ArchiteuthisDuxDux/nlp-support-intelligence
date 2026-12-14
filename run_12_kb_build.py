@@ -23,7 +23,7 @@ def build():
         ids.add(doc["document_id"])
         if doc["status"] != "demo_unverified" or doc["approved_for_auto_response"]:
             raise ValueError("This pilot contains only unverified demo documents")
-    # One short article is one passage; no arbitrary character cuts.
+        
     texts = [d["title"] + "\n" + d["content"] for d in documents]
     encoder = get_embedding_model()
     for text in texts:

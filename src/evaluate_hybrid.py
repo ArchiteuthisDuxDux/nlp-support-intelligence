@@ -18,11 +18,6 @@ TEST_EMBEDDINGS_PATH = (
     ROOT / "data" / "banking77_test_minilm.npy"
 )
 
-
-# =========================
-# Load dataset
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 train_texts = list(dataset["train"]["text"])
@@ -35,11 +30,6 @@ train_labels = np.array(
 test_labels = np.array(
     dataset["test"]["label"]
 )
-
-
-# =========================
-# Tokenizer for BM25
-# =========================
 
 def tokenize(text):
     return re.findall(
@@ -58,19 +48,9 @@ tokenized_test = [
     for text in test_texts
 ]
 
-
-# =========================
-# BM25
-# =========================
-
 bm25 = BM25Okapi(
     tokenized_train
 )
-
-
-# =========================
-# Dense embeddings
-# =========================
 
 train_embeddings = np.load(
     TRAIN_EMBEDDINGS_PATH
@@ -84,11 +64,6 @@ dense_similarities = cosine_similarity(
     test_embeddings,
     train_embeddings,
 )
-
-
-# =========================
-# RRF parameters
-# =========================
 
 RRF_K = 60
 
@@ -105,26 +80,14 @@ hits = {
 reciprocal_ranks = []
 
 
-# =========================
-# Retrieval loop
-# =========================
 
 for i in range(len(test_texts)):
-
-    # -------------------------
-    # Dense ranking
-    # -------------------------
 
     dense_scores = dense_similarities[i]
 
     dense_indices = np.argsort(
         dense_scores
     )[::-1][:TOP_CANDIDATES]
-
-
-    # -------------------------
-    # BM25 ranking
-    # -------------------------
 
     bm25_scores = bm25.get_scores(
         tokenized_test[i]
@@ -133,11 +96,6 @@ for i in range(len(test_texts)):
     bm25_indices = np.argsort(
         bm25_scores
     )[::-1][:TOP_CANDIDATES]
-
-
-    # -------------------------
-    # Reciprocal Rank Fusion
-    # -------------------------
 
     fused_scores = {}
 
@@ -177,20 +135,11 @@ for i in range(len(test_texts)):
 
     true_label = test_labels[i]
 
-
-    # -------------------------
-    # Recall@K
-    # -------------------------
-
     for k in ks:
 
         if true_label in ranked_labels[:k]:
             hits[k] += 1
 
-
-    # -------------------------
-    # MRR
-    # -------------------------
 
     correct_positions = np.where(
         ranked_labels == true_label
@@ -209,10 +158,6 @@ for i in range(len(test_texts)):
     else:
         reciprocal_ranks.append(0.0)
 
-
-# =========================
-# Results
-# =========================
 
 print("\nHybrid RRF retrieval results")
 

@@ -15,11 +15,6 @@ TEST_EMBEDDINGS_PATH = (
     ROOT / "data" / "banking77_test_minilm.npy"
 )
 
-
-# =========================
-# Load data
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 test_labels = np.array(
@@ -37,11 +32,6 @@ test_embeddings = np.load(
 print("Centroids:", centroids.shape)
 print("Test embeddings:", test_embeddings.shape)
 
-
-# =========================
-# Similarity
-# =========================
-
 similarities = cosine_similarity(
     test_embeddings,
     centroids,
@@ -51,11 +41,6 @@ print(
     "Similarity matrix:",
     similarities.shape,
 )
-
-
-# =========================
-# Metrics
-# =========================
 
 ks = [1, 3, 5]
 
@@ -92,10 +77,6 @@ for i in range(len(test_labels)):
     else:
         reciprocal_ranks.append(0.0)
 
-
-# =========================
-# Results
-# =========================
 
 print("\nCentroid retrieval results")
 

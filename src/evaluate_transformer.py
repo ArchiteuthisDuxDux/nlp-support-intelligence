@@ -26,7 +26,6 @@ device = torch.device(
 print("Device:", device)
 
 
-# Load dataset
 dataset = load_dataset("PolyAI/banking77")
 
 texts = dataset["train"]["text"]
@@ -35,7 +34,6 @@ labels = list(dataset["train"]["label"])
 label_names = dataset["train"].features["label"].names
 
 
-# Same split as training
 _, val_texts, _, val_labels = train_test_split(
     texts,
     labels,
@@ -44,8 +42,6 @@ _, val_texts, _, val_labels = train_test_split(
     stratify=labels,
 )
 
-
-# Load tokenizer/model
 tokenizer = AutoTokenizer.from_pretrained(MODEL_DIR)
 
 model = AutoModelForSequenceClassification.from_pretrained(
@@ -56,7 +52,6 @@ model.to(device)
 model.eval()
 
 
-# Tokenize validation
 val_tokens = tokenizer(
     val_texts,
     truncation=True,
@@ -76,8 +71,6 @@ val_loader = DataLoader(
     shuffle=False,
 )
 
-
-# Predict
 all_preds = []
 all_labels = []
 
@@ -106,8 +99,6 @@ with torch.no_grad():
             labels_batch
         )
 
-
-# Classification report
 report = classification_report(
     all_labels,
     all_preds,

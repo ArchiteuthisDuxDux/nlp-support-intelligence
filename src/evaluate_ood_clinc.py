@@ -15,7 +15,6 @@ OOS_ID = intent_names.index("oos")
 print("OOS class id:", OOS_ID)
 
 
-# Берём только реальные out-of-scope примеры
 oos_samples = [
     row["text"]
     for row in dataset["test"]

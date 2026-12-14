@@ -20,20 +20,10 @@ TEST_EMBEDDINGS_PATH = ROOT / "data" / "banking77_test_minilm.npy"
 
 REPORT_PATH = ROOT / "reports" / "confidence_analysis.csv"
 
-
-# =========================
-# Load test data
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 test_texts = list(dataset["test"]["text"])
 test_labels = np.array(dataset["test"]["label"])
-
-
-# =========================
-# CatBoost probabilities
-# =========================
 
 X_test = np.load(TEST_EMBEDDINGS_PATH)
 
@@ -41,11 +31,6 @@ catboost = CatBoostClassifier()
 catboost.load_model(CATBOOST_MODEL_PATH)
 
 cat_probs = catboost.predict_proba(X_test)
-
-
-# =========================
-# Transformer probabilities
-# =========================
 
 device = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
@@ -112,11 +97,6 @@ transformer_probs = np.concatenate(
     axis=0,
 )
 
-
-# =========================
-# Ensemble
-# =========================
-
 ensemble_probs = (
     0.8 * cat_probs
     + 0.2 * transformer_probs
@@ -133,11 +113,6 @@ confidence = np.max(
 )
 
 correct = predictions == test_labels
-
-
-# =========================
-# Analysis table
-# =========================
 
 df = pd.DataFrame({
     "text": test_texts,

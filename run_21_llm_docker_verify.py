@@ -24,8 +24,6 @@ def verify():
     assert llm["Image"] == manifest["image_id"]
     mounts = [m for m in llm["Mounts"] if m["Destination"] == "/models/mistral.gguf"]
     assert len(mounts) == 1 and not mounts[0]["RW"] and mounts[0]["Type"] == "bind", mounts
-    # Docker Desktop may represent the source as /run/desktop/mnt/host/c/...;
-    # compare the content hash inside the container below, not path spelling.
     assert not any(llm["NetworkSettings"]["Ports"].values()), "LLM port must not be published"
     assert any("gpu" in caps for req in llm["HostConfig"]["DeviceRequests"] for caps in req["Capabilities"])
     assert "LLM_BASE_URL=http://llm:8080/v1" in api["Config"]["Env"]
@@ -54,7 +52,6 @@ def verify():
         failure = {"health_status": status, "answer_status": answer_status, "answer": answer,
                    "classifier_intent": classification["intent"]}
     finally:
-        # Always restore the provider, even if a fault assertion failed.
         print("Restoring LLM; waiting for model readiness...", flush=True)
         compose("start", "llm")
         deadline = time.monotonic() + 180

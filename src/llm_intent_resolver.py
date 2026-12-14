@@ -172,7 +172,7 @@ def resolve_intent_with_llm(query: str, top_k: int = 5, *,
                 if not math.isfinite(score) or not 0 <= score <= 1:
                     raise ValueError("Candidate scores must lie between 0 and 1.")
                 scores[intent] = score
-    # Index errors propagate: never silently replace a missing clean index.
+
     retrieved = retrieve_context(
         query, top_k, scope=retrieval_scope, candidate_intents=candidate_intents,
     )

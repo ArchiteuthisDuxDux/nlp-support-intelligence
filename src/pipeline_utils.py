@@ -6,7 +6,6 @@ from pathlib import Path
 
 from runtime_config import configure_runtime
 
-# Inference/build entry points import this module before heavy dependencies.
 configure_runtime()
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,7 +26,6 @@ def validate_top_k(top_k):
 
 
 def load_label_names():
-    # Keep the exact original ordering, capitalization and question marks.
     with (ROOT / "data" / "dataset_infos.json").open(encoding="utf-8") as handle:
         info = json.load(handle)
     names = info["default"]["features"]["label"]["names"]

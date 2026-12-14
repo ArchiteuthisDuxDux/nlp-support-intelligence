@@ -32,11 +32,6 @@ REPORT_PATH = (
     ROOT / "reports" / "model_comparison.csv"
 )
 
-
-# =========================
-# Dataset
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 texts = dataset["train"]["text"]
@@ -44,10 +39,6 @@ labels = list(dataset["train"]["label"])
 
 label_names = dataset["train"].features["label"].names
 
-
-# =========================
-# Same validation split
-# =========================
 
 indices = np.arange(len(labels))
 
@@ -60,11 +51,6 @@ _, val_indices = train_test_split(
 
 val_labels = np.array(labels)[val_indices]
 val_texts = [texts[i] for i in val_indices]
-
-
-# =========================
-# CatBoost
-# =========================
 
 X_embeddings = np.load(EMBEDDINGS_PATH)
 
@@ -87,10 +73,6 @@ cat_report = classification_report(
     zero_division=0,
 )
 
-
-# =========================
-# Transformer
-# =========================
 
 device = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
@@ -158,11 +140,6 @@ transformer_report = classification_report(
     output_dict=True,
     zero_division=0,
 )
-
-
-# =========================
-# Compare per class
-# =========================
 
 rows = []
 

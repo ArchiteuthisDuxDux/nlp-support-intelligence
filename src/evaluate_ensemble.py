@@ -12,11 +12,6 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
 from transformer_dataset import Banking77Dataset
 
-
-# =========================
-# Paths
-# =========================
-
 ROOT = Path(__file__).resolve().parents[1]
 
 CATBOOST_MODEL_PATH = (
@@ -31,22 +26,12 @@ EMBEDDINGS_PATH = (
     ROOT / "data" / "banking77_train_minilm.npy"
 )
 
-
-# =========================
-# Load dataset
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 texts = dataset["train"]["text"]
 labels = np.array(dataset["train"]["label"])
 
 indices = np.arange(len(labels))
-
-
-# =========================
-# Same validation split
-# =========================
 
 _, val_indices = train_test_split(
     indices,
@@ -63,11 +48,6 @@ val_texts = [
 ]
 
 print("Validation samples:", len(val_labels))
-
-
-# =========================
-# CatBoost probabilities
-# =========================
 
 X_embeddings = np.load(
     EMBEDDINGS_PATH
@@ -90,11 +70,6 @@ print(
     cat_probs.shape
 )
 
-
-# =========================
-# Transformer
-# =========================
-
 device = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
 )
@@ -115,11 +90,6 @@ transformer = (
 transformer.to(device)
 transformer.eval()
 
-
-# =========================
-# Tokenize validation
-# =========================
-
 val_tokens = tokenizer(
     val_texts,
     truncation=True,
@@ -138,11 +108,6 @@ val_loader = DataLoader(
     batch_size=32,
     shuffle=False,
 )
-
-
-# =========================
-# Transformer probabilities
-# =========================
 
 transformer_probs = []
 
@@ -181,19 +146,10 @@ print(
     transformer_probs.shape
 )
 
-
-# =========================
-# Sanity checks
-# =========================
-
 assert cat_probs.shape == transformer_probs.shape
 assert cat_probs.shape[0] == len(val_labels)
 assert cat_probs.shape[1] == 77
 
-
-# =========================
-# Ensemble weight search
-# =========================
 
 weights = [0.0, 0.15, 0.20, 0.25, 0.30, 0.35, 0.50, 0.65, 0.80, 1.0]
 
@@ -254,10 +210,6 @@ for transformer_weight in weights:
     )
 
 
-# =========================
-# Best ensemble
-# =========================
-
 best_result = max(
     results,
     key=lambda x: x["macro_f1"],
@@ -292,7 +244,6 @@ print(
     f"{best_result['weighted_f1']:.4f}"
 )
 
-# Keep the CatBoost grid and ensemble results in separate, rectangular tables.
 import pandas as pd
 REPORTS_DIR = ROOT / "reports"
 REPORTS_DIR.mkdir(exist_ok=True)

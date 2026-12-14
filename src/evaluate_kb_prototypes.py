@@ -20,11 +20,6 @@ TEST_EMBEDDINGS_PATH = (
     ROOT / "data" / "banking77_test_minilm.npy"
 )
 
-
-# =========================
-# Load data
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 test_labels = np.array(
@@ -54,11 +49,6 @@ print("Prototypes:", prototypes.shape)
 print("Prototype labels:", prototype_labels.shape)
 print("Test embeddings:", test_embeddings.shape)
 
-
-# =========================
-# Query -> prototype similarity
-# =========================
-
 prototype_similarities = cosine_similarity(
     test_embeddings,
     prototypes,
@@ -68,11 +58,6 @@ print(
     "Prototype similarity matrix:",
     prototype_similarities.shape,
 )
-
-
-# =========================
-# Aggregate prototypes -> intents
-# =========================
 
 num_intents = len(label_names)
 
@@ -89,7 +74,6 @@ for label_id in range(num_intents):
 
     mask = prototype_labels == label_id
 
-    # Best matching prototype of this intent
     intent_similarities[:, label_id] = (
         prototype_similarities[:, mask]
         .max(axis=1)
@@ -100,11 +84,6 @@ print(
     "Intent similarity matrix:",
     intent_similarities.shape,
 )
-
-
-# =========================
-# Retrieval metrics
-# =========================
 
 ks = [1, 3, 5]
 
@@ -146,10 +125,6 @@ for i in range(len(test_labels)):
     else:
         reciprocal_ranks.append(0.0)
 
-
-# =========================
-# Results
-# =========================
 
 print("\nPrototype retrieval results")
 

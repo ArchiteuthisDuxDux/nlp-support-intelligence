@@ -25,11 +25,6 @@ RERANKER_NAME = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 RRF_K = 60
 TOP_RETRIEVAL = 10
 
-
-# =========================
-# Load dataset
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 train_texts = list(dataset["train"]["text"])
@@ -42,11 +37,6 @@ train_labels = np.array(
 test_labels = np.array(
     dataset["test"]["label"]
 )
-
-
-# =========================
-# BM25 tokenizer
-# =========================
 
 def tokenize(text):
     return re.findall(
@@ -65,19 +55,9 @@ tokenized_test = [
     for text in test_texts
 ]
 
-
-# =========================
-# BM25
-# =========================
-
 bm25 = BM25Okapi(
     tokenized_train
 )
-
-
-# =========================
-# Dense retrieval
-# =========================
 
 train_embeddings = np.load(
     TRAIN_EMBEDDINGS_PATH
@@ -92,19 +72,9 @@ dense_similarities = cosine_similarity(
     train_embeddings,
 )
 
-
-# =========================
-# CrossEncoder
-# =========================
-
 reranker = CrossEncoder(
     RERANKER_NAME
 )
-
-
-# =========================
-# Metrics
-# =========================
 
 top1_hits = 0
 top3_hits = 0
@@ -112,27 +82,12 @@ top5_hits = 0
 
 reciprocal_ranks = []
 
-
-# =========================
-# Main loop
-# =========================
-
 for i, query in enumerate(test_texts):
-
-    # -------------------------
-    # Dense candidates
-    # -------------------------
-
     dense_scores = dense_similarities[i]
 
     dense_indices = np.argsort(
         dense_scores
     )[::-1][:100]
-
-
-    # -------------------------
-    # BM25 candidates
-    # -------------------------
 
     bm25_scores = bm25.get_scores(
         tokenized_test[i]
@@ -141,11 +96,6 @@ for i, query in enumerate(test_texts):
     bm25_indices = np.argsort(
         bm25_scores
     )[::-1][:100]
-
-
-    # -------------------------
-    # RRF
-    # -------------------------
 
     fused_scores = {}
 
@@ -174,11 +124,6 @@ for i, query in enumerate(test_texts):
         reverse=True,
     )[:TOP_RETRIEVAL]
 
-
-    # -------------------------
-    # CrossEncoder reranking
-    # -------------------------
-
     pairs = [
         [
             query,
@@ -205,11 +150,6 @@ for i, query in enumerate(test_texts):
     ]
 
     true_label = test_labels[i]
-
-
-    # -------------------------
-    # Metrics
-    # -------------------------
 
     if true_label in ranked_labels[:1]:
         top1_hits += 1
@@ -238,11 +178,6 @@ for i, query in enumerate(test_texts):
         print(
             f"Processed {i + 1}/{len(test_texts)}"
         )
-
-
-# =========================
-# Final results
-# =========================
 
 n = len(test_texts)
 

@@ -15,11 +15,6 @@ TEST_EMBEDDINGS_PATH = (
     ROOT / "data" / "banking77_test_minilm.npy"
 )
 
-
-# =========================
-# Load dataset
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 train_labels = np.array(
@@ -29,11 +24,6 @@ train_labels = np.array(
 test_labels = np.array(
     dataset["test"]["label"]
 )
-
-
-# =========================
-# Load embeddings
-# =========================
 
 train_embeddings = np.load(
     TRAIN_EMBEDDINGS_PATH
@@ -46,22 +36,12 @@ test_embeddings = np.load(
 print("Train:", train_embeddings.shape)
 print("Test:", test_embeddings.shape)
 
-
-# =========================
-# Cosine similarity
-# =========================
-
 similarities = cosine_similarity(
     test_embeddings,
     train_embeddings,
 )
 
 print("Similarity matrix:", similarities.shape)
-
-
-# =========================
-# Retrieval metrics
-# =========================
 
 ks = [1, 3, 5]
 
@@ -87,15 +67,11 @@ for i in range(len(test_labels)):
 
     true_label = test_labels[i]
 
-
-    # Recall@K / Hit@K
     for k in ks:
 
         if true_label in ranked_labels[:k]:
             hits[k] += 1
 
-
-    # Reciprocal rank
     correct_positions = np.where(
         ranked_labels == true_label
     )[0]
@@ -112,11 +88,6 @@ for i in range(len(test_labels)):
 
     else:
         reciprocal_ranks.append(0.0)
-
-
-# =========================
-# Print results
-# =========================
 
 print("\nRetrieval results")
 

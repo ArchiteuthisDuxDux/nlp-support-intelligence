@@ -31,22 +31,12 @@ REPORT_PATH = (
     ROOT / "reports" / "confidence_validation.csv"
 )
 
-
-# =========================
-# Load train dataset
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 texts = list(dataset["train"]["text"])
 labels = np.array(dataset["train"]["label"])
 
 indices = np.arange(len(labels))
-
-
-# =========================
-# Recreate the same validation split
-# =========================
 
 _, val_indices = train_test_split(
     indices,
@@ -64,10 +54,6 @@ val_texts = [
 
 print("Validation samples:", len(val_labels))
 
-
-# =========================
-# CatBoost probabilities
-# =========================
 
 X_embeddings = np.load(
     EMBEDDINGS_PATH
@@ -90,11 +76,6 @@ print(
     "CatBoost probabilities:",
     cat_probs.shape
 )
-
-
-# =========================
-# Transformer probabilities
-# =========================
 
 device = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
@@ -175,11 +156,6 @@ print(
     transformer_probs.shape
 )
 
-
-# =========================
-# Ensemble
-# =========================
-
 CATBOOST_WEIGHT = 0.80
 TRANSFORMER_WEIGHT = 0.20
 
@@ -200,11 +176,6 @@ confidence = np.max(
 
 correct = predictions == val_labels
 
-
-# =========================
-# Basic confidence statistics
-# =========================
-
 print("\nMean confidence overall:")
 print(confidence.mean())
 
@@ -217,11 +188,6 @@ print("\nMean confidence when wrong:")
 print(
     confidence[~correct].mean()
 )
-
-
-# =========================
-# Threshold analysis
-# =========================
 
 thresholds = [
     0.40,
@@ -273,11 +239,6 @@ for threshold in thresholds:
         f"accepted={accepted_count} | "
         f"rejected={rejected_count}"
     )
-
-
-# =========================
-# Save results
-# =========================
 
 results = pd.DataFrame(rows)
 

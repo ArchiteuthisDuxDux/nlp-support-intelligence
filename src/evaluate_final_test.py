@@ -31,22 +31,12 @@ RESULTS_PATH = (
     ROOT / "reports" / "final_test_results.csv"
 )
 
-
-# =========================
-# Load untouched test set
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 test_texts = list(dataset["test"]["text"])
 test_labels = np.array(dataset["test"]["label"])
 
 print("Test samples:", len(test_texts))
-
-
-# =========================
-# CatBoost
-# =========================
 
 X_test = np.load(TEST_EMBEDDINGS_PATH)
 
@@ -78,11 +68,6 @@ cat_weighted_f1 = f1_score(
     cat_preds,
     average="weighted",
 )
-
-
-# =========================
-# Transformer
-# =========================
 
 device = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
@@ -175,11 +160,6 @@ transformer_weighted_f1 = f1_score(
     average="weighted",
 )
 
-
-# =========================
-# Ensemble
-# =========================
-
 CATBOOST_WEIGHT = 0.80
 TRANSFORMER_WEIGHT = 0.20
 
@@ -210,11 +190,6 @@ ensemble_weighted_f1 = f1_score(
     ensemble_preds,
     average="weighted",
 )
-
-
-# =========================
-# Results
-# =========================
 
 results = pd.DataFrame([
     {

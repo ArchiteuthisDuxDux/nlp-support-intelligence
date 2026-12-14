@@ -47,7 +47,6 @@ def main(argv=None):
     if train.features["label"].names != names:
         raise ValueError("Dataset label order changed.")
     fit_indices, val_indices = validation_split_indices(labels)
-    # Reject the old full-train index before loading any LLM or classifier.
     index_metadata = verify_validation_index(texts, labels, fit_indices, val_indices)
     cat_path = ROOT / "models" / "catboost_minilm_best.cbm"
     transformer_path = ROOT / "models" / "distilbert_banking77"
@@ -95,13 +94,11 @@ def main(argv=None):
     if not selected:
         raise ValueError("No validation fallback examples at this threshold.")
 
-    # Free the encoder before lazy loading the LLM on the 8 GB GPU.
     del transformer, loader, tokens, batch, logits, batches
     gc.collect()
     if torch.cuda.is_available():
         torch.cuda.empty_cache()
 
-    # Initialization failures must stop the run, not become hundreds of fake OODs.
     llm_tokenizer, llm_model = _load_llm()
     llm_metadata = {
         "model_name": os.environ.get("LLM_MODEL_NAME", LLM_NAME),
@@ -150,7 +147,6 @@ def main(argv=None):
             "candidate_hit": truth in result["candidates"],
         }
         rows.append(row)
-        # Preserve partial results if a long local run is interrupted.
         write_json(output, {**manifest, "complete": False, "samples": rows})
         print(f"{position}/{len(selected)}: {truth} -> {result['intent']} ({result['status']})")
         if not result["valid"]:

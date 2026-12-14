@@ -21,11 +21,6 @@ TEST_EMBEDDINGS_PATH = (
     ROOT / "data" / "banking77_test_minilm.npy"
 )
 
-
-# =========================
-# Load knowledge base
-# =========================
-
 with open(
     KB_PATH,
     "r",
@@ -43,10 +38,6 @@ print(
     kb_embeddings.shape,
 )
 
-
-# =========================
-# Load BANKING77 test
-# =========================
 
 dataset = load_dataset("PolyAI/banking77")
 
@@ -68,10 +59,6 @@ print(
 )
 
 
-# =========================
-# Similarity
-# =========================
-
 similarities = cosine_similarity(
     test_embeddings,
     kb_embeddings,
@@ -81,11 +68,6 @@ print(
     "Similarity matrix:",
     similarities.shape,
 )
-
-
-# =========================
-# Metrics
-# =========================
 
 ks = [1, 3, 5]
 
@@ -105,7 +87,6 @@ for i in range(len(test_labels)):
         scores
     )[::-1]
 
-    # KB document id is the BANKING77 label id
     ranked_labels = np.array([
         knowledge_base[idx]["id"]
         for idx in ranked_indices
@@ -134,10 +115,6 @@ for i in range(len(test_labels)):
     else:
         reciprocal_ranks.append(0.0)
 
-
-# =========================
-# Results
-# =========================
 
 print("\nKB retrieval results")
 

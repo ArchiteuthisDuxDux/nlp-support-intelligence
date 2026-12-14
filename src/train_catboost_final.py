@@ -15,11 +15,6 @@ MODELS_DIR.mkdir(exist_ok=True)
 EMBEDDINGS_PATH = DATA_DIR / "banking77_train_minilm.npy"
 MODEL_PATH = MODELS_DIR / "catboost_minilm_final.cbm"
 
-
-# =========================
-# Load data
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 X_train = np.load(EMBEDDINGS_PATH)
@@ -27,11 +22,6 @@ y_train = list(dataset["train"]["label"])
 
 print("Train embeddings:", X_train.shape)
 print("Train labels:", len(y_train))
-
-
-# =========================
-# Final CatBoost
-# =========================
 
 model = CatBoostClassifier(
     iterations=500,
@@ -49,11 +39,6 @@ model.fit(
     X_train,
     y_train,
 )
-
-
-# =========================
-# Save
-# =========================
 
 model.save_model(MODEL_PATH)
 

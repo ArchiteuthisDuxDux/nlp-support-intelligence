@@ -18,11 +18,6 @@ MODEL_NAME = "all-MiniLM-L6-v2"
 
 EXAMPLES_PER_INTENT = 8
 
-
-# =========================
-# Load BANKING77
-# =========================
-
 dataset = load_dataset("PolyAI/banking77")
 
 train = dataset["train"]
@@ -31,12 +26,6 @@ texts = list(train["text"])
 labels = np.array(train["label"])
 
 label_names = train.features["label"].names
-
-
-# =========================
-# Build one document
-# per intent
-# =========================
 
 knowledge_base = []
 
@@ -52,8 +41,6 @@ for label_id, intent_name in enumerate(label_names):
         for i in indices
     ]
 
-    # Deterministic selection for now.
-    # We simply take several examples from the class.
     examples = intent_texts[
         :EXAMPLES_PER_INTENT
     ]
@@ -83,11 +70,6 @@ for label_id, intent_name in enumerate(label_names):
         }
     )
 
-
-# =========================
-# Save JSON
-# =========================
-
 with open(
     KB_PATH,
     "w",
@@ -111,11 +93,6 @@ print(
     "Saved:",
     KB_PATH,
 )
-
-
-# =========================
-# Build embeddings
-# =========================
 
 embedding_model = SentenceTransformer(
     MODEL_NAME
@@ -149,11 +126,6 @@ print(
     "Saved:",
     KB_EMBEDDINGS_PATH,
 )
-
-
-# =========================
-# Preview
-# =========================
 
 print("\nExample document:\n")
 print(
