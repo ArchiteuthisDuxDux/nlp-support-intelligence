@@ -209,16 +209,3 @@ rotation is configured as three 10 MB files per service.
 
 Public Internet deployment, authentication, rate limiting, independent semantic
 validation, approved bank policies, and conversational context require further work.
-
-## Documentation
-
-- [Detailed technical interview guide — Russian](docs/technical_interview_guide_ru.md)
-- [Architecture and API contract](docs/architecture.md)
-- [Operations](docs/operations.md)
-- [Evaluation and known limitations](docs/quality.md)
-- [Portfolio wording and roadmap](docs/portfolio.md)
-- [Historical implementation workflow](docs/implementation_history.md)
-
-Before publishing, review data/model licenses and report contents. `.gitignore`
-excludes heavy artifacts and local configuration; it does not redact retained
-reports, delete files, or untrack files already committed to Git.
