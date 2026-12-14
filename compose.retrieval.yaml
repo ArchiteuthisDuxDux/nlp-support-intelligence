@@ -1,0 +1,9 @@
+services:
+  api:
+    environment:
+      SERVICE_MODE: retrieval
+    volumes:
+      - type: bind
+        source: ./.artifacts/knowledge_base
+        target: /app/knowledge_base
+        read_only: true

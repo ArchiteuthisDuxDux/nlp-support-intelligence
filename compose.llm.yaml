@@ -1,0 +1,70 @@
+# Standalone GPU provider; no LM Studio, no published LLM port, local GGUF only.
+services:
+  api:
+    environment:
+      SERVICE_MODE: rag
+      LLM_BASE_URL: http://llm:8080/v1
+      LLM_MODEL_ID: support-mistral
+    depends_on:
+      llm:
+        condition: service_healthy
+  llm:
+    image: ${LLAMA_CPP_IMAGE:?Run run_19_llm_docker_prepare.py first}
+    pull_policy: never
+    gpus: all
+    init: true
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    user: "10001:10001"
+    read_only: true
+    tmpfs:
+      - /tmp
+    environment:
+      HOME: /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    volumes:
+      - type: bind
+        source: ${MISTRAL_GGUF_PATH:?Run run_19_llm_docker_prepare.py first}
+        target: /models/mistral.gguf
+        read_only: true
+        bind:
+          create_host_path: false
+    command:
+      - --model
+      - /models/mistral.gguf
+      - --alias
+      - support-mistral
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8080"
+      - --ctx-size
+      - ${LLM_CONTEXT_SIZE:-4096}
+      - --n-gpu-layers
+      - ${LLM_GPU_LAYERS:-28}
+      - --parallel
+      - "1"
+      - --threads
+      - ${LLM_THREADS:-6}
+      - --batch-size
+      - "256"
+      - --ubatch-size
+      - "128"
+      - --jinja
+      - --no-webui
+      - --offline
+      - --verbosity
+      - "4"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/health"]
+      interval: 5s
+      timeout: 3s
+      start_period: 120s
+      retries: 12

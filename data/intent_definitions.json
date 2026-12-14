@@ -1,0 +1,19 @@
+{
+    "top_up_failed": "The user attempted to add money to the account, but the top-up did not complete successfully.",
+    "top_up_reverted": "The top-up initially appeared to complete, but was later reversed and the money was returned.",
+    "pending_top_up": "The top-up was initiated but is still pending and has not completed yet.",
+    "card_payment_not_recognised": "The user sees a card purchase or card payment that they do not recognize or believe they made.",
+    "direct_debit_payment_not_recognised": "The user sees an unfamiliar payment collected through direct debit from their bank account.",
+    "pending_card_payment": "A purchase made with a card is still shown as pending.",
+    "pending_cash_withdrawal": "A cash withdrawal or ATM withdrawal is still shown as pending.",
+    "pending_transfer": "A money transfer is still shown as pending.",
+    "card_payment_fee_charged": "The user was charged an additional fee specifically for making a card payment.",
+    "transfer_fee_charged": "The user was charged a fee for transferring money.",
+    "exchange_charge": "The user was charged a fee for exchanging one currency into another.",
+    "card_swallowed": "An ATM retained the user's physical card and the user wants to recover it.",
+    "lost_or_stolen_card": "The user's physical card is missing because it was lost or stolen.",
+    "top_up_by_bank_transfer_charge": "The user asks about or reports a fee related to adding money through a bank transfer.",
+    "top_up_by_card_charge": "The user asks about or reports a fee related to adding money using a payment card.",
+    "top_up_by_cash_or_cheque": "The user asks whether or how they can add money using cash or a cheque.",
+    "supported_cards_and_currencies": "The user asks which payment cards or currencies can be used for card-based top-ups."
+}

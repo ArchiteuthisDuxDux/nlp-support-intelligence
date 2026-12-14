@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Support Intelligence — рабочее место</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/app.css?v=4">
+  <script src="/static/app.js?v=4" defer></script>
+</head>
+<body>
+<div class="workspace">
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Support Intelligence, главная"><span class="brand-mark">si<span>·</span></span><span>support<br><strong>intelligence</strong></span></a>
+    <div class="workspace-label">ЛОКАЛЬНЫЙ СТЕНД</div>
+    <nav aria-label="Навигация"><a class="nav-active" href="/" aria-current="page"><span aria-hidden="true">◫</span> Рабочее место</a><a href="/docs" target="_blank" rel="noopener"><span aria-hidden="true">↗</span> API / Swagger</a></nav>
+    <button id="clear" class="new-session" type="button"><span aria-hidden="true">＋</span> Очистить сессию</button>
+    <div class="sidebar-bottom"><span class="small-label">РЕЖИМ РАБОТЫ</span><strong>Помощник оператора</strong><p>Черновики требуют проверки. Автоматическая отправка отключена.</p><div class="local-label"><span class="dot"></span> Локальная обработка</div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">SUPPORT WORKSPACE</div><h1>Обращения клиентов</h1></div><div id="health" class="health" role="status"><span class="dot"></span><span id="health-text">Проверяем сервис</span></div><div class="mobile-actions"><button id="clear-mobile" class="text-button" type="button">Очистить сессию</button><a href="/docs" target="_blank" rel="noopener">API / Swagger ↗</a></div></header>
+    <div class="toolbar"><div class="mode-switch" role="group" aria-label="Режим обработки"><button type="button" class="active" data-mode="answer" aria-pressed="true">Черновик RAG</button><button type="button" data-mode="classify" aria-pressed="false">Классификация</button><button type="button" data-mode="retrieve" aria-pressed="false">Поиск</button></div><label id="method-wrap" hidden>Метод <select id="method"><option value="dense">Dense · MiniLM</option><option value="bm25">BM25</option><option value="hybrid">Hybrid RRF</option></select></label></div>
+    <p class="context-note"><span aria-hidden="true">ⓘ</span> Каждый запрос независим. История не передаётся модели. Вопросы — на английском.</p>
+    <section id="timeline" class="timeline" aria-label="Сообщения и результаты">
+      <div id="welcome" class="welcome"><div class="welcome-icon" aria-hidden="true">↗</div><div class="eyebrow">ОТ ОБРАЩЕНИЯ К ЧЕРНОВИКУ</div><h2>Разберите вопрос.<br>Проверьте основания ответа.</h2><p>Модели определят тему, найдут материалы и подготовят черновик. Источники и разбор появятся справа.</p><div class="examples"><button type="button" data-example="The cash machine kept my card"><span>Карта в банкомате</span><small>The cash machine kept my card</small><b aria-hidden="true">↗</b></button><button type="button" data-example="How do I activate my new card?"><span>Активация карты</span><small>How do I activate my new card?</small><b aria-hidden="true">↗</b></button><button type="button" data-example="What is the current balance of my account?"><span>Вне возможностей сервиса</span><small>What is the current balance of my account?</small><b aria-hidden="true">↗</b></button><button type="button" data-example="It did not arrive. What now?"><span>Неоднозначный вопрос</span><small>It did not arrive. What now?</small><b aria-hidden="true">↗</b></button></div></div>
+    </section>
+    <div class="composer-area"><form id="composer"><label class="sr-only" for="question">Обращение клиента на английском</label><textarea id="question" rows="2" maxlength="4000" placeholder="Введите обращение клиента на английском…" required></textarea><div class="composer-footer"><span id="mode-description">Ансамбль → поиск → Mistral → проверка цитат</span><button id="send" type="submit">Подготовить черновик <span aria-hidden="true">↑</span></button></div></form><div class="input-hints"><span>Enter — отправить · Shift + Enter — новая строка</span><span id="counter">0 / 4000</span></div><div id="announcement" class="sr-only" role="status" aria-live="polite"></div></div>
+  </main>
+  <aside class="inspector" aria-label="Разбор выбранного результата"><header class="inspector-header"><span class="eyebrow">ПРОЗРАЧНОСТЬ РЕШЕНИЯ</span><h2>Разбор обращения</h2><span id="selection-label">Результат ещё не выбран</span></header><div class="tabs" role="tablist" aria-label="Раздел разбора"><button id="tab-analysis" type="button" role="tab" aria-selected="true" aria-controls="analysis" data-tab="analysis">Решение</button><button id="tab-sources" type="button" role="tab" aria-selected="false" aria-controls="sources" data-tab="sources" tabindex="-1">Источники <span id="source-count">0</span></button><button id="tab-json" type="button" role="tab" aria-selected="false" aria-controls="json-panel" data-tab="json-panel" tabindex="-1">JSON</button></div><div class="inspector-body"><section id="analysis" role="tabpanel" aria-labelledby="tab-analysis"><div class="panel-placeholder"><span aria-hidden="true">◎</span><h3>Решение с основаниями</h3><p>Здесь появятся интент, кандидаты ансамбля и ограничения ответа.</p></div></section><section id="sources" role="tabpanel" aria-labelledby="tab-sources" hidden><p class="muted">Источники появятся после поиска или генерации.</p></section><section id="json-panel" role="tabpanel" aria-labelledby="tab-json" hidden><p class="muted">Исходный ответ API появится после запроса.</p></section></div><footer class="inspector-footer"><span class="dot"></span><span id="kb-label">Демонстрационная база знаний</span></footer></aside>
+</div>
+</body>
+</html>

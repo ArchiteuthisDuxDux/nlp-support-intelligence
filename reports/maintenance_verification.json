@@ -1,0 +1,15 @@
+{
+  "verified_utc": "2026-12-09T23:28:43.223549+00:00",
+  "interpreter": "D:\\Dev\\envs\\study\\python.exe",
+  "tests_passed": 30,
+  "syntax_files": 51,
+  "fresh_llm_responses": 150,
+  "resolver_errors": 0,
+  "same_50_examples_for_all_modes": true,
+  "protected_model_and_data_files_unchanged": 35,
+  "comparison_directory": "D:\\Users\\user\\Desktop\\nlp-support-intelligence\\reports\\runs\\04_compare_llm_20261209T232308Z_6c8e34",
+  "backup_directory": "D:\\Users\\user\\Desktop\\nlp-support-intelligence\\_backups\\vscode_fix_20261209T231311Z",
+  "root_cause": "Old generation stopped at exactly 120 tokens inside a reason string; JSON was truncated.",
+  "model_training_run": false,
+  "offline_mode": true
+}

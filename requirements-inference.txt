@@ -1,0 +1,9 @@
+# Match the existing validated study models; CPU torch is installed separately.
+numpy==2.0.1
+scipy==1.15.3
+scikit-learn==1.7.1
+catboost==1.2.10
+transformers==5.20.2
+sentence-transformers==6.3.0
+# Used by project runtime utilities; no dataset is downloaded at inference.
+datasets==5.2.0

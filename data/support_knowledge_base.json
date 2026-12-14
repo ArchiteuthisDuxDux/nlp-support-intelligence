@@ -1,0 +1,62 @@
+[
+    {
+        "intent": "activate_my_card",
+        "title": "How to activate a new card",
+        "content": "A new physical card must be activated before normal use. The customer should open the card section of the banking app, select the new card and follow the activation instructions. If activation cannot be completed, the case should be escalated to support.",
+        "requires_human": false
+    },
+    {
+        "intent": "card_swallowed",
+        "title": "Card retained by an ATM",
+        "content": "If an ATM retains a card, the customer should freeze the card immediately in the banking app. The customer may contact the ATM operator about card recovery. If recovery is not possible, the card should remain frozen and a replacement should be requested.",
+        "requires_human": false
+    },
+    {
+        "intent": "cash_withdrawal_not_recognised",
+        "title": "Unrecognized cash withdrawal",
+        "content": "If the customer does not recognize a cash withdrawal, the card should be frozen immediately to prevent further transactions. The transaction should be reported as unauthorized and reviewed by the support or fraud team.",
+        "requires_human": true
+    },
+    {
+        "intent": "card_payment_not_recognised",
+        "title": "Unrecognized card payment",
+        "content": "The customer should first verify the merchant name and recent purchases. If the payment is still not recognized, the card should be frozen and the transaction reported as unauthorized for further investigation.",
+        "requires_human": true
+    },
+    {
+        "intent": "passcode_forgotten",
+        "title": "Forgotten app passcode",
+        "content": "If the customer forgets the app passcode, they should use the account recovery or passcode reset flow in the application. Support should never provide or reveal an existing password or passcode.",
+        "requires_human": false
+    },
+    {
+        "intent": "pending_card_payment",
+        "title": "Pending card payment",
+        "content": "A pending card payment has been authorized but has not yet been fully completed by the merchant. The customer should normally wait for the transaction status to update. If the transaction remains pending unusually long, it should be reviewed by support.",
+        "requires_human": false
+    },
+    {
+        "intent": "declined_card_payment",
+        "title": "Declined card payment",
+        "content": "A card payment may be declined because of card status, insufficient available funds, transaction restrictions or security checks. The customer should verify that the card is active and that sufficient funds are available. Repeated unexplained declines should be escalated to support.",
+        "requires_human": false
+    },
+    {
+        "intent": "top_up_failed",
+        "title": "Failed account top-up",
+        "content": "A failed top-up means the attempt did not complete successfully. The customer should verify the payment method and retry after checking that the source card or account is active and usable. Repeated failures should be escalated to support.",
+        "requires_human": false
+    },
+    {
+        "intent": "top_up_reverted",
+        "title": "Reverted account top-up",
+        "content": "A reverted top-up is a top-up that initially appeared to succeed but was later reversed. The customer should check whether the funds were returned to the original payment method. If the funds are not returned, the case should be escalated for investigation.",
+        "requires_human": false
+    },
+    {
+        "intent": "request_refund",
+        "title": "Requesting a refund",
+        "content": "A refund request should normally be initiated with the merchant when the purchase itself is being disputed or returned. If the merchant cannot resolve the issue, the customer may contact support to determine whether another dispute process is available.",
+        "requires_human": false
+    }
+]

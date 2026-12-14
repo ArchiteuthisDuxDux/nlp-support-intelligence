@@ -1,0 +1,21 @@
+{
+  "scope": "Observed browser checks through computer-use; not an automated browser regression suite or security audit.",
+  "checked": [
+    "Real RAG draft rendered with card_swallowed source and 36.3% ensemble confidence",
+    "Source quotes and expandable article controls displayed",
+    "Copy draft and JSON buttons showed success; clipboard contents were not read back",
+    "Classification and dense retrieval modes returned real API results",
+    "Previous message analysis selected the corresponding classification JSON",
+    "Stopped LLM produced visible HTTP 503 error, no draft, controls enabled again",
+    "1280x720 welcome displayed all four examples",
+    "390x844 layout exposed mobile clear and Swagger controls",
+    "Whitespace-only input rejected; valid input accepted afterwards",
+    "Mobile clear removed test journal and reset analysis"
+  ],
+  "http_report": "reports/ui/20261210T150259Z.json",
+  "runtime": "Both Docker services left running and healthy for user review",
+  "limitations": [
+    "Independent English requests only; no dialogue history passed to API",
+    "Demo knowledge and manual review remain required"
+  ]
+}

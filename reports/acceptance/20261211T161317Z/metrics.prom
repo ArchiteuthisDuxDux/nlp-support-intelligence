@@ -1,0 +1,60 @@
+# HELP support_http_requests_total HTTP responses since process start.
+# TYPE support_http_requests_total counter
+support_http_requests_total{route="/health/live",status="200"} 8
+support_http_requests_total{route="/health/ready",status="200"} 1
+support_http_requests_total{route="/v1/answer",status="200"} 15
+# HELP support_http_duration_seconds HTTP request duration.
+# TYPE support_http_duration_seconds histogram
+support_http_duration_seconds_bucket{route="/health/live",le="0.05"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="0.1"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="0.25"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="0.5"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="1"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="2.5"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="5"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="10"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="20"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="40"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="80"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="160"} 8
+support_http_duration_seconds_bucket{route="/health/live",le="+Inf"} 8
+support_http_duration_seconds_count{route="/health/live"} 8
+support_http_duration_seconds_sum{route="/health/live"} 0.010457
+support_http_duration_seconds_bucket{route="/health/ready",le="0.05"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="0.1"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="0.25"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="0.5"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="1"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="2.5"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="5"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="10"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="20"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="40"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="80"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="160"} 1
+support_http_duration_seconds_bucket{route="/health/ready",le="+Inf"} 1
+support_http_duration_seconds_count{route="/health/ready"} 1
+support_http_duration_seconds_sum{route="/health/ready"} 0.026970
+support_http_duration_seconds_bucket{route="/v1/answer",le="0.05"} 0
+support_http_duration_seconds_bucket{route="/v1/answer",le="0.1"} 0
+support_http_duration_seconds_bucket{route="/v1/answer",le="0.25"} 0
+support_http_duration_seconds_bucket{route="/v1/answer",le="0.5"} 0
+support_http_duration_seconds_bucket{route="/v1/answer",le="1"} 0
+support_http_duration_seconds_bucket{route="/v1/answer",le="2.5"} 9
+support_http_duration_seconds_bucket{route="/v1/answer",le="5"} 9
+support_http_duration_seconds_bucket{route="/v1/answer",le="10"} 12
+support_http_duration_seconds_bucket{route="/v1/answer",le="20"} 15
+support_http_duration_seconds_bucket{route="/v1/answer",le="40"} 15
+support_http_duration_seconds_bucket{route="/v1/answer",le="80"} 15
+support_http_duration_seconds_bucket{route="/v1/answer",le="160"} 15
+support_http_duration_seconds_bucket{route="/v1/answer",le="+Inf"} 15
+support_http_duration_seconds_count{route="/v1/answer"} 15
+support_http_duration_seconds_sum{route="/v1/answer"} 74.191154
+# TYPE support_rag_outcomes_total counter
+support_rag_outcomes_total{action="clarify"} 3
+support_rag_outcomes_total{action="draft"} 1
+support_rag_outcomes_total{action="escalate"} 3
+support_rag_outcomes_total{action="out_of_scope"} 3
+support_rag_outcomes_total{action="unsupported"} 5
+# TYPE support_rag_inflight gauge
+support_rag_inflight 0

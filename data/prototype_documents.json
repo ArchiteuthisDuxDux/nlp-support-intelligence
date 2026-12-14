@@ -1,0 +1,3005 @@
+[
+  {
+    "prototype_id": 0,
+    "intent_id": 0,
+    "intent": "activate_my_card",
+    "examples": [
+      "I am unable to activate my card, it won't let me.",
+      "I can't activate my card?",
+      "I cannot activate my card.",
+      "I'm not able to activate my card how do I fix this problem?",
+      "My card is not able to be activated how do I get it to work?"
+    ],
+    "text": "Intent: activate my card\n\nRepresentative user requests:\n- I am unable to activate my card, it won't let me.\n- I can't activate my card?\n- I cannot activate my card.\n- I'm not able to activate my card how do I fix this problem?\n- My card is not able to be activated how do I get it to work?"
+  },
+  {
+    "prototype_id": 1,
+    "intent_id": 0,
+    "intent": "activate_my_card",
+    "examples": [
+      "How do i activate my card",
+      "I want to activate my card, how do I do it?",
+      "I need to activate my card, how is that done?",
+      "What do I have to do to activate my card?",
+      "Do you know the process how to activate my card?"
+    ],
+    "text": "Intent: activate my card\n\nRepresentative user requests:\n- How do i activate my card\n- I want to activate my card, how do I do it?\n- I need to activate my card, how is that done?\n- What do I have to do to activate my card?\n- Do you know the process how to activate my card?"
+  },
+  {
+    "prototype_id": 2,
+    "intent_id": 0,
+    "intent": "activate_my_card",
+    "examples": [
+      "How can I activate my new card?",
+      "How do I activate my new card",
+      "How do I activate my new card I just got?",
+      "How can I activate the new card i got?",
+      "What do I do to activate my new card?"
+    ],
+    "text": "Intent: activate my card\n\nRepresentative user requests:\n- How can I activate my new card?\n- How do I activate my new card\n- How do I activate my new card I just got?\n- How can I activate the new card i got?\n- What do I do to activate my new card?"
+  },
+  {
+    "prototype_id": 3,
+    "intent_id": 1,
+    "intent": "age_limit",
+    "examples": [
+      "Can I open up an account for my child?",
+      "Can my children open an account?",
+      "Can I open an account for my children?",
+      "Can my children have an account?",
+      "Can my children get an account?"
+    ],
+    "text": "Intent: age limit\n\nRepresentative user requests:\n- Can I open up an account for my child?\n- Can my children open an account?\n- Can I open an account for my children?\n- Can my children have an account?\n- Can my children get an account?"
+  },
+  {
+    "prototype_id": 4,
+    "intent_id": 1,
+    "intent": "age_limit",
+    "examples": [
+      "What is the age requirement?",
+      "What is the minimum age limit?",
+      "What is the age limit?",
+      "Is there any age limit?",
+      "What are the age limits for your service?"
+    ],
+    "text": "Intent: age limit\n\nRepresentative user requests:\n- What is the age requirement?\n- What is the minimum age limit?\n- What is the age limit?\n- Is there any age limit?\n- What are the age limits for your service?"
+  },
+  {
+    "prototype_id": 5,
+    "intent_id": 1,
+    "intent": "age_limit",
+    "examples": [
+      "What age do you have to be to open an account?",
+      "How old do you have to be to open an account?",
+      "How old do you need to be to open an account?",
+      "How old must I be to open an account?",
+      "At what age can I open an account?"
+    ],
+    "text": "Intent: age limit\n\nRepresentative user requests:\n- What age do you have to be to open an account?\n- How old do you have to be to open an account?\n- How old do you need to be to open an account?\n- How old must I be to open an account?\n- At what age can I open an account?"
+  },
+  {
+    "prototype_id": 6,
+    "intent_id": 2,
+    "intent": "apple_pay_or_google_pay",
+    "examples": [
+      "Why is top up not working if I use my American express with my apple pay?",
+      "My American express works with my apple pay, why is top up not working?",
+      "i received my American Express in Apple pay, is there a reason why top up is not working?",
+      "i received my American Express in Apple pay, why is top up not working?",
+      "Help me please, My Apple Pay American Express top up does not work."
+    ],
+    "text": "Intent: apple pay or google pay\n\nRepresentative user requests:\n- Why is top up not working if I use my American express with my apple pay?\n- My American express works with my apple pay, why is top up not working?\n- i received my American Express in Apple pay, is there a reason why top up is not working?\n- i received my American Express in Apple pay, why is top up not working?\n- Help me please, My Apple Pay American Express top up does not work."
+  },
+  {
+    "prototype_id": 7,
+    "intent_id": 2,
+    "intent": "apple_pay_or_google_pay",
+    "examples": [
+      "How can I get my Google pay top up to work?",
+      "I need to top up, can I use google pay?",
+      "How can I top up using google pay?",
+      "Using Google Pay, can I top up?",
+      "Can I top up with Google Pay?"
+    ],
+    "text": "Intent: apple pay or google pay\n\nRepresentative user requests:\n- How can I get my Google pay top up to work?\n- I need to top up, can I use google pay?\n- How can I top up using google pay?\n- Using Google Pay, can I top up?\n- Can I top up with Google Pay?"
+  },
+  {
+    "prototype_id": 8,
+    "intent_id": 2,
+    "intent": "apple_pay_or_google_pay",
+    "examples": [
+      "Can I top up using my apple watch?",
+      "Can I use my apple watch to top up?",
+      "Can I use my apple watch to top-up?",
+      "I want to top up from my Apple Watch, can I?",
+      "Is there a way to top up using my Apple Watch?"
+    ],
+    "text": "Intent: apple pay or google pay\n\nRepresentative user requests:\n- Can I top up using my apple watch?\n- Can I use my apple watch to top up?\n- Can I use my apple watch to top-up?\n- I want to top up from my Apple Watch, can I?\n- Is there a way to top up using my Apple Watch?"
+  },
+  {
+    "prototype_id": 9,
+    "intent_id": 3,
+    "intent": "atm_support",
+    "examples": [
+      "\nWhere can I withdraw money from?",
+      "Where can I withdraw money from?",
+      "Can you tell me where I can withdraw money?",
+      "need to know places i can withdraw money",
+      "I need to know where I can withdraw money."
+    ],
+    "text": "Intent: atm support\n\nRepresentative user requests:\n- \nWhere can I withdraw money from?\n- Where can I withdraw money from?\n- Can you tell me where I can withdraw money?\n- need to know places i can withdraw money\n- I need to know where I can withdraw money."
+  },
+  {
+    "prototype_id": 10,
+    "intent_id": 3,
+    "intent": "atm_support",
+    "examples": [
+      "Where can I find an ATM?",
+      "Where is the closest ATM I can use?",
+      "Where is an ATM?",
+      "Which ATMs am I allowed to get money from?",
+      "What is the closest ATM?"
+    ],
+    "text": "Intent: atm support\n\nRepresentative user requests:\n- Where can I find an ATM?\n- Where is the closest ATM I can use?\n- Where is an ATM?\n- Which ATMs am I allowed to get money from?\n- What is the closest ATM?"
+  },
+  {
+    "prototype_id": 11,
+    "intent_id": 3,
+    "intent": "atm_support",
+    "examples": [
+      "\nAt which ATMs can I use this card?",
+      "What ATMs accept my card?",
+      "The card can be used at which ATMs?",
+      "I can use this card at which ATMs?",
+      "What ATMs can I use my card?"
+    ],
+    "text": "Intent: atm support\n\nRepresentative user requests:\n- \nAt which ATMs can I use this card?\n- What ATMs accept my card?\n- The card can be used at which ATMs?\n- I can use this card at which ATMs?\n- What ATMs can I use my card?"
+  },
+  {
+    "prototype_id": 12,
+    "intent_id": 4,
+    "intent": "automatic_top_up",
+    "examples": [
+      "Does auto top-up have a limit?",
+      "What, if any, is the limit  for auto top-up?",
+      "I want to use auto top-up. Is there a limit?",
+      "Is there a limit on auto top-up?",
+      "What's the limit for auto top-up?"
+    ],
+    "text": "Intent: automatic top up\n\nRepresentative user requests:\n- Does auto top-up have a limit?\n- What, if any, is the limit  for auto top-up?\n- I want to use auto top-up. Is there a limit?\n- Is there a limit on auto top-up?\n- What's the limit for auto top-up?"
+  },
+  {
+    "prototype_id": 13,
+    "intent_id": 4,
+    "intent": "automatic_top_up",
+    "examples": [
+      "I'm going to travel, can I have it add money automatically in certain intervals?",
+      "I will be traveling.  Can I add money automatically?",
+      "When I'm traveling is it possible to add money automatically at certain time points?",
+      "When I travel, can it automatically add money in certain intervals?",
+      "Can I set it up to add money every few days automatically while I am traveling?"
+    ],
+    "text": "Intent: automatic top up\n\nRepresentative user requests:\n- I'm going to travel, can I have it add money automatically in certain intervals?\n- I will be traveling.  Can I add money automatically?\n- When I'm traveling is it possible to add money automatically at certain time points?\n- When I travel, can it automatically add money in certain intervals?\n- Can I set it up to add money every few days automatically while I am traveling?"
+  },
+  {
+    "prototype_id": 14,
+    "intent_id": 4,
+    "intent": "automatic_top_up",
+    "examples": [
+      "Do you have an option for auto top up?",
+      "Is there an auto top up option?",
+      "Is there a auto top-up option?",
+      "Is an auto top-up option available?",
+      "How do I auto top-up?"
+    ],
+    "text": "Intent: automatic top up\n\nRepresentative user requests:\n- Do you have an option for auto top up?\n- Is there an auto top up option?\n- Is there a auto top-up option?\n- Is an auto top-up option available?\n- How do I auto top-up?"
+  },
+  {
+    "prototype_id": 15,
+    "intent_id": 5,
+    "intent": "balance_not_updated_after_bank_transfer",
+    "examples": [
+      "The transfer on my account is not showing up.",
+      "Can you tell me why the transfer isn't showing up on my account?",
+      "There is a transfer not showing on my account.",
+      "I completed a transfer that isn't showing up on my account.",
+      "My transfer into my account isn't showing up."
+    ],
+    "text": "Intent: balance not updated after bank transfer\n\nRepresentative user requests:\n- The transfer on my account is not showing up.\n- Can you tell me why the transfer isn't showing up on my account?\n- There is a transfer not showing on my account.\n- I completed a transfer that isn't showing up on my account.\n- My transfer into my account isn't showing up."
+  },
+  {
+    "prototype_id": 16,
+    "intent_id": 5,
+    "intent": "balance_not_updated_after_bank_transfer",
+    "examples": [
+      "I just made a transfer from a UK account. How long does that typically take to show up? I just want to make sure it worked alright.",
+      "After making a transfer from a UK account it's not showing up. How long do these transfers normally take for you? I want to be certain everything is all right.",
+      "I want to be sure that everything is okay here. I just made a transfer from a UK account and it is still not showing up. How long does this typically take?",
+      "What is the time frame that transfers normally take from a UK account? I just completed a transfer and nothing shows up. I need to know if everything is alright.",
+      "How long to UK transfers usually take? I made a transfer but it didn't pop up in my history yet. I just want to make sure it went through."
+    ],
+    "text": "Intent: balance not updated after bank transfer\n\nRepresentative user requests:\n- I just made a transfer from a UK account. How long does that typically take to show up? I just want to make sure it worked alright.\n- After making a transfer from a UK account it's not showing up. How long do these transfers normally take for you? I want to be certain everything is all right.\n- I want to be sure that everything is okay here. I just made a transfer from a UK account and it is still not showing up. How long does this typically take?\n- What is the time frame that transfers normally take from a UK account? I just completed a transfer and nothing shows up. I need to know if everything is alright.\n- How long to UK transfers usually take? I made a transfer but it didn't pop up in my history yet. I just want to make sure it went through."
+  },
+  {
+    "prototype_id": 17,
+    "intent_id": 5,
+    "intent": "balance_not_updated_after_bank_transfer",
+    "examples": [
+      "My balance was not updated after transferring money.",
+      "I made a transfer but my balance hasn't been updated",
+      "After transfering some money my balance hasn't changed.",
+      "I had transferred some money but the balance hasn't changed.",
+      "I transferred money but the balance hasn't changed."
+    ],
+    "text": "Intent: balance not updated after bank transfer\n\nRepresentative user requests:\n- My balance was not updated after transferring money.\n- I made a transfer but my balance hasn't been updated\n- After transfering some money my balance hasn't changed.\n- I had transferred some money but the balance hasn't changed.\n- I transferred money but the balance hasn't changed."
+  },
+  {
+    "prototype_id": 18,
+    "intent_id": 6,
+    "intent": "balance_not_updated_after_cheque_or_cash_deposit",
+    "examples": [
+      "I had a cheque deposited, but I don't see my money yet?",
+      "I deposited a cheque a week ago but have yet to receive the cash.",
+      "I sent a cheque to you a few days ago and the deposit has yet to appear in my account. I need this money, what is the problem?",
+      "I deposited a cheque but the cash hasn't arrived yet",
+      "Why haven't I seen the cash from the cheque I deposited yet?"
+    ],
+    "text": "Intent: balance not updated after cheque or cash deposit\n\nRepresentative user requests:\n- I had a cheque deposited, but I don't see my money yet?\n- I deposited a cheque a week ago but have yet to receive the cash.\n- I sent a cheque to you a few days ago and the deposit has yet to appear in my account. I need this money, what is the problem?\n- I deposited a cheque but the cash hasn't arrived yet\n- Why haven't I seen the cash from the cheque I deposited yet?"
+  },
+  {
+    "prototype_id": 19,
+    "intent_id": 6,
+    "intent": "balance_not_updated_after_cheque_or_cash_deposit",
+    "examples": [
+      "My account balance has not updated since I deposited a cheque recently.",
+      "After my checque or cash deposit, my balance didn't update.",
+      "My balance was not updated with my checque or cash deposit.",
+      "my balance has not changed, despite depositing a cheque",
+      "Why hasn't my balance been updated? I've deposited a few cheques some days ago!"
+    ],
+    "text": "Intent: balance not updated after cheque or cash deposit\n\nRepresentative user requests:\n- My account balance has not updated since I deposited a cheque recently.\n- After my checque or cash deposit, my balance didn't update.\n- My balance was not updated with my checque or cash deposit.\n- my balance has not changed, despite depositing a cheque\n- Why hasn't my balance been updated? I've deposited a few cheques some days ago!"
+  },
+  {
+    "prototype_id": 20,
+    "intent_id": 6,
+    "intent": "balance_not_updated_after_cheque_or_cash_deposit",
+    "examples": [
+      "Why isn't my cash deposit showing up in my account? I deposited it this morning.",
+      "I did a cash deposit to my account but it doesn't show up",
+      "Why isn't my cash deposit showing up in my account?",
+      "Why did the cash deposit not show up in my account?",
+      "I made a cash deposit going to my account but it is not there"
+    ],
+    "text": "Intent: balance not updated after cheque or cash deposit\n\nRepresentative user requests:\n- Why isn't my cash deposit showing up in my account? I deposited it this morning.\n- I did a cash deposit to my account but it doesn't show up\n- Why isn't my cash deposit showing up in my account?\n- Why did the cash deposit not show up in my account?\n- I made a cash deposit going to my account but it is not there"
+  },
+  {
+    "prototype_id": 21,
+    "intent_id": 7,
+    "intent": "beneficiary_not_allowed",
+    "examples": [
+      "I wanted to purchase some crypto. The app will not let me. What's going on here? I really want to make this exchange.",
+      "I was trying to purchase some crypto and the app won't allow me to do it. What's the deal with this? I really wanted to complete the exchange.",
+      "Hello - I'm on the app and trying to purchase crypto. It's not going through. What am I doing wrong?",
+      "I'm trying to purchase crypto via the app. I haven't been able to get it to go through. Am I doing something wrong?",
+      "I have been trying to exchange this for crypto but the app won't work could you please help me?"
+    ],
+    "text": "Intent: beneficiary not allowed\n\nRepresentative user requests:\n- I wanted to purchase some crypto. The app will not let me. What's going on here? I really want to make this exchange.\n- I was trying to purchase some crypto and the app won't allow me to do it. What's the deal with this? I really wanted to complete the exchange.\n- Hello - I'm on the app and trying to purchase crypto. It's not going through. What am I doing wrong?\n- I'm trying to purchase crypto via the app. I haven't been able to get it to go through. Am I doing something wrong?\n- I have been trying to exchange this for crypto but the app won't work could you please help me?"
+  },
+  {
+    "prototype_id": 22,
+    "intent_id": 7,
+    "intent": "beneficiary_not_allowed",
+    "examples": [
+      "Why can I not do a transfer to a beneficiary?",
+      "Why can't I transfer money to a beneficiary",
+      "I could not transfer to a beneficiary",
+      "What is the reason I couldn't do a transfer to a beneficiary?",
+      "For what reason can I not transfer money to a beneficiary?"
+    ],
+    "text": "Intent: beneficiary not allowed\n\nRepresentative user requests:\n- Why can I not do a transfer to a beneficiary?\n- Why can't I transfer money to a beneficiary\n- I could not transfer to a beneficiary\n- What is the reason I couldn't do a transfer to a beneficiary?\n- For what reason can I not transfer money to a beneficiary?"
+  },
+  {
+    "prototype_id": 23,
+    "intent_id": 7,
+    "intent": "beneficiary_not_allowed",
+    "examples": [
+      "I wasn't able to do a transfer to an account",
+      "I just got an error message saying my transfer is not possible? Why is that? I've transferred money before and it worked without problem",
+      "My account did not allow the transfer.",
+      "why didnt my account allow a transfer",
+      "Could you please explain why I received a message that my transfer is not possible? I've never had any problems making a transfer in the past."
+    ],
+    "text": "Intent: beneficiary not allowed\n\nRepresentative user requests:\n- I wasn't able to do a transfer to an account\n- I just got an error message saying my transfer is not possible? Why is that? I've transferred money before and it worked without problem\n- My account did not allow the transfer.\n- why didnt my account allow a transfer\n- Could you please explain why I received a message that my transfer is not possible? I've never had any problems making a transfer in the past."
+  },
+  {
+    "prototype_id": 24,
+    "intent_id": 8,
+    "intent": "cancel_transfer",
+    "examples": [
+      "I need to cancel a transfer",
+      "How do I cancel a transfer?",
+      "I would like to cancel a transfer",
+      "How can I cancel my transfer?",
+      "I need to cancel a transfer I made."
+    ],
+    "text": "Intent: cancel transfer\n\nRepresentative user requests:\n- I need to cancel a transfer\n- How do I cancel a transfer?\n- I would like to cancel a transfer\n- How can I cancel my transfer?\n- I need to cancel a transfer I made."
+  },
+  {
+    "prototype_id": 25,
+    "intent_id": 8,
+    "intent": "cancel_transfer",
+    "examples": [
+      "I messed up and made a transaction using the wrong account.",
+      "I did a transaction to a wrong account!",
+      "I made a mistake and performed a transaction on the wrong account!",
+      "I made a transaction to the wrong account!",
+      "Please help me, there is a transaction in the incorrect account."
+    ],
+    "text": "Intent: cancel transfer\n\nRepresentative user requests:\n- I messed up and made a transaction using the wrong account.\n- I did a transaction to a wrong account!\n- I made a mistake and performed a transaction on the wrong account!\n- I made a transaction to the wrong account!\n- Please help me, there is a transaction in the incorrect account."
+  },
+  {
+    "prototype_id": 26,
+    "intent_id": 8,
+    "intent": "cancel_transfer",
+    "examples": [
+      "I need to cancel a transaction.",
+      "How do I cancel a transaction?",
+      "I want to cancel a transaction.",
+      "Help me cancel a transaction.",
+      "I did a transaction this morning and now I want to cancel it."
+    ],
+    "text": "Intent: cancel transfer\n\nRepresentative user requests:\n- I need to cancel a transaction.\n- How do I cancel a transaction?\n- I want to cancel a transaction.\n- Help me cancel a transaction.\n- I did a transaction this morning and now I want to cancel it."
+  },
+  {
+    "prototype_id": 27,
+    "intent_id": 9,
+    "intent": "card_about_to_expire",
+    "examples": [
+      "Can I get a new card in China?",
+      "Can I order a new card to China?",
+      "Is it possible to get a new card in China?",
+      "Is there a way to order a new card while in China?",
+      "want to get a new card in china"
+    ],
+    "text": "Intent: card about to expire\n\nRepresentative user requests:\n- Can I get a new card in China?\n- Can I order a new card to China?\n- Is it possible to get a new card in China?\n- Is there a way to order a new card while in China?\n- want to get a new card in china"
+  },
+  {
+    "prototype_id": 28,
+    "intent_id": 9,
+    "intent": "card_about_to_expire",
+    "examples": [
+      "My card is about to expire.  How do I get a new card?",
+      "Soon my card will expire, how do I get a new one?",
+      "My card is expiring soon, How do I order a new card?",
+      "How do I order a new card if my current one is about to expire?",
+      "How do I order a new card? The current one is about to expire."
+    ],
+    "text": "Intent: card about to expire\n\nRepresentative user requests:\n- My card is about to expire.  How do I get a new card?\n- Soon my card will expire, how do I get a new one?\n- My card is expiring soon, How do I order a new card?\n- How do I order a new card if my current one is about to expire?\n- How do I order a new card? The current one is about to expire."
+  },
+  {
+    "prototype_id": 29,
+    "intent_id": 9,
+    "intent": "card_about_to_expire",
+    "examples": [
+      "What do I do if my card is about to expire?",
+      "What to do if my card is about to expire?",
+      "What do I do if my card expires soon?",
+      "My card is going to expire, what do I do?",
+      "My card is about to expire, what do I do?"
+    ],
+    "text": "Intent: card about to expire\n\nRepresentative user requests:\n- What do I do if my card is about to expire?\n- What to do if my card is about to expire?\n- What do I do if my card expires soon?\n- My card is going to expire, what do I do?\n- My card is about to expire, what do I do?"
+  },
+  {
+    "prototype_id": 30,
+    "intent_id": 10,
+    "intent": "card_acceptance",
+    "examples": [
+      "Is my card accepted anywhere?",
+      "where is card accepted",
+      "At what places accept my card?",
+      "What places accept my card?",
+      "Where is this card accepted?"
+    ],
+    "text": "Intent: card acceptance\n\nRepresentative user requests:\n- Is my card accepted anywhere?\n- where is card accepted\n- At what places accept my card?\n- What places accept my card?\n- Where is this card accepted?"
+  },
+  {
+    "prototype_id": 31,
+    "intent_id": 10,
+    "intent": "card_acceptance",
+    "examples": [
+      "What businesses accept this card?",
+      "This card is accepted by what businesses?",
+      "What businesses accept my card?",
+      "Do you know which businesses will accept my card?",
+      "Do you have a list of businesses that accept this card?"
+    ],
+    "text": "Intent: card acceptance\n\nRepresentative user requests:\n- What businesses accept this card?\n- This card is accepted by what businesses?\n- What businesses accept my card?\n- Do you know which businesses will accept my card?\n- Do you have a list of businesses that accept this card?"
+  },
+  {
+    "prototype_id": 32,
+    "intent_id": 10,
+    "intent": "card_acceptance",
+    "examples": [
+      "In what places can I use my card?",
+      "Can I use my card anywhere?",
+      "\nWhere can I use my card?",
+      "Where can my card be used?",
+      "Can I use my card wherever I want?"
+    ],
+    "text": "Intent: card acceptance\n\nRepresentative user requests:\n- In what places can I use my card?\n- Can I use my card anywhere?\n- \nWhere can I use my card?\n- Where can my card be used?\n- Can I use my card wherever I want?"
+  },
+  {
+    "prototype_id": 33,
+    "intent_id": 11,
+    "intent": "card_arrival",
+    "examples": [
+      "I need to track the card sent to me.",
+      "How do I track the card you sent to me?",
+      "Am I able to track the card that was just sent to me?",
+      "Is it possible to track the card you sent me?",
+      "How do I track the card you sent me?"
+    ],
+    "text": "Intent: card arrival\n\nRepresentative user requests:\n- I need to track the card sent to me.\n- How do I track the card you sent to me?\n- Am I able to track the card that was just sent to me?\n- Is it possible to track the card you sent me?\n- How do I track the card you sent me?"
+  },
+  {
+    "prototype_id": 34,
+    "intent_id": 11,
+    "intent": "card_arrival",
+    "examples": [
+      "My card hasn't came in the mail yet?",
+      "Is there a reason my new card hasn't arrived?",
+      "Can you tell me why I haven't received my new card?",
+      "My card hasn't arrived.",
+      "Can you tell me why I haven't received my new card yet?"
+    ],
+    "text": "Intent: card arrival\n\nRepresentative user requests:\n- My card hasn't came in the mail yet?\n- Is there a reason my new card hasn't arrived?\n- Can you tell me why I haven't received my new card?\n- My card hasn't arrived.\n- Can you tell me why I haven't received my new card yet?"
+  },
+  {
+    "prototype_id": 35,
+    "intent_id": 11,
+    "intent": "card_arrival",
+    "examples": [
+      "When will my new card arrive?",
+      "When will I recieve my new card?",
+      "When will my new card be delivered?",
+      "How long does it take for me to get my new card?",
+      "When will I get my new card?"
+    ],
+    "text": "Intent: card arrival\n\nRepresentative user requests:\n- When will my new card arrive?\n- When will I recieve my new card?\n- When will my new card be delivered?\n- How long does it take for me to get my new card?\n- When will I get my new card?"
+  },
+  {
+    "prototype_id": 36,
+    "intent_id": 12,
+    "intent": "card_delivery_estimate",
+    "examples": [
+      "Can I have it delivered on a specific date?",
+      "Can it specifically be delivered on a certain date?",
+      "Can it be delivered on a certain date?",
+      "Can i choose a specific delivery date?",
+      "Is there a specific date it can be delivered by?"
+    ],
+    "text": "Intent: card delivery estimate\n\nRepresentative user requests:\n- Can I have it delivered on a specific date?\n- Can it specifically be delivered on a certain date?\n- Can it be delivered on a certain date?\n- Can i choose a specific delivery date?\n- Is there a specific date it can be delivered by?"
+  },
+  {
+    "prototype_id": 37,
+    "intent_id": 12,
+    "intent": "card_delivery_estimate",
+    "examples": [
+      "how soon will my card arrive?",
+      "When can I expect my card to arrive?",
+      "How soon will I get my card?",
+      "When will I receive my card?",
+      "Can you tell me when my card will arrive?"
+    ],
+    "text": "Intent: card delivery estimate\n\nRepresentative user requests:\n- how soon will my card arrive?\n- When can I expect my card to arrive?\n- How soon will I get my card?\n- When will I receive my card?\n- Can you tell me when my card will arrive?"
+  },
+  {
+    "prototype_id": 38,
+    "intent_id": 12,
+    "intent": "card_delivery_estimate",
+    "examples": [
+      "How long is the delivery time to the US?",
+      "How long is delivery to the US?",
+      "How long will delivery to the US take?",
+      "How long is the delivery to the US?",
+      "How long will it take to deliver to the US?"
+    ],
+    "text": "Intent: card delivery estimate\n\nRepresentative user requests:\n- How long is the delivery time to the US?\n- How long is delivery to the US?\n- How long will delivery to the US take?\n- How long is the delivery to the US?\n- How long will it take to deliver to the US?"
+  },
+  {
+    "prototype_id": 39,
+    "intent_id": 13,
+    "intent": "card_linking",
+    "examples": [
+      "I got a new card, how do I link it?",
+      "How do I link my new card?",
+      "How do I link the new card?",
+      "How can I link the new card?",
+      "I want to link my new card. Can you help?"
+    ],
+    "text": "Intent: card linking\n\nRepresentative user requests:\n- I got a new card, how do I link it?\n- How do I link my new card?\n- How do I link the new card?\n- How can I link the new card?\n- I want to link my new card. Can you help?"
+  },
+  {
+    "prototype_id": 40,
+    "intent_id": 13,
+    "intent": "card_linking",
+    "examples": [
+      "How do I get my card on the app?",
+      "I got my card now, how do I make it show up in the app?",
+      "How do I add my card to the app once I get it?",
+      "I found my card. How can I put it into my app?",
+      "How do I add the card I just received to show up in the app?"
+    ],
+    "text": "Intent: card linking\n\nRepresentative user requests:\n- How do I get my card on the app?\n- I got my card now, how do I make it show up in the app?\n- How do I add my card to the app once I get it?\n- I found my card. How can I put it into my app?\n- How do I add the card I just received to show up in the app?"
+  },
+  {
+    "prototype_id": 41,
+    "intent_id": 13,
+    "intent": "card_linking",
+    "examples": [
+      "I want to reactivate my card, I thought I had lost it but found it again in my jacket this morning.",
+      "I thought I lost my card but I found it today, so I would like to reactivate it.",
+      "I want to reactivate my card, I found it after thinking it was lost.",
+      "I found the card I thought I lost this morning. Can I reactivate this card?",
+      "I want to reactivate my card, I thought I had lost it but found it again in my jacket."
+    ],
+    "text": "Intent: card linking\n\nRepresentative user requests:\n- I want to reactivate my card, I thought I had lost it but found it again in my jacket this morning.\n- I thought I lost my card but I found it today, so I would like to reactivate it.\n- I want to reactivate my card, I found it after thinking it was lost.\n- I found the card I thought I lost this morning. Can I reactivate this card?\n- I want to reactivate my card, I thought I had lost it but found it again in my jacket."
+  },
+  {
+    "prototype_id": 42,
+    "intent_id": 14,
+    "intent": "card_not_working",
+    "examples": [
+      "My card is broken",
+      "What do I do?  My card is broken.",
+      "What do I do if my card gets broken?",
+      "How do I fix my card if it is broken?",
+      "Help.  My card is broken."
+    ],
+    "text": "Intent: card not working\n\nRepresentative user requests:\n- My card is broken\n- What do I do?  My card is broken.\n- What do I do if my card gets broken?\n- How do I fix my card if it is broken?\n- Help.  My card is broken."
+  },
+  {
+    "prototype_id": 43,
+    "intent_id": 14,
+    "intent": "card_not_working",
+    "examples": [
+      "Why won't my card work.",
+      "My card doesn't seem to work.",
+      "My card will not work",
+      "My card seems to not be working at all.",
+      "My card is not working."
+    ],
+    "text": "Intent: card not working\n\nRepresentative user requests:\n- Why won't my card work.\n- My card doesn't seem to work.\n- My card will not work\n- My card seems to not be working at all.\n- My card is not working."
+  },
+  {
+    "prototype_id": 44,
+    "intent_id": 14,
+    "intent": "card_not_working",
+    "examples": [
+      "I tried to use my card today in the restaurant but it didn't work and just got declined. What's wrong?",
+      "Can you tell me what the problem with my card is? It was declined at a restaurant today.",
+      "Today I used my card at a restaurant and it was declined. Why?",
+      "What's going on? My card wont accept any transactions.",
+      "My card was declined at a restaurant today and I don't know what the problem is."
+    ],
+    "text": "Intent: card not working\n\nRepresentative user requests:\n- I tried to use my card today in the restaurant but it didn't work and just got declined. What's wrong?\n- Can you tell me what the problem with my card is? It was declined at a restaurant today.\n- Today I used my card at a restaurant and it was declined. Why?\n- What's going on? My card wont accept any transactions.\n- My card was declined at a restaurant today and I don't know what the problem is."
+  },
+  {
+    "prototype_id": 45,
+    "intent_id": 15,
+    "intent": "card_payment_fee_charged",
+    "examples": [
+      "I have been charged a fee that I didn't know about. Why have you charged me extra for card payments?",
+      "Why was there an additional fee on the payment I just made? I don't usually have additional fees applied to my payments.",
+      "Can you explain why my payment was charged a fee?",
+      "Why was I charged for payments? You didn't warn me about additional fees.",
+      "I was charged an extra fee for a card payment. I was unaware of these fees beforehand."
+    ],
+    "text": "Intent: card payment fee charged\n\nRepresentative user requests:\n- I have been charged a fee that I didn't know about. Why have you charged me extra for card payments?\n- Why was there an additional fee on the payment I just made? I don't usually have additional fees applied to my payments.\n- Can you explain why my payment was charged a fee?\n- Why was I charged for payments? You didn't warn me about additional fees.\n- I was charged an extra fee for a card payment. I was unaware of these fees beforehand."
+  },
+  {
+    "prototype_id": 46,
+    "intent_id": 15,
+    "intent": "card_payment_fee_charged",
+    "examples": [
+      "Why was I charged extra using my card?",
+      "Can you explain why I was charged extra when I used the card?",
+      "I received an extra charge for using the card. Why?",
+      "Please tell me why I was charged additionally when I used the card.",
+      "There was an extra charge when I used my card"
+    ],
+    "text": "Intent: card payment fee charged\n\nRepresentative user requests:\n- Why was I charged extra using my card?\n- Can you explain why I was charged extra when I used the card?\n- I received an extra charge for using the card. Why?\n- Please tell me why I was charged additionally when I used the card.\n- There was an extra charge when I used my card"
+  },
+  {
+    "prototype_id": 47,
+    "intent_id": 15,
+    "intent": "card_payment_fee_charged",
+    "examples": [
+      "How come I was charged an extra fee when paying with the card?",
+      "Why, when paying with the card, was I charged an extra fee?",
+      "Why was I charged an extra fee when paying with card?",
+      "Why was I charged an extra fee when using the card?",
+      "Why was I charged a fee for using my card"
+    ],
+    "text": "Intent: card payment fee charged\n\nRepresentative user requests:\n- How come I was charged an extra fee when paying with the card?\n- Why, when paying with the card, was I charged an extra fee?\n- Why was I charged an extra fee when paying with card?\n- Why was I charged an extra fee when using the card?\n- Why was I charged a fee for using my card"
+  },
+  {
+    "prototype_id": 48,
+    "intent_id": 16,
+    "intent": "card_payment_not_recognised",
+    "examples": [
+      "on my statement there is a payment that I don't recognise",
+      "There is a payment I don't recognize",
+      "I have just read my statement and there is a payment I don't recognise.",
+      "There is a weird payment in my statement.",
+      "My statement has a payment that I do not recall making"
+    ],
+    "text": "Intent: card payment not recognised\n\nRepresentative user requests:\n- on my statement there is a payment that I don't recognise\n- There is a payment I don't recognize\n- I have just read my statement and there is a payment I don't recognise.\n- There is a weird payment in my statement.\n- My statement has a payment that I do not recall making"
+  },
+  {
+    "prototype_id": 49,
+    "intent_id": 16,
+    "intent": "card_payment_not_recognised",
+    "examples": [
+      "There is a payment made with my card that I don't recognize at all.",
+      "There is a payment on my card that I do not recognize.",
+      "There's a payment with my card that I didn't perform. I don't know that name shown.",
+      "There is a card payment that I'm not recognizing.",
+      "There is a strange payment on my card."
+    ],
+    "text": "Intent: card payment not recognised\n\nRepresentative user requests:\n- There is a payment made with my card that I don't recognize at all.\n- There is a payment on my card that I do not recognize.\n- There's a payment with my card that I didn't perform. I don't know that name shown.\n- There is a card payment that I'm not recognizing.\n- There is a strange payment on my card."
+  },
+  {
+    "prototype_id": 50,
+    "intent_id": 16,
+    "intent": "card_payment_not_recognised",
+    "examples": [
+      "In the App I see a payment that is not mine.",
+      "There is a payment in the app I did not make",
+      "A payment shows up on the app that I never made.",
+      "There has been a payment  in the App that has not be done by me.",
+      "I'm checking the app and I see a payment that's not mine."
+    ],
+    "text": "Intent: card payment not recognised\n\nRepresentative user requests:\n- In the App I see a payment that is not mine.\n- There is a payment in the app I did not make\n- A payment shows up on the app that I never made.\n- There has been a payment  in the App that has not be done by me.\n- I'm checking the app and I see a payment that's not mine."
+  },
+  {
+    "prototype_id": 51,
+    "intent_id": 17,
+    "intent": "card_payment_wrong_exchange_rate",
+    "examples": [
+      "I bought an item and the exchange rate was wrong.",
+      "The exchange rate is incorrect for something I bought",
+      "The exchange rate was incorrect for an item I bought.",
+      "The wrong exchange rate was used when I purchased an item.",
+      "The exchange rate was not correct for the item I bought."
+    ],
+    "text": "Intent: card payment wrong exchange rate\n\nRepresentative user requests:\n- I bought an item and the exchange rate was wrong.\n- The exchange rate is incorrect for something I bought\n- The exchange rate was incorrect for an item I bought.\n- The wrong exchange rate was used when I purchased an item.\n- The exchange rate was not correct for the item I bought."
+  },
+  {
+    "prototype_id": 52,
+    "intent_id": 17,
+    "intent": "card_payment_wrong_exchange_rate",
+    "examples": [
+      "Last Saturday, I made a payment and the exchange rate was wrong.  I was charged too much.",
+      "I wasn't charged the correct exchange rate for an item I purchased.",
+      "Last Saturday, I was charged extra for the exchange rate on my payment. Is something wrong?",
+      "I was charged the wrong exchange rate on a purchase",
+      "Seems like the exchange rate for my payment last Saturday was wrong. I was charged extra."
+    ],
+    "text": "Intent: card payment wrong exchange rate\n\nRepresentative user requests:\n- Last Saturday, I made a payment and the exchange rate was wrong.  I was charged too much.\n- I wasn't charged the correct exchange rate for an item I purchased.\n- Last Saturday, I was charged extra for the exchange rate on my payment. Is something wrong?\n- I was charged the wrong exchange rate on a purchase\n- Seems like the exchange rate for my payment last Saturday was wrong. I was charged extra."
+  },
+  {
+    "prototype_id": 53,
+    "intent_id": 17,
+    "intent": "card_payment_wrong_exchange_rate",
+    "examples": [
+      "The exchange rate is incorrect for my payment.",
+      "I think the exchange rate on my card payment is incorrect.",
+      "In regards to my card payment, the exchange rate is incorrect.",
+      "Why is the exchange rate for my payment incorrect?",
+      "The exchange rate from my card payment isn't right."
+    ],
+    "text": "Intent: card payment wrong exchange rate\n\nRepresentative user requests:\n- The exchange rate is incorrect for my payment.\n- I think the exchange rate on my card payment is incorrect.\n- In regards to my card payment, the exchange rate is incorrect.\n- Why is the exchange rate for my payment incorrect?\n- The exchange rate from my card payment isn't right."
+  },
+  {
+    "prototype_id": 54,
+    "intent_id": 18,
+    "intent": "card_swallowed",
+    "examples": [
+      "I can't get my card out of the ATM, what should I do now?",
+      "What do I do if I can't get my card out of the ATM?",
+      "How can I get my card out of the ATM?",
+      "My card got trapped inside an ATM, what should I do?",
+      "My card is stuck inside the ATM, what am I supposed to do?"
+    ],
+    "text": "Intent: card swallowed\n\nRepresentative user requests:\n- I can't get my card out of the ATM, what should I do now?\n- What do I do if I can't get my card out of the ATM?\n- How can I get my card out of the ATM?\n- My card got trapped inside an ATM, what should I do?\n- My card is stuck inside the ATM, what am I supposed to do?"
+  },
+  {
+    "prototype_id": 55,
+    "intent_id": 18,
+    "intent": "card_swallowed",
+    "examples": [
+      "The ATM took my card.",
+      "The ATM didnt return my card!",
+      "The ATM did not give me my card back?",
+      "What do I do?  The ATM took my card!",
+      "What do I do if the ATM took my card?"
+    ],
+    "text": "Intent: card swallowed\n\nRepresentative user requests:\n- The ATM took my card.\n- The ATM didnt return my card!\n- The ATM did not give me my card back?\n- What do I do?  The ATM took my card!\n- What do I do if the ATM took my card?"
+  },
+  {
+    "prototype_id": 56,
+    "intent_id": 18,
+    "intent": "card_swallowed",
+    "examples": [
+      "How do I get my card back quickly from a bank machine that it?",
+      "The bank machine didn't give my card back how do I get a new one fast?",
+      "Your machine took my card. How do I get it back?",
+      "My card was eaten by the cash machine what do I do?",
+      "How do I get a new card as your machine swallowed mine!"
+    ],
+    "text": "Intent: card swallowed\n\nRepresentative user requests:\n- How do I get my card back quickly from a bank machine that it?\n- The bank machine didn't give my card back how do I get a new one fast?\n- Your machine took my card. How do I get it back?\n- My card was eaten by the cash machine what do I do?\n- How do I get a new card as your machine swallowed mine!"
+  },
+  {
+    "prototype_id": 57,
+    "intent_id": 19,
+    "intent": "cash_withdrawal_charge",
+    "examples": [
+      "Why am I charged a fee for getting cash?",
+      "Why did I get a fee for getting cash?",
+      "While getting cash, I was charged a fee.",
+      "Why was I charged for getting cash?",
+      "When I got cash I was charged an extra fee!  Explain!"
+    ],
+    "text": "Intent: cash withdrawal charge\n\nRepresentative user requests:\n- Why am I charged a fee for getting cash?\n- Why did I get a fee for getting cash?\n- While getting cash, I was charged a fee.\n- Why was I charged for getting cash?\n- When I got cash I was charged an extra fee!  Explain!"
+  },
+  {
+    "prototype_id": 58,
+    "intent_id": 19,
+    "intent": "cash_withdrawal_charge",
+    "examples": [
+      "Why have I been charged a fee for cash withdrawal?",
+      "Why was I charged a fee on a cash withdrawal?",
+      "Why was I charged for cash withdrawal?",
+      "I was charged a fee when withdrawing cash, can you explain why?",
+      "Why was there a fee on my cash withdrawal?"
+    ],
+    "text": "Intent: cash withdrawal charge\n\nRepresentative user requests:\n- Why have I been charged a fee for cash withdrawal?\n- Why was I charged a fee on a cash withdrawal?\n- Why was I charged for cash withdrawal?\n- I was charged a fee when withdrawing cash, can you explain why?\n- Why was there a fee on my cash withdrawal?"
+  },
+  {
+    "prototype_id": 59,
+    "intent_id": 19,
+    "intent": "cash_withdrawal_charge",
+    "examples": [
+      "Why was I charged an extra fee when using an ATM?",
+      "Why did using an ATM cause me to have an extra fee charged?",
+      "Why is it I am charged an extra fee when I use the ATM?",
+      "Is there a reason I was charged an extra fee for using the ATM?",
+      "Why did using an ATM cause me to be charged an additional fee?"
+    ],
+    "text": "Intent: cash withdrawal charge\n\nRepresentative user requests:\n- Why was I charged an extra fee when using an ATM?\n- Why did using an ATM cause me to have an extra fee charged?\n- Why is it I am charged an extra fee when I use the ATM?\n- Is there a reason I was charged an extra fee for using the ATM?\n- Why did using an ATM cause me to be charged an additional fee?"
+  },
+  {
+    "prototype_id": 60,
+    "intent_id": 20,
+    "intent": "cash_withdrawal_not_recognised",
+    "examples": [
+      "There's a cash withdrawal on my account that I didn't make",
+      "There's a cash withdrawal I didn't make",
+      "There's a cash withdrawal I am certain I did not make",
+      "A cash withdrawal has been done that I didn't do.",
+      "There is a cash withdrawal in my account that isn't mine."
+    ],
+    "text": "Intent: cash withdrawal not recognised\n\nRepresentative user requests:\n- There's a cash withdrawal on my account that I didn't make\n- There's a cash withdrawal I didn't make\n- There's a cash withdrawal I am certain I did not make\n- A cash withdrawal has been done that I didn't do.\n- There is a cash withdrawal in my account that isn't mine."
+  },
+  {
+    "prototype_id": 61,
+    "intent_id": 20,
+    "intent": "cash_withdrawal_not_recognised",
+    "examples": [
+      "Help! I think someone has made a cash withdrawal with my card!",
+      "Someone has copied my card. I have my card with me, but someone just made a 500£ cash withdrawal. Please help now.",
+      "Help! I think someone has a copy of my card - I still have my card, but a five hundred pound cash withdrawal that I didn't authorize is shown on my account.",
+      "Someone has a copy of my card. I have my card with me, but someone just made a 500£ cash withdrawal. Help me.",
+      "I think somebody made an unauthorized copy of my card.  My account has a cash withdrawal for 500£ that I did not make.  Please help."
+    ],
+    "text": "Intent: cash withdrawal not recognised\n\nRepresentative user requests:\n- Help! I think someone has made a cash withdrawal with my card!\n- Someone has copied my card. I have my card with me, but someone just made a 500£ cash withdrawal. Please help now.\n- Help! I think someone has a copy of my card - I still have my card, but a five hundred pound cash withdrawal that I didn't authorize is shown on my account.\n- Someone has a copy of my card. I have my card with me, but someone just made a 500£ cash withdrawal. Help me.\n- I think somebody made an unauthorized copy of my card.  My account has a cash withdrawal for 500£ that I did not make.  Please help."
+  },
+  {
+    "prototype_id": 62,
+    "intent_id": 20,
+    "intent": "cash_withdrawal_not_recognised",
+    "examples": [
+      "I see a cash withdrawal in the app that I did not do.",
+      "The app is showing a cash withdrawal that I didn't make.",
+      "I am seeing in the App a some cash withdrawal that I did not do",
+      "Some cash was withdrawn in the app, but I did not do it.",
+      "I am seeing inside the App a some cash withdrawal that is not mine"
+    ],
+    "text": "Intent: cash withdrawal not recognised\n\nRepresentative user requests:\n- I see a cash withdrawal in the app that I did not do.\n- The app is showing a cash withdrawal that I didn't make.\n- I am seeing in the App a some cash withdrawal that I did not do\n- Some cash was withdrawn in the app, but I did not do it.\n- I am seeing inside the App a some cash withdrawal that is not mine"
+  },
+  {
+    "prototype_id": 63,
+    "intent_id": 21,
+    "intent": "change_pin",
+    "examples": [
+      "Can I change my PIN without going to a bank?",
+      "Can I change my PIN?",
+      "Can I change my PIN at my local bank?",
+      "Can I change my PIN if I want to?",
+      "Do I have to go to the bank to change my PIN?"
+    ],
+    "text": "Intent: change pin\n\nRepresentative user requests:\n- Can I change my PIN without going to a bank?\n- Can I change my PIN?\n- Can I change my PIN at my local bank?\n- Can I change my PIN if I want to?\n- Do I have to go to the bank to change my PIN?"
+  },
+  {
+    "prototype_id": 64,
+    "intent_id": 21,
+    "intent": "change_pin",
+    "examples": [
+      "Can I change my PIN at any ATM?",
+      "Can I change my pin at ATMs?  If so, what ones?",
+      "Can I change my PIN at any cash machines?",
+      "Can I change my pin at an atm?",
+      "At what ATM can I change my PIN?"
+    ],
+    "text": "Intent: change pin\n\nRepresentative user requests:\n- Can I change my PIN at any ATM?\n- Can I change my pin at ATMs?  If so, what ones?\n- Can I change my PIN at any cash machines?\n- Can I change my pin at an atm?\n- At what ATM can I change my PIN?"
+  },
+  {
+    "prototype_id": 65,
+    "intent_id": 21,
+    "intent": "change_pin",
+    "examples": [
+      "How can I change my PIN?  Help.",
+      "How do I go about changing my PIN?",
+      "Can you tell me how to change my PIN?",
+      "I want to change my PIN.",
+      "I really need to know how to change my pin."
+    ],
+    "text": "Intent: change pin\n\nRepresentative user requests:\n- How can I change my PIN?  Help.\n- How do I go about changing my PIN?\n- Can you tell me how to change my PIN?\n- I want to change my PIN.\n- I really need to know how to change my pin."
+  },
+  {
+    "prototype_id": 66,
+    "intent_id": 22,
+    "intent": "compromised_card",
+    "examples": [
+      "How do I stop fraud to my card?",
+      "How do I report fraud on my card?",
+      "I think someone stole my card number and brought stuff in different places that I have never been to. I need to suspend any further purchase on my credit card.",
+      "My card info was stolen, what do I do?",
+      "My card has been compromised. I see a bunch of online shopping charges that I didn't make. I need to freeze it immediately."
+    ],
+    "text": "Intent: compromised card\n\nRepresentative user requests:\n- How do I stop fraud to my card?\n- How do I report fraud on my card?\n- I think someone stole my card number and brought stuff in different places that I have never been to. I need to suspend any further purchase on my credit card.\n- My card info was stolen, what do I do?\n- My card has been compromised. I see a bunch of online shopping charges that I didn't make. I need to freeze it immediately."
+  },
+  {
+    "prototype_id": 67,
+    "intent_id": 22,
+    "intent": "compromised_card",
+    "examples": [
+      "Someone might be using my card.  What should I do?",
+      "I think someone is using my card without my permission!",
+      "I think someone else is using my card.",
+      "Someone else might be using my card without my permission.",
+      "Someone used my card without my permission."
+    ],
+    "text": "Intent: compromised card\n\nRepresentative user requests:\n- Someone might be using my card.  What should I do?\n- I think someone is using my card without my permission!\n- I think someone else is using my card.\n- Someone else might be using my card without my permission.\n- Someone used my card without my permission."
+  },
+  {
+    "prototype_id": 68,
+    "intent_id": 22,
+    "intent": "compromised_card",
+    "examples": [
+      "Someone is making transactions on my account, I think they took my card information.",
+      "I see some transactions that I don't recognize.  I think someone stole my details.",
+      "i didnt make these transactions, i think my card details might be stolen",
+      "i dont recognise some of these transactions, i think someone has my card details",
+      "Someone must have found my card details as I don't recognize these transactions."
+    ],
+    "text": "Intent: compromised card\n\nRepresentative user requests:\n- Someone is making transactions on my account, I think they took my card information.\n- I see some transactions that I don't recognize.  I think someone stole my details.\n- i didnt make these transactions, i think my card details might be stolen\n- i dont recognise some of these transactions, i think someone has my card details\n- Someone must have found my card details as I don't recognize these transactions."
+  },
+  {
+    "prototype_id": 69,
+    "intent_id": 23,
+    "intent": "contactless_not_working",
+    "examples": [
+      "How can i get new card?",
+      "how to get new card?",
+      "Any charges applicable for new card?",
+      "How can I fix my card if the contactless function didn't work this morning?",
+      "how many days processing new card?"
+    ],
+    "text": "Intent: contactless not working\n\nRepresentative user requests:\n- How can i get new card?\n- how to get new card?\n- Any charges applicable for new card?\n- How can I fix my card if the contactless function didn't work this morning?\n- how many days processing new card?"
+  },
+  {
+    "prototype_id": 70,
+    "intent_id": 23,
+    "intent": "contactless_not_working",
+    "examples": [
+      "I'm confused. My contactless is suddenly not working anywhere that I try to use it. How do I fix it?",
+      "Why is my contactless not working?",
+      "How do I troubleshoot when contactless doesn't work?",
+      "My contactless stopped working today for no good reason. It's not working no matter where I try to use it. Can you please help me fix it?",
+      "I'm confused ass to why my contactless is not working."
+    ],
+    "text": "Intent: contactless not working\n\nRepresentative user requests:\n- I'm confused. My contactless is suddenly not working anywhere that I try to use it. How do I fix it?\n- Why is my contactless not working?\n- How do I troubleshoot when contactless doesn't work?\n- My contactless stopped working today for no good reason. It's not working no matter where I try to use it. Can you please help me fix it?\n- I'm confused ass to why my contactless is not working."
+  },
+  {
+    "prototype_id": 71,
+    "intent_id": 23,
+    "intent": "contactless_not_working",
+    "examples": [
+      "My contactless payments don't work.",
+      "I can't get a contactless payment to work.",
+      "The contactless payments are not working.",
+      "Contactless payments need to be enabled for my card.",
+      "Help me to set up contactless payments."
+    ],
+    "text": "Intent: contactless not working\n\nRepresentative user requests:\n- My contactless payments don't work.\n- I can't get a contactless payment to work.\n- The contactless payments are not working.\n- Contactless payments need to be enabled for my card.\n- Help me to set up contactless payments."
+  },
+  {
+    "prototype_id": 72,
+    "intent_id": 24,
+    "intent": "country_support",
+    "examples": [
+      "Can I get a card? I live in the US.",
+      "I live in the EU - can I get a card?",
+      "I live in the UK. Can I get a card?",
+      "Can I get a card although I'm not in the UK",
+      "can i get a card if i live in the US?"
+    ],
+    "text": "Intent: country support\n\nRepresentative user requests:\n- Can I get a card? I live in the US.\n- I live in the EU - can I get a card?\n- I live in the UK. Can I get a card?\n- Can I get a card although I'm not in the UK\n- can i get a card if i live in the US?"
+  },
+  {
+    "prototype_id": 73,
+    "intent_id": 24,
+    "intent": "country_support",
+    "examples": [
+      "What are your supported countries?",
+      "Which countries do you currently support?",
+      "Which countries do you support?",
+      "Can you tell me what countries you offer support for?",
+      "What are the countries you support."
+    ],
+    "text": "Intent: country support\n\nRepresentative user requests:\n- What are your supported countries?\n- Which countries do you currently support?\n- Which countries do you support?\n- Can you tell me what countries you offer support for?\n- What are the countries you support."
+  },
+  {
+    "prototype_id": 74,
+    "intent_id": 24,
+    "intent": "country_support",
+    "examples": [
+      "What countries do you operate in?",
+      "Which countries do you operate in",
+      "What are the countries that you operate in?",
+      "What countries can I use your services?",
+      "You operate in which countries?"
+    ],
+    "text": "Intent: country support\n\nRepresentative user requests:\n- What countries do you operate in?\n- Which countries do you operate in\n- What are the countries that you operate in?\n- What countries can I use your services?\n- You operate in which countries?"
+  },
+  {
+    "prototype_id": 75,
+    "intent_id": 25,
+    "intent": "declined_card_payment",
+    "examples": [
+      "Why has my card been declined?  whats the deal?",
+      "Why has my card been declined?",
+      "Why has my card declined",
+      "Can you tell me why my card keeps getting declined every time I try to use it?",
+      "I am very upset that i went to use my new card today and it kept getting declined. Why is this happening and what do I do to not have it declined?"
+    ],
+    "text": "Intent: declined card payment\n\nRepresentative user requests:\n- Why has my card been declined?  whats the deal?\n- Why has my card been declined?\n- Why has my card declined\n- Can you tell me why my card keeps getting declined every time I try to use it?\n- I am very upset that i went to use my new card today and it kept getting declined. Why is this happening and what do I do to not have it declined?"
+  },
+  {
+    "prototype_id": 76,
+    "intent_id": 25,
+    "intent": "declined_card_payment",
+    "examples": [
+      "Why did my card payment not work?",
+      "Can you tell me why my card payment did not work?",
+      "I don't know why my card payment did not work",
+      "Could you please tell me why my card payment didn't work?",
+      "Could you explain why my card payment did not work?"
+    ],
+    "text": "Intent: declined card payment\n\nRepresentative user requests:\n- Why did my card payment not work?\n- Can you tell me why my card payment did not work?\n- I don't know why my card payment did not work\n- Could you please tell me why my card payment didn't work?\n- Could you explain why my card payment did not work?"
+  },
+  {
+    "prototype_id": 77,
+    "intent_id": 25,
+    "intent": "declined_card_payment",
+    "examples": [
+      "Do you know why my card payment has been declined?",
+      "my card payment has been declined, do you know why?",
+      "Why has my payment been declined? I paid by card.",
+      "My payment card was declined - could you tell me why?",
+      "How come my card payment has been declined?"
+    ],
+    "text": "Intent: declined card payment\n\nRepresentative user requests:\n- Do you know why my card payment has been declined?\n- my card payment has been declined, do you know why?\n- Why has my payment been declined? I paid by card.\n- My payment card was declined - could you tell me why?\n- How come my card payment has been declined?"
+  },
+  {
+    "prototype_id": 78,
+    "intent_id": 26,
+    "intent": "declined_cash_withdrawal",
+    "examples": [
+      "The ATM will not let me get cash, WHY?",
+      "Why was I not able to take cash from the ATM?",
+      "Why was I not able to get cash from the ATM?",
+      "Why is the ATM not allowing me to get cash?",
+      "The ATM didnt let me get cash"
+    ],
+    "text": "Intent: declined cash withdrawal\n\nRepresentative user requests:\n- The ATM will not let me get cash, WHY?\n- Why was I not able to take cash from the ATM?\n- Why was I not able to get cash from the ATM?\n- Why is the ATM not allowing me to get cash?\n- The ATM didnt let me get cash"
+  },
+  {
+    "prototype_id": 79,
+    "intent_id": 26,
+    "intent": "declined_cash_withdrawal",
+    "examples": [
+      "I tried to withdraw cash and got declined, why is that?",
+      "My cash withdrawal was declined.  Why?",
+      "My cash withdrawal was declined, why?",
+      "Could you tell me why my cash withdrawal was declined?",
+      "Why do I get declined when I try to withdraw cash?"
+    ],
+    "text": "Intent: declined cash withdrawal\n\nRepresentative user requests:\n- I tried to withdraw cash and got declined, why is that?\n- My cash withdrawal was declined.  Why?\n- My cash withdrawal was declined, why?\n- Could you tell me why my cash withdrawal was declined?\n- Why do I get declined when I try to withdraw cash?"
+  },
+  {
+    "prototype_id": 80,
+    "intent_id": 26,
+    "intent": "declined_cash_withdrawal",
+    "examples": [
+      "I can't get money out of the ATM. Is my card actually working? It's the first time I tried using it",
+      "Is my card working? It's the first time I tried using it I tried to get money out of an ATM, but got nothing.",
+      "Is there something wrong with my ATM Card?  Tried using it earlier and it did not work.",
+      "My card doesn't work. I can't get cash out at an ATM",
+      "I tried to use the ATM today but it would not accept my card."
+    ],
+    "text": "Intent: declined cash withdrawal\n\nRepresentative user requests:\n- I can't get money out of the ATM. Is my card actually working? It's the first time I tried using it\n- Is my card working? It's the first time I tried using it I tried to get money out of an ATM, but got nothing.\n- Is there something wrong with my ATM Card?  Tried using it earlier and it did not work.\n- My card doesn't work. I can't get cash out at an ATM\n- I tried to use the ATM today but it would not accept my card."
+  },
+  {
+    "prototype_id": 81,
+    "intent_id": 27,
+    "intent": "declined_transfer",
+    "examples": [
+      "I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's wrong?",
+      "I tried to buy something online yesterday and got a message saying declined. I tried again today and got the same message. What's the problem?",
+      "I tried to buy something online yesterday and was told declined. I got the same error today after trying again. What is the problem?",
+      "I tried to buy something over the Internet yesterday and got a declined error. I tried again today and got the same message. What is the issue?",
+      "Why am I getting declines when trying to make a purchase online?"
+    ],
+    "text": "Intent: declined transfer\n\nRepresentative user requests:\n- I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's wrong?\n- I tried to buy something online yesterday and got a message saying declined. I tried again today and got the same message. What's the problem?\n- I tried to buy something online yesterday and was told declined. I got the same error today after trying again. What is the problem?\n- I tried to buy something over the Internet yesterday and got a declined error. I tried again today and got the same message. What is the issue?\n- Why am I getting declines when trying to make a purchase online?"
+  },
+  {
+    "prototype_id": 82,
+    "intent_id": 27,
+    "intent": "declined_transfer",
+    "examples": [
+      "how come my transfer declined",
+      "How come my transfer got declined",
+      "My transfer was declined, why is that?",
+      "Why has my transfer been declined?",
+      "Why did my transfer get declined?"
+    ],
+    "text": "Intent: declined transfer\n\nRepresentative user requests:\n- how come my transfer declined\n- How come my transfer got declined\n- My transfer was declined, why is that?\n- Why has my transfer been declined?\n- Why did my transfer get declined?"
+  },
+  {
+    "prototype_id": 83,
+    "intent_id": 27,
+    "intent": "declined_transfer",
+    "examples": [
+      "Why are my transfers being declined? It normally works but now it's declining my card. I've tried it a few times but it's still not working.",
+      "It seems you keep declining my transfers. Before, it's always worked very well.Just now when I tried to buy something the card was declined. I tried more than once and it was the same thing each time.",
+      "I don't know what's going on but all of my transfers keep getting declined. I have checked over the recipient details twice. These details are all correct.",
+      "Please check and let me know why my transfers are getting declined.",
+      "Why are my transfers getting declined?  I havent had a problem in the past."
+    ],
+    "text": "Intent: declined transfer\n\nRepresentative user requests:\n- Why are my transfers being declined? It normally works but now it's declining my card. I've tried it a few times but it's still not working.\n- It seems you keep declining my transfers. Before, it's always worked very well.Just now when I tried to buy something the card was declined. I tried more than once and it was the same thing each time.\n- I don't know what's going on but all of my transfers keep getting declined. I have checked over the recipient details twice. These details are all correct.\n- Please check and let me know why my transfers are getting declined.\n- Why are my transfers getting declined?  I havent had a problem in the past."
+  },
+  {
+    "prototype_id": 84,
+    "intent_id": 28,
+    "intent": "direct_debit_payment_not_recognised",
+    "examples": [
+      "I see a direct debit payment on my app that I did not do",
+      "In my app, a direct debit payment that I didn't do shows up.",
+      "On my app I can see that a direct debit payment that I didn't do, appears.",
+      "The app is showing a direct debit payment that I never made",
+      "The app shows Direct Debit payments that I didn't make"
+    ],
+    "text": "Intent: direct debit payment not recognised\n\nRepresentative user requests:\n- I see a direct debit payment on my app that I did not do\n- In my app, a direct debit payment that I didn't do shows up.\n- On my app I can see that a direct debit payment that I didn't do, appears.\n- The app is showing a direct debit payment that I never made\n- The app shows Direct Debit payments that I didn't make"
+  },
+  {
+    "prototype_id": 85,
+    "intent_id": 28,
+    "intent": "direct_debit_payment_not_recognised",
+    "examples": [
+      "I have gone through my statements and noticed there is a large payment that I did not make. Can i still dispute the payment? its been a while",
+      "I would like to dispute a payment I didnt make",
+      "I just found a payment from a while back in my account that I didn't make.  Can I still dispute it even though it was a couple of months ago?",
+      "My accounts been charged a payment for something I didn't make.",
+      "My account was charged a debit payment I don't recognize."
+    ],
+    "text": "Intent: direct debit payment not recognised\n\nRepresentative user requests:\n- I have gone through my statements and noticed there is a large payment that I did not make. Can i still dispute the payment? its been a while\n- I would like to dispute a payment I didnt make\n- I just found a payment from a while back in my account that I didn't make.  Can I still dispute it even though it was a couple of months ago?\n- My accounts been charged a payment for something I didn't make.\n- My account was charged a debit payment I don't recognize."
+  },
+  {
+    "prototype_id": 86,
+    "intent_id": 28,
+    "intent": "direct_debit_payment_not_recognised",
+    "examples": [
+      "There is a direct debit charge on my account that I don't recognize.",
+      "There is a direct debit that I didn't set up, what should I do?",
+      "There is a direct debit payment that I did not make.",
+      "I have a direct debit I didn't make",
+      "I didn't initiate a direct debit that I see on my account"
+    ],
+    "text": "Intent: direct debit payment not recognised\n\nRepresentative user requests:\n- There is a direct debit charge on my account that I don't recognize.\n- There is a direct debit that I didn't set up, what should I do?\n- There is a direct debit payment that I did not make.\n- I have a direct debit I didn't make\n- I didn't initiate a direct debit that I see on my account"
+  },
+  {
+    "prototype_id": 87,
+    "intent_id": 29,
+    "intent": "disposable_card_limits",
+    "examples": [
+      "What are the restrictions of the disposable cards?",
+      "What sort of restrictions are there for the disposable cards?",
+      "For the disposable cards, what are the restrictions?",
+      "What are the disposable cards restrictions?",
+      "Can you tell me the restrictions for the disposable cards?"
+    ],
+    "text": "Intent: disposable card limits\n\nRepresentative user requests:\n- What are the restrictions of the disposable cards?\n- What sort of restrictions are there for the disposable cards?\n- For the disposable cards, what are the restrictions?\n- What are the disposable cards restrictions?\n- Can you tell me the restrictions for the disposable cards?"
+  },
+  {
+    "prototype_id": 88,
+    "intent_id": 29,
+    "intent": "disposable_card_limits",
+    "examples": [
+      "what is the amount of disposable cards I can have?",
+      "What is the limits on the number of disposable cards I can have?",
+      "How many disposable cards can I have at one time?",
+      "How many transactions can I do with a disposable card?",
+      "Is there a limit to the number of disposable cards I can have?"
+    ],
+    "text": "Intent: disposable card limits\n\nRepresentative user requests:\n- what is the amount of disposable cards I can have?\n- What is the limits on the number of disposable cards I can have?\n- How many disposable cards can I have at one time?\n- How many transactions can I do with a disposable card?\n- Is there a limit to the number of disposable cards I can have?"
+  },
+  {
+    "prototype_id": 89,
+    "intent_id": 29,
+    "intent": "disposable_card_limits",
+    "examples": [
+      "Can you tell me if there are limits to disposable virtual cards?",
+      "Can you tell me more about limits to disposable virtual cards?",
+      "What's the limit for disposable virtual cards?",
+      "Are there any limits to using disposable virtual cards?",
+      "What are the disposable virtual card limits?"
+    ],
+    "text": "Intent: disposable card limits\n\nRepresentative user requests:\n- Can you tell me if there are limits to disposable virtual cards?\n- Can you tell me more about limits to disposable virtual cards?\n- What's the limit for disposable virtual cards?\n- Are there any limits to using disposable virtual cards?\n- What are the disposable virtual card limits?"
+  },
+  {
+    "prototype_id": 90,
+    "intent_id": 30,
+    "intent": "edit_personal_details",
+    "examples": [
+      "Where can I modify my details?",
+      "How do I modify my details?",
+      "How to modify my details.",
+      "How would I be able to make changes to my personal details?",
+      "How do I edit my personal details?"
+    ],
+    "text": "Intent: edit personal details\n\nRepresentative user requests:\n- Where can I modify my details?\n- How do I modify my details?\n- How to modify my details.\n- How would I be able to make changes to my personal details?\n- How do I edit my personal details?"
+  },
+  {
+    "prototype_id": 91,
+    "intent_id": 30,
+    "intent": "edit_personal_details",
+    "examples": [
+      "I need to change my address",
+      "How do I change my address ?",
+      "How can I change my address?",
+      "I moved and would like to change my address.",
+      "How do I go about changing my address?"
+    ],
+    "text": "Intent: edit personal details\n\nRepresentative user requests:\n- I need to change my address\n- How do I change my address ?\n- How can I change my address?\n- I moved and would like to change my address.\n- How do I go about changing my address?"
+  },
+  {
+    "prototype_id": 92,
+    "intent_id": 30,
+    "intent": "edit_personal_details",
+    "examples": [
+      "I need to change my name, since i just got married",
+      "I just got married and I need to change my name",
+      "Since I just got married I need to change my name.",
+      "Since I got married, I need to change my name.",
+      "I got married and need to change my name."
+    ],
+    "text": "Intent: edit personal details\n\nRepresentative user requests:\n- I need to change my name, since i just got married\n- I just got married and I need to change my name\n- Since I just got married I need to change my name.\n- Since I got married, I need to change my name.\n- I got married and need to change my name."
+  },
+  {
+    "prototype_id": 93,
+    "intent_id": 31,
+    "intent": "exchange_charge",
+    "examples": [
+      "Do you charge extra for exchanging currencies?",
+      "Is there an additional charge to exchange currencies?",
+      "Is there a fee for exchanging currency?",
+      "Is there a charge for exchanging foreign currency?",
+      "When exchanging currencies, is there an extra fee?"
+    ],
+    "text": "Intent: exchange charge\n\nRepresentative user requests:\n- Do you charge extra for exchanging currencies?\n- Is there an additional charge to exchange currencies?\n- Is there a fee for exchanging currency?\n- Is there a charge for exchanging foreign currency?\n- When exchanging currencies, is there an extra fee?"
+  },
+  {
+    "prototype_id": 94,
+    "intent_id": 31,
+    "intent": "exchange_charge",
+    "examples": [
+      "If I exchange currencies frequently, is there a discount?",
+      "If I exchange currencies on a regular basis, is there a discount?",
+      "I exchange currencies a lot.  Can I get a discount?",
+      "Are there any discounts in exchanging currencies frequently?",
+      "Can I have a discount if I exchange currency often?"
+    ],
+    "text": "Intent: exchange charge\n\nRepresentative user requests:\n- If I exchange currencies frequently, is there a discount?\n- If I exchange currencies on a regular basis, is there a discount?\n- I exchange currencies a lot.  Can I get a discount?\n- Are there any discounts in exchanging currencies frequently?\n- Can I have a discount if I exchange currency often?"
+  },
+  {
+    "prototype_id": 95,
+    "intent_id": 31,
+    "intent": "exchange_charge",
+    "examples": [
+      "What's the exchange fee?",
+      "Can you tell me what the exchange fee is?",
+      "How much is the exchange fee?",
+      "What exactly is the exchange fee?",
+      "Please tell me what the exchange fee is."
+    ],
+    "text": "Intent: exchange charge\n\nRepresentative user requests:\n- What's the exchange fee?\n- Can you tell me what the exchange fee is?\n- How much is the exchange fee?\n- What exactly is the exchange fee?\n- Please tell me what the exchange fee is."
+  },
+  {
+    "prototype_id": 96,
+    "intent_id": 32,
+    "intent": "exchange_rate",
+    "examples": [
+      "What are the exchange rates?",
+      "What are you exchange rates?",
+      "Can you tell me your exchange rates?",
+      "what are your exchange rates at?",
+      "Could you tell me what your exchange rates are?"
+    ],
+    "text": "Intent: exchange rate\n\nRepresentative user requests:\n- What are the exchange rates?\n- What are you exchange rates?\n- Can you tell me your exchange rates?\n- what are your exchange rates at?\n- Could you tell me what your exchange rates are?"
+  },
+  {
+    "prototype_id": 97,
+    "intent_id": 32,
+    "intent": "exchange_rate",
+    "examples": [
+      "How do you determine the exchange rate?",
+      "How do you determine exchange rates?",
+      "How are your exchange rates calculated?",
+      "How do you calculate exchange rates?",
+      "How do you determine your exchange rates?"
+    ],
+    "text": "Intent: exchange rate\n\nRepresentative user requests:\n- How do you determine the exchange rate?\n- How do you determine exchange rates?\n- How are your exchange rates calculated?\n- How do you calculate exchange rates?\n- How do you determine your exchange rates?"
+  },
+  {
+    "prototype_id": 98,
+    "intent_id": 32,
+    "intent": "exchange_rate",
+    "examples": [
+      "How do you do exchanges?",
+      "What's the process for exchanges?",
+      "How do you do currency exchanges?",
+      "What is the exchange looking like?",
+      "how do you get exchange rates"
+    ],
+    "text": "Intent: exchange rate\n\nRepresentative user requests:\n- How do you do exchanges?\n- What's the process for exchanges?\n- How do you do currency exchanges?\n- What is the exchange looking like?\n- how do you get exchange rates"
+  },
+  {
+    "prototype_id": 99,
+    "intent_id": 33,
+    "intent": "exchange_via_app",
+    "examples": [
+      "how can i exchange currencies",
+      "How to exchange my currency",
+      "What do I do to exchange currency?",
+      "How can I change to another currency?",
+      "need to exchange currencies"
+    ],
+    "text": "Intent: exchange via app\n\nRepresentative user requests:\n- how can i exchange currencies\n- How to exchange my currency\n- What do I do to exchange currency?\n- How can I change to another currency?\n- need to exchange currencies"
+  },
+  {
+    "prototype_id": 100,
+    "intent_id": 33,
+    "intent": "exchange_via_app",
+    "examples": [
+      "Instead of GBP, how do I exchange for AUD?",
+      "How do I change to AUD from GBP?",
+      "How can I exchange GBP for AUD?",
+      "How do I exchange AUD for GBP?",
+      "How can I exchange AUD for GBP?"
+    ],
+    "text": "Intent: exchange via app\n\nRepresentative user requests:\n- Instead of GBP, how do I exchange for AUD?\n- How do I change to AUD from GBP?\n- How can I exchange GBP for AUD?\n- How do I exchange AUD for GBP?\n- How can I exchange AUD for GBP?"
+  },
+  {
+    "prototype_id": 101,
+    "intent_id": 33,
+    "intent": "exchange_via_app",
+    "examples": [
+      "Can I exchange currencies with the app?",
+      "Is it possible to exchange currencies using the app?",
+      "I need to exchange between different currencies, like GBP and USD. Can I do that with your app?",
+      "Is it possible to exchange currencies on the app?",
+      "Can I use this app to exchange currencies?"
+    ],
+    "text": "Intent: exchange via app\n\nRepresentative user requests:\n- Can I exchange currencies with the app?\n- Is it possible to exchange currencies using the app?\n- I need to exchange between different currencies, like GBP and USD. Can I do that with your app?\n- Is it possible to exchange currencies on the app?\n- Can I use this app to exchange currencies?"
+  },
+  {
+    "prototype_id": 102,
+    "intent_id": 34,
+    "intent": "extra_charge_on_statement",
+    "examples": [
+      "Why is there a charge for $1 on my account?",
+      "What is this $1 charge on my account?",
+      "Can you tell me about why the account I have was charged an extra 1$",
+      "I have no idea why there is a dollar that has been charged to my account.",
+      "Can you tell me why I was charged $1 for a transaction?"
+    ],
+    "text": "Intent: extra charge on statement\n\nRepresentative user requests:\n- Why is there a charge for $1 on my account?\n- What is this $1 charge on my account?\n- Can you tell me about why the account I have was charged an extra 1$\n- I have no idea why there is a dollar that has been charged to my account.\n- Can you tell me why I was charged $1 for a transaction?"
+  },
+  {
+    "prototype_id": 103,
+    "intent_id": 34,
+    "intent": "extra_charge_on_statement",
+    "examples": [
+      "Why is there an extra fee on my statement?",
+      "Why do I see an extra fee on my statement?",
+      "why does my statement contain an extra fee?",
+      "Why does my statement have an extra fee?",
+      "How come there is an extra fee on my statement?"
+    ],
+    "text": "Intent: extra charge on statement\n\nRepresentative user requests:\n- Why is there an extra fee on my statement?\n- Why do I see an extra fee on my statement?\n- why does my statement contain an extra fee?\n- Why does my statement have an extra fee?\n- How come there is an extra fee on my statement?"
+  },
+  {
+    "prototype_id": 104,
+    "intent_id": 34,
+    "intent": "extra_charge_on_statement",
+    "examples": [
+      "Why was I charged an extra pound?",
+      "Why have I been charged an extra pound?",
+      "There must have been a mistake, why was I charged an extra pound?",
+      "I was charged an extra pound for no reason. Why is that?",
+      "Why i'm I being charged an extra pound"
+    ],
+    "text": "Intent: extra charge on statement\n\nRepresentative user requests:\n- Why was I charged an extra pound?\n- Why have I been charged an extra pound?\n- There must have been a mistake, why was I charged an extra pound?\n- I was charged an extra pound for no reason. Why is that?\n- Why i'm I being charged an extra pound"
+  },
+  {
+    "prototype_id": 105,
+    "intent_id": 35,
+    "intent": "failed_transfer",
+    "examples": [
+      "Hi, can you tell me why my transfer keeps being rejected? I've been trying to send money to my friends this morning but failed every time and I have no idea why?",
+      "The transfer keeps failing - I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, I have no idea why",
+      "I needed to send my friends some money urgently.  I tried multiple times to transfer the money this morning, but the transfer keeps failing.  Can you tell me why the transfer is getting rejected?",
+      "The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue?",
+      "Been trying to transfer money this morning but keep getting rejected. I don't understand why this is happening."
+    ],
+    "text": "Intent: failed transfer\n\nRepresentative user requests:\n- Hi, can you tell me why my transfer keeps being rejected? I've been trying to send money to my friends this morning but failed every time and I have no idea why?\n- The transfer keeps failing - I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, I have no idea why\n- I needed to send my friends some money urgently.  I tried multiple times to transfer the money this morning, but the transfer keeps failing.  Can you tell me why the transfer is getting rejected?\n- The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue?\n- Been trying to transfer money this morning but keep getting rejected. I don't understand why this is happening."
+  },
+  {
+    "prototype_id": 106,
+    "intent_id": 35,
+    "intent": "failed_transfer",
+    "examples": [
+      "My transfer failed, why?",
+      "What went wrong when I tried to do my transfer?",
+      "Can you please explain why my transfer failed?",
+      "Why does it say my transfer failed?",
+      "Can you please tell me why my transfer failed?"
+    ],
+    "text": "Intent: failed transfer\n\nRepresentative user requests:\n- My transfer failed, why?\n- What went wrong when I tried to do my transfer?\n- Can you please explain why my transfer failed?\n- Why does it say my transfer failed?\n- Can you please tell me why my transfer failed?"
+  },
+  {
+    "prototype_id": 107,
+    "intent_id": 35,
+    "intent": "failed_transfer",
+    "examples": [
+      "So, I am in the middle of purchasing a flat. I need the money for the first mortgage payment and it is not going through. I keep receiving an error. Can you find out what's going on and help me complete this transfer?",
+      "Hi, I'm trying to purchase a flat and I'm needing the first payment for the mortgage to go through on the flat I'm trying to buy. For some reason I keep getting an error.can you assist in making this transfer? What is going on?",
+      "Can you please assist me in completing a transfer? I'm trying and I keep getting an error. I'm trying to purchase a flat and pay the initial mortgage payment. All I keep getting is an error. Can you find out what's happening here?",
+      "I need to know what is going on. I'm attempting to purchase a flat and need the money to pay on my initial mortgage payment. I'm only getting an error. Can you find out what's going on and help in making the transfer?",
+      "I need assistance completing a transfer. I'm trying to purchase a flat and need the money for the initial mortgage payment. I keep getting an error and the transfer is not going through. What is going on here?"
+    ],
+    "text": "Intent: failed transfer\n\nRepresentative user requests:\n- So, I am in the middle of purchasing a flat. I need the money for the first mortgage payment and it is not going through. I keep receiving an error. Can you find out what's going on and help me complete this transfer?\n- Hi, I'm trying to purchase a flat and I'm needing the first payment for the mortgage to go through on the flat I'm trying to buy. For some reason I keep getting an error.can you assist in making this transfer? What is going on?\n- Can you please assist me in completing a transfer? I'm trying and I keep getting an error. I'm trying to purchase a flat and pay the initial mortgage payment. All I keep getting is an error. Can you find out what's happening here?\n- I need to know what is going on. I'm attempting to purchase a flat and need the money to pay on my initial mortgage payment. I'm only getting an error. Can you find out what's going on and help in making the transfer?\n- I need assistance completing a transfer. I'm trying to purchase a flat and need the money for the initial mortgage payment. I keep getting an error and the transfer is not going through. What is going on here?"
+  },
+  {
+    "prototype_id": 108,
+    "intent_id": 36,
+    "intent": "fiat_currency_support",
+    "examples": [
+      "Can you do exchanges of EUR?",
+      "Can you make exchanges with the EUR?",
+      "Do you allow exchanges of EUR?",
+      "Are you able to make exchanges to EUR?",
+      "Can you make exchanges using the EUR?"
+    ],
+    "text": "Intent: fiat currency support\n\nRepresentative user requests:\n- Can you do exchanges of EUR?\n- Can you make exchanges with the EUR?\n- Do you allow exchanges of EUR?\n- Are you able to make exchanges to EUR?\n- Can you make exchanges using the EUR?"
+  },
+  {
+    "prototype_id": 109,
+    "intent_id": 36,
+    "intent": "fiat_currency_support",
+    "examples": [
+      "Can you tell me if I can hold money in several currencies?",
+      "How many different currencies can I hold money in?",
+      "How many different currencies can I have my money in?",
+      "What currencies can I hold?",
+      "Am I allowed to hold money in multiple currencies?"
+    ],
+    "text": "Intent: fiat currency support\n\nRepresentative user requests:\n- Can you tell me if I can hold money in several currencies?\n- How many different currencies can I hold money in?\n- How many different currencies can I have my money in?\n- What currencies can I hold?\n- Am I allowed to hold money in multiple currencies?"
+  },
+  {
+    "prototype_id": 110,
+    "intent_id": 36,
+    "intent": "fiat_currency_support",
+    "examples": [
+      "What fiat currencies do you support?",
+      "What fiat currencies are supported?",
+      "What kind of fiat currencies are supported for holding and exchange?",
+      "What type of fiat currencies do you support?",
+      "Which fiat currencies are supported by you?"
+    ],
+    "text": "Intent: fiat currency support\n\nRepresentative user requests:\n- What fiat currencies do you support?\n- What fiat currencies are supported?\n- What kind of fiat currencies are supported for holding and exchange?\n- What type of fiat currencies do you support?\n- Which fiat currencies are supported by you?"
+  },
+  {
+    "prototype_id": 111,
+    "intent_id": 37,
+    "intent": "get_disposable_virtual_card",
+    "examples": [
+      "What are the disposable cards for?",
+      "What are the disposable cards used for?",
+      "What are the uses for disposable cards?",
+      "Can you tell me what are disposable cards for?",
+      "What can you use the disposable cards for?"
+    ],
+    "text": "Intent: get disposable virtual card\n\nRepresentative user requests:\n- What are the disposable cards for?\n- What are the disposable cards used for?\n- What are the uses for disposable cards?\n- Can you tell me what are disposable cards for?\n- What can you use the disposable cards for?"
+  },
+  {
+    "prototype_id": 112,
+    "intent_id": 37,
+    "intent": "get_disposable_virtual_card",
+    "examples": [
+      "What are disposable virtual cards?",
+      "Please tell me how disposable virtual cards work?",
+      "Can you please explain disposable virtual cards for me?",
+      "Can you tell me more info about virtual disposable cards?",
+      "I'm not sure how disposable virtual cards work. Please help."
+    ],
+    "text": "Intent: get disposable virtual card\n\nRepresentative user requests:\n- What are disposable virtual cards?\n- Please tell me how disposable virtual cards work?\n- Can you please explain disposable virtual cards for me?\n- Can you tell me more info about virtual disposable cards?\n- I'm not sure how disposable virtual cards work. Please help."
+  },
+  {
+    "prototype_id": 113,
+    "intent_id": 37,
+    "intent": "get_disposable_virtual_card",
+    "examples": [
+      "How can I get a disposable virtual card?",
+      "Can you tell me how to get a disposable virtual card?",
+      "how do I get a disposable virtual card?",
+      "I need to get a disposable virtual card?",
+      "How can I obtain a disposable virtual card?"
+    ],
+    "text": "Intent: get disposable virtual card\n\nRepresentative user requests:\n- How can I get a disposable virtual card?\n- Can you tell me how to get a disposable virtual card?\n- how do I get a disposable virtual card?\n- I need to get a disposable virtual card?\n- How can I obtain a disposable virtual card?"
+  },
+  {
+    "prototype_id": 114,
+    "intent_id": 38,
+    "intent": "get_physical_card",
+    "examples": [
+      "Where do i find my PIN?",
+      "How do I find my PIN?",
+      "Can you tell me how to locate my PIN?",
+      "Where can I locate my PIN at?",
+      "I can't find my PIN anywhere."
+    ],
+    "text": "Intent: get physical card\n\nRepresentative user requests:\n- Where do i find my PIN?\n- How do I find my PIN?\n- Can you tell me how to locate my PIN?\n- Where can I locate my PIN at?\n- I can't find my PIN anywhere."
+  },
+  {
+    "prototype_id": 115,
+    "intent_id": 38,
+    "intent": "get_physical_card",
+    "examples": [
+      "Where is my card PIN?",
+      "Where's my card PIN?",
+      "How do I get my card PIN?",
+      "Where do I find my card PIN?",
+      "Where is the PIN for my card located?"
+    ],
+    "text": "Intent: get physical card\n\nRepresentative user requests:\n- Where is my card PIN?\n- Where's my card PIN?\n- How do I get my card PIN?\n- Where do I find my card PIN?\n- Where is the PIN for my card located?"
+  },
+  {
+    "prototype_id": 116,
+    "intent_id": 38,
+    "intent": "get_physical_card",
+    "examples": [
+      "I have not received my pin yet",
+      "I haven't received my pin",
+      "I havn't received my PIN yet.",
+      "i have yet to get my pin",
+      "I am yet to receive my pin."
+    ],
+    "text": "Intent: get physical card\n\nRepresentative user requests:\n- I have not received my pin yet\n- I haven't received my pin\n- I havn't received my PIN yet.\n- i have yet to get my pin\n- I am yet to receive my pin."
+  },
+  {
+    "prototype_id": 117,
+    "intent_id": 39,
+    "intent": "getting_spare_card",
+    "examples": [
+      "Can I get another card?",
+      "I'd like to get another card",
+      "Is it possible to get another card?",
+      "How can I get another card?",
+      "I need a second card, can I have more than one?"
+    ],
+    "text": "Intent: getting spare card\n\nRepresentative user requests:\n- Can I get another card?\n- I'd like to get another card\n- Is it possible to get another card?\n- How can I get another card?\n- I need a second card, can I have more than one?"
+  },
+  {
+    "prototype_id": 118,
+    "intent_id": 39,
+    "intent": "getting_spare_card",
+    "examples": [
+      "Is there a charge for sending out more cards?",
+      "Is there a fee for sending additional cards?",
+      "Is there a fee for sending out more cards?",
+      "Will there be a charge for sending out more cards?",
+      "If I want to send out more cards, do you charge extra for that?"
+    ],
+    "text": "Intent: getting spare card\n\nRepresentative user requests:\n- Is there a charge for sending out more cards?\n- Is there a fee for sending additional cards?\n- Is there a fee for sending out more cards?\n- Will there be a charge for sending out more cards?\n- If I want to send out more cards, do you charge extra for that?"
+  },
+  {
+    "prototype_id": 119,
+    "intent_id": 39,
+    "intent": "getting_spare_card",
+    "examples": [
+      "Is it possible for me to give my daughter a second card for this account?",
+      "Can I give a second card for this account to my daughter?",
+      "Is it possible to give a second card from my account to my daughter?",
+      "I want to give a second card for this account to my daughter, would this be possible?",
+      "I'd like to provide my daughter with a card - could I get an additional card from my account to give her?"
+    ],
+    "text": "Intent: getting spare card\n\nRepresentative user requests:\n- Is it possible for me to give my daughter a second card for this account?\n- Can I give a second card for this account to my daughter?\n- Is it possible to give a second card from my account to my daughter?\n- I want to give a second card for this account to my daughter, would this be possible?\n- I'd like to provide my daughter with a card - could I get an additional card from my account to give her?"
+  },
+  {
+    "prototype_id": 120,
+    "intent_id": 40,
+    "intent": "getting_virtual_card",
+    "examples": [
+      "How can I obtain a virtual card?",
+      "Where do I get a virtual card?",
+      "Please tell me how I can get a virtual card.",
+      "I would like a virtual card...how do I get one?",
+      "how to get virtual card"
+    ],
+    "text": "Intent: getting virtual card\n\nRepresentative user requests:\n- How can I obtain a virtual card?\n- Where do I get a virtual card?\n- Please tell me how I can get a virtual card.\n- I would like a virtual card...how do I get one?\n- how to get virtual card"
+  },
+  {
+    "prototype_id": 121,
+    "intent_id": 40,
+    "intent": "getting_virtual_card",
+    "examples": [
+      "Why have I not received a virtual card yet?",
+      "I did not get my virtual card yet, Why?",
+      "Why have I not yet received my virtual card?",
+      "I haven't received my virtual card yet, do yo know why?",
+      "I have yet to receive my virtual card"
+    ],
+    "text": "Intent: getting virtual card\n\nRepresentative user requests:\n- Why have I not received a virtual card yet?\n- I did not get my virtual card yet, Why?\n- Why have I not yet received my virtual card?\n- I haven't received my virtual card yet, do yo know why?\n- I have yet to receive my virtual card"
+  },
+  {
+    "prototype_id": 122,
+    "intent_id": 40,
+    "intent": "getting_virtual_card",
+    "examples": [
+      "Where do I order a virtual card?",
+      "I would like to order a virtual card.",
+      "I'd like like to know where I can order a virtual card?",
+      "Where would I order a virtual card?",
+      "How can I go about ordering a virtual card?"
+    ],
+    "text": "Intent: getting virtual card\n\nRepresentative user requests:\n- Where do I order a virtual card?\n- I would like to order a virtual card.\n- I'd like like to know where I can order a virtual card?\n- Where would I order a virtual card?\n- How can I go about ordering a virtual card?"
+  },
+  {
+    "prototype_id": 123,
+    "intent_id": 41,
+    "intent": "lost_or_stolen_card",
+    "examples": [
+      "I lost my card. Can you help me?",
+      "help, lost my card",
+      "My card has been lost! help!",
+      "Help Me!  I lost my card.  What should I do?",
+      "Help! I lost my card!"
+    ],
+    "text": "Intent: lost or stolen card\n\nRepresentative user requests:\n- I lost my card. Can you help me?\n- help, lost my card\n- My card has been lost! help!\n- Help Me!  I lost my card.  What should I do?\n- Help! I lost my card!"
+  },
+  {
+    "prototype_id": 124,
+    "intent_id": 41,
+    "intent": "lost_or_stolen_card",
+    "examples": [
+      "What do I do if my card is stolen?",
+      "My card has been stolen what do I do?",
+      "What do I do if my card was stolen.",
+      "My card was stolen. What do I need to do?",
+      "What should I do?  My card has been stolen!"
+    ],
+    "text": "Intent: lost or stolen card\n\nRepresentative user requests:\n- What do I do if my card is stolen?\n- My card has been stolen what do I do?\n- What do I do if my card was stolen.\n- My card was stolen. What do I need to do?\n- What should I do?  My card has been stolen!"
+  },
+  {
+    "prototype_id": 125,
+    "intent_id": 41,
+    "intent": "lost_or_stolen_card",
+    "examples": [
+      "My wallet was stolen, along with my cards. How do I put a freeze on my cards and order a new one?",
+      "Can you send me a new card and block my current one. I'm in Spain and my wallet was stolen.",
+      "Someone stole my wallet with my card in it while vacationing in Spain. I really need my card blocked and a new one ordered.",
+      "My bag got stolen with all my cards. Can you please cancel my card and send a new one?",
+      "My card is stolen.  Help!"
+    ],
+    "text": "Intent: lost or stolen card\n\nRepresentative user requests:\n- My wallet was stolen, along with my cards. How do I put a freeze on my cards and order a new one?\n- Can you send me a new card and block my current one. I'm in Spain and my wallet was stolen.\n- Someone stole my wallet with my card in it while vacationing in Spain. I really need my card blocked and a new one ordered.\n- My bag got stolen with all my cards. Can you please cancel my card and send a new one?\n- My card is stolen.  Help!"
+  },
+  {
+    "prototype_id": 126,
+    "intent_id": 42,
+    "intent": "lost_or_stolen_phone",
+    "examples": [
+      "My phone was stolen, what should I do?",
+      "My phone was stolen, what can I do?",
+      "I think my phone was stolen. What can I do?",
+      "What do I do if my phone was stolen?",
+      "My phone was stolen! What do I need to do?"
+    ],
+    "text": "Intent: lost or stolen phone\n\nRepresentative user requests:\n- My phone was stolen, what should I do?\n- My phone was stolen, what can I do?\n- I think my phone was stolen. What can I do?\n- What do I do if my phone was stolen?\n- My phone was stolen! What do I need to do?"
+  },
+  {
+    "prototype_id": 127,
+    "intent_id": 42,
+    "intent": "lost_or_stolen_phone",
+    "examples": [
+      "I have lost my phone, what steps can I take to prevent someone using my account?",
+      "My phone is lost I don't want someone to use my account, what can I do?",
+      "Hi, I lost my phone yesterday, what can I do to stop someone using my account on it?",
+      "If I lost my phone, what steps do I need to take to stop someone from using my account?",
+      "I think I lost my phone.  Is there a way to prevent anyone from getting into my account on it?"
+    ],
+    "text": "Intent: lost or stolen phone\n\nRepresentative user requests:\n- I have lost my phone, what steps can I take to prevent someone using my account?\n- My phone is lost I don't want someone to use my account, what can I do?\n- Hi, I lost my phone yesterday, what can I do to stop someone using my account on it?\n- If I lost my phone, what steps do I need to take to stop someone from using my account?\n- I think I lost my phone.  Is there a way to prevent anyone from getting into my account on it?"
+  },
+  {
+    "prototype_id": 128,
+    "intent_id": 42,
+    "intent": "lost_or_stolen_phone",
+    "examples": [
+      "I accidentally left my phone at the hotel so now I'm not able to use the app.",
+      "I can't use the app.  My phone is lost at the hotel.",
+      "I left my phone somewhere and can't use the app.",
+      "My phone was left at a hotel and I can't access the app.",
+      "I left my phone at the hotel I was staying at so I can't use the app!"
+    ],
+    "text": "Intent: lost or stolen phone\n\nRepresentative user requests:\n- I accidentally left my phone at the hotel so now I'm not able to use the app.\n- I can't use the app.  My phone is lost at the hotel.\n- I left my phone somewhere and can't use the app.\n- My phone was left at a hotel and I can't access the app.\n- I left my phone at the hotel I was staying at so I can't use the app!"
+  },
+  {
+    "prototype_id": 129,
+    "intent_id": 43,
+    "intent": "order_physical_card",
+    "examples": [
+      "What locations are cards delivered to?",
+      "Where can the cards be delivered?",
+      "Where are your cards delivered to?",
+      "Where do your cards get delivered to?",
+      "Where are the cards delivered to"
+    ],
+    "text": "Intent: order physical card\n\nRepresentative user requests:\n- What locations are cards delivered to?\n- Where can the cards be delivered?\n- Where are your cards delivered to?\n- Where do your cards get delivered to?\n- Where are the cards delivered to"
+  },
+  {
+    "prototype_id": 130,
+    "intent_id": 43,
+    "intent": "order_physical_card",
+    "examples": [
+      "Where can I get a physical card?",
+      "Can I get a physical card",
+      "I want a physical card",
+      "I would like a physical card",
+      "I really want a physical card. How do I get one?"
+    ],
+    "text": "Intent: order physical card\n\nRepresentative user requests:\n- Where can I get a physical card?\n- Can I get a physical card\n- I want a physical card\n- I would like a physical card\n- I really want a physical card. How do I get one?"
+  },
+  {
+    "prototype_id": 131,
+    "intent_id": 43,
+    "intent": "order_physical_card",
+    "examples": [
+      "How do I get my card?",
+      "Can you tell me how do I get a card?",
+      "How can I order a card?",
+      "How can I order my card?",
+      "How do I receive a card?"
+    ],
+    "text": "Intent: order physical card\n\nRepresentative user requests:\n- How do I get my card?\n- Can you tell me how do I get a card?\n- How can I order a card?\n- How can I order my card?\n- How do I receive a card?"
+  },
+  {
+    "prototype_id": 132,
+    "intent_id": 44,
+    "intent": "passcode_forgotten",
+    "examples": [
+      "How do I reset my passcode?",
+      "How can I reset my passcode?",
+      "How can i reset my passcode ?",
+      "I don't remember my passcode?",
+      "I have forgotten my passcode"
+    ],
+    "text": "Intent: passcode forgotten\n\nRepresentative user requests:\n- How do I reset my passcode?\n- How can I reset my passcode?\n- How can i reset my passcode ?\n- I don't remember my passcode?\n- I have forgotten my passcode"
+  },
+  {
+    "prototype_id": 133,
+    "intent_id": 44,
+    "intent": "passcode_forgotten",
+    "examples": [
+      "I can't remember my password.",
+      "I don't remember my password",
+      "I can't recall my password.",
+      "I don't know my password anymore.",
+      "I can't remember what my password is"
+    ],
+    "text": "Intent: passcode forgotten\n\nRepresentative user requests:\n- I can't remember my password.\n- I don't remember my password\n- I can't recall my password.\n- I don't know my password anymore.\n- I can't remember what my password is"
+  },
+  {
+    "prototype_id": 134,
+    "intent_id": 44,
+    "intent": "passcode_forgotten",
+    "examples": [
+      "I forgot the code I need to get into the app.",
+      "I forgot the passcode on my app.",
+      "I lost the code and can not get into the app. Help!",
+      "I've completely forgot the code to get into the app.",
+      "I don't have my passcode to access the app."
+    ],
+    "text": "Intent: passcode forgotten\n\nRepresentative user requests:\n- I forgot the code I need to get into the app.\n- I forgot the passcode on my app.\n- I lost the code and can not get into the app. Help!\n- I've completely forgot the code to get into the app.\n- I don't have my passcode to access the app."
+  },
+  {
+    "prototype_id": 135,
+    "intent_id": 45,
+    "intent": "pending_card_payment",
+    "examples": [
+      "How come my card payment is still pending?",
+      "Why is the payment on my card still pending?",
+      "Why is the payment from my card still pending?",
+      "Why is my card payment still pending?",
+      "Why is my card payment pending?"
+    ],
+    "text": "Intent: pending card payment\n\nRepresentative user requests:\n- How come my card payment is still pending?\n- Why is the payment on my card still pending?\n- Why is the payment from my card still pending?\n- Why is my card payment still pending?\n- Why is my card payment pending?"
+  },
+  {
+    "prototype_id": 136,
+    "intent_id": 45,
+    "intent": "pending_card_payment",
+    "examples": [
+      "Why does my payment appear as pending?",
+      "Why is my payment still pending?",
+      "Is there a reason my payment is still pending?",
+      "What does it mean if my payment is pending?",
+      "Why is it saying I have a pending payment?"
+    ],
+    "text": "Intent: pending card payment\n\nRepresentative user requests:\n- Why does my payment appear as pending?\n- Why is my payment still pending?\n- Is there a reason my payment is still pending?\n- What does it mean if my payment is pending?\n- Why is it saying I have a pending payment?"
+  },
+  {
+    "prototype_id": 137,
+    "intent_id": 45,
+    "intent": "pending_card_payment",
+    "examples": [
+      "Why hasn't my payment gone through yet?",
+      "I have a payment that hasn't went through yet.",
+      "Why hasn't my payment gone through?",
+      "I have a payment that has not gone through yet",
+      "How long will it take for my payment to go through?"
+    ],
+    "text": "Intent: pending card payment\n\nRepresentative user requests:\n- Why hasn't my payment gone through yet?\n- I have a payment that hasn't went through yet.\n- Why hasn't my payment gone through?\n- I have a payment that has not gone through yet\n- How long will it take for my payment to go through?"
+  },
+  {
+    "prototype_id": 138,
+    "intent_id": 46,
+    "intent": "pending_cash_withdrawal",
+    "examples": [
+      "How long until I see a cash withdrawal?",
+      "When will a cash withdrawal show up?",
+      "How long before I can see that my cash withdrawal has taken place?",
+      "how long until a cash withdrawal will show on my account",
+      "When will my cash withdrawal show/"
+    ],
+    "text": "Intent: pending cash withdrawal\n\nRepresentative user requests:\n- How long until I see a cash withdrawal?\n- When will a cash withdrawal show up?\n- How long before I can see that my cash withdrawal has taken place?\n- how long until a cash withdrawal will show on my account\n- When will my cash withdrawal show/"
+  },
+  {
+    "prototype_id": 139,
+    "intent_id": 46,
+    "intent": "pending_cash_withdrawal",
+    "examples": [
+      "I took out money from the ATM and it's still showing as pending?",
+      "I made a cash withdrawal at an ATM but it still says pending in my account.",
+      "The cash I deposited using the ATM is still pending",
+      "Why is my cash still pending that I put in ATM?",
+      "I took out some cash from the ATM but it is still showing the transaction is pending."
+    ],
+    "text": "Intent: pending cash withdrawal\n\nRepresentative user requests:\n- I took out money from the ATM and it's still showing as pending?\n- I made a cash withdrawal at an ATM but it still says pending in my account.\n- The cash I deposited using the ATM is still pending\n- Why is my cash still pending that I put in ATM?\n- I took out some cash from the ATM but it is still showing the transaction is pending."
+  },
+  {
+    "prototype_id": 140,
+    "intent_id": 46,
+    "intent": "pending_cash_withdrawal",
+    "examples": [
+      "My cash withdrawal says pending, why?",
+      "Why is my cash withdrawal pending?",
+      "my cash withdrawal is pending, why?",
+      "Why is my cash withdrawal still pending?",
+      "What is the reason my cash withdrawal is still pending?"
+    ],
+    "text": "Intent: pending cash withdrawal\n\nRepresentative user requests:\n- My cash withdrawal says pending, why?\n- Why is my cash withdrawal pending?\n- my cash withdrawal is pending, why?\n- Why is my cash withdrawal still pending?\n- What is the reason my cash withdrawal is still pending?"
+  },
+  {
+    "prototype_id": 141,
+    "intent_id": 47,
+    "intent": "pending_top_up",
+    "examples": [
+      "Is there a reason my top-up has not gone through?",
+      "Why has my top up not gone through yet?",
+      "Why hasn't my top-up gone through?",
+      "Why hasn't my top up gone through?",
+      "My top up hasn't gone through yet, why?"
+    ],
+    "text": "Intent: pending top up\n\nRepresentative user requests:\n- Is there a reason my top-up has not gone through?\n- Why has my top up not gone through yet?\n- Why hasn't my top-up gone through?\n- Why hasn't my top up gone through?\n- My top up hasn't gone through yet, why?"
+  },
+  {
+    "prototype_id": 142,
+    "intent_id": 47,
+    "intent": "pending_top_up",
+    "examples": [
+      "My top-up is still pending",
+      "My top up is still pending",
+      "My top up is pending still",
+      "Is there a reason that my top-up is still pending?",
+      "Why is my top-up pending?"
+    ],
+    "text": "Intent: pending top up\n\nRepresentative user requests:\n- My top-up is still pending\n- My top up is still pending\n- My top up is pending still\n- Is there a reason that my top-up is still pending?\n- Why is my top-up pending?"
+  },
+  {
+    "prototype_id": 143,
+    "intent_id": 47,
+    "intent": "pending_top_up",
+    "examples": [
+      "I tried to top up, but the funds show up as pending. I thought it was instant?",
+      "I've been waiting for a top up to come through for over an hour and I need the funds now.",
+      "My top-up funds aren't available yet.",
+      "Why can't I see my funds after I topped up?",
+      "Is there something wrong with my top up I did an hour ago? it's still pending. I need that money, i cant afford to wait or have it come back to me."
+    ],
+    "text": "Intent: pending top up\n\nRepresentative user requests:\n- I tried to top up, but the funds show up as pending. I thought it was instant?\n- I've been waiting for a top up to come through for over an hour and I need the funds now.\n- My top-up funds aren't available yet.\n- Why can't I see my funds after I topped up?\n- Is there something wrong with my top up I did an hour ago? it's still pending. I need that money, i cant afford to wait or have it come back to me."
+  },
+  {
+    "prototype_id": 144,
+    "intent_id": 48,
+    "intent": "pending_transfer",
+    "examples": [
+      "How long will my transfer be pending?",
+      "How long will my transfer be pending for?",
+      "How long does it take for a transfer to finish pending?",
+      "How long will a transfer be pending for?",
+      "How long will my transfer stay pending?"
+    ],
+    "text": "Intent: pending transfer\n\nRepresentative user requests:\n- How long will my transfer be pending?\n- How long will my transfer be pending for?\n- How long does it take for a transfer to finish pending?\n- How long will a transfer be pending for?\n- How long will my transfer stay pending?"
+  },
+  {
+    "prototype_id": 145,
+    "intent_id": 48,
+    "intent": "pending_transfer",
+    "examples": [
+      "How long do EU transfers take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet",
+      "I bought something online a couple days ago, sent the money immediately online but the seller says it's still not there yet. How long do EU transfers actually take?",
+      "How long do EU transfers take? I bought something online a couple of days ago , sent the money immediately online but the seller says it is still not there yet.",
+      "How long does EU transfer take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet",
+      "How long do EU transfers actually take? I recently bought something online a few days ago, sent the money immediately online but the seller says it's still not there yet."
+    ],
+    "text": "Intent: pending transfer\n\nRepresentative user requests:\n- How long do EU transfers take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet\n- I bought something online a couple days ago, sent the money immediately online but the seller says it's still not there yet. How long do EU transfers actually take?\n- How long do EU transfers take? I bought something online a couple of days ago , sent the money immediately online but the seller says it is still not there yet.\n- How long does EU transfer take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet\n- How long do EU transfers actually take? I recently bought something online a few days ago, sent the money immediately online but the seller says it's still not there yet."
+  },
+  {
+    "prototype_id": 146,
+    "intent_id": 48,
+    "intent": "pending_transfer",
+    "examples": [
+      "Why is my transfer still pending?",
+      "Why is my transfer pending?",
+      "My transfer is still pending, why?",
+      "My transfer is pending, why?",
+      "Can you tell me why my transfer is pending still?"
+    ],
+    "text": "Intent: pending transfer\n\nRepresentative user requests:\n- Why is my transfer still pending?\n- Why is my transfer pending?\n- My transfer is still pending, why?\n- My transfer is pending, why?\n- Can you tell me why my transfer is pending still?"
+  },
+  {
+    "prototype_id": 147,
+    "intent_id": 49,
+    "intent": "pin_blocked",
+    "examples": [
+      "I was blocked by using the wrong pin too many times, can you help me?",
+      "I forgot my PIN and now it is blocked.",
+      "My PIN got blocked, help.",
+      "I entered the wrong pin too many times and now I think it's blocked. What do I do?",
+      "I entered the pin incorrectly too many times and now it is blocked. Can you help?"
+    ],
+    "text": "Intent: pin blocked\n\nRepresentative user requests:\n- I was blocked by using the wrong pin too many times, can you help me?\n- I forgot my PIN and now it is blocked.\n- My PIN got blocked, help.\n- I entered the wrong pin too many times and now I think it's blocked. What do I do?\n- I entered the pin incorrectly too many times and now it is blocked. Can you help?"
+  },
+  {
+    "prototype_id": 148,
+    "intent_id": 49,
+    "intent": "pin_blocked",
+    "examples": [
+      "I cannot try my PIN anymore.",
+      "How do I make my PIN work again?",
+      "I attempted to enter my pin to many times.",
+      "I tried my PIN too many times",
+      "I accidentally exceeded my PIN tries.  Please advise."
+    ],
+    "text": "Intent: pin blocked\n\nRepresentative user requests:\n- I cannot try my PIN anymore.\n- How do I make my PIN work again?\n- I attempted to enter my pin to many times.\n- I tried my PIN too many times\n- I accidentally exceeded my PIN tries.  Please advise."
+  },
+  {
+    "prototype_id": 149,
+    "intent_id": 49,
+    "intent": "pin_blocked",
+    "examples": [
+      "How can I unblock my PIN?",
+      "\nHow do I unblock my PIN?",
+      "Can someone help me unblock my pin?",
+      "How to unblock my PIN?",
+      "Help me unblock my PIN."
+    ],
+    "text": "Intent: pin blocked\n\nRepresentative user requests:\n- How can I unblock my PIN?\n- \nHow do I unblock my PIN?\n- Can someone help me unblock my pin?\n- How to unblock my PIN?\n- Help me unblock my PIN."
+  },
+  {
+    "prototype_id": 150,
+    "intent_id": 50,
+    "intent": "receiving_money",
+    "examples": [
+      "How can my friend send money to me?",
+      "How would my friend be able to send me money?",
+      "I would like to know how my friend would be able to send me money",
+      "Can my friend send me money?",
+      "How can I receive money from my friend?"
+    ],
+    "text": "Intent: receiving money\n\nRepresentative user requests:\n- How can my friend send money to me?\n- How would my friend be able to send me money?\n- I would like to know how my friend would be able to send me money\n- Can my friend send me money?\n- How can I receive money from my friend?"
+  },
+  {
+    "prototype_id": 151,
+    "intent_id": 50,
+    "intent": "receiving_money",
+    "examples": [
+      "Can I receive my salary with this in another currency?",
+      "May I get my salary paid out in a different currency?",
+      "How can I receive my salary in another currency?",
+      "How can I receive my salary with a different currency?",
+      "Is there any way to get my salary in a different currency?"
+    ],
+    "text": "Intent: receiving money\n\nRepresentative user requests:\n- Can I receive my salary with this in another currency?\n- May I get my salary paid out in a different currency?\n- How can I receive my salary in another currency?\n- How can I receive my salary with a different currency?\n- Is there any way to get my salary in a different currency?"
+  },
+  {
+    "prototype_id": 152,
+    "intent_id": 50,
+    "intent": "receiving_money",
+    "examples": [
+      "Can I transfer my salary if its in GBP?",
+      "My salary is in GBP, do I need to exchange it before putting it into my account?",
+      "My salary is in GBP. Do I need to configure this somewhere?",
+      "My salary is in GBP, is this something I need to configure?",
+      "My salary is received in the form of GBP. Is it necessary to configure this? If so, where is this done?"
+    ],
+    "text": "Intent: receiving money\n\nRepresentative user requests:\n- Can I transfer my salary if its in GBP?\n- My salary is in GBP, do I need to exchange it before putting it into my account?\n- My salary is in GBP. Do I need to configure this somewhere?\n- My salary is in GBP, is this something I need to configure?\n- My salary is received in the form of GBP. Is it necessary to configure this? If so, where is this done?"
+  },
+  {
+    "prototype_id": 153,
+    "intent_id": 51,
+    "intent": "Refund_not_showing_up",
+    "examples": [
+      "I requested a refund from a merchant several days ago, but don't see anything showing up in my account yet.  Can you check on your end to see if the money has reached you guys?",
+      "I keep checking my statements but nothing shows up. I requested a refund a long time ago but seems it's not reaching my account for some reason. Would you please help me get the money back from the seller.",
+      "I keep checking my statements but nothing shows up! I requested a refund a long time ago but seems it's not reaching my account for some reason. Can you please help me get the money back from the seller for me",
+      "Hi I'm waiting for a refund for an item I bought. I have contacted the merchant directly but had nothing back. Can you tell me whether or not you are able to refund me for the item?",
+      "I keep checking my statements but nothing shows up.I requested a refund a long time ago but seems like it's not submitting my account for some reason. Can you please help me get the money back from the seller for me"
+    ],
+    "text": "Intent: Refund not showing up\n\nRepresentative user requests:\n- I requested a refund from a merchant several days ago, but don't see anything showing up in my account yet.  Can you check on your end to see if the money has reached you guys?\n- I keep checking my statements but nothing shows up. I requested a refund a long time ago but seems it's not reaching my account for some reason. Would you please help me get the money back from the seller.\n- I keep checking my statements but nothing shows up! I requested a refund a long time ago but seems it's not reaching my account for some reason. Can you please help me get the money back from the seller for me\n- Hi I'm waiting for a refund for an item I bought. I have contacted the merchant directly but had nothing back. Can you tell me whether or not you are able to refund me for the item?\n- I keep checking my statements but nothing shows up.I requested a refund a long time ago but seems like it's not submitting my account for some reason. Can you please help me get the money back from the seller for me"
+  },
+  {
+    "prototype_id": 154,
+    "intent_id": 51,
+    "intent": "Refund_not_showing_up",
+    "examples": [
+      "Is there a reason my refund isn't showing on my statement?",
+      "My refund has not shown up on my statement.",
+      "How come my refund hasn't appeared on my statement?",
+      "Why isn't my refund shown on my statement?",
+      "Why isn't a refund showing on my statement?"
+    ],
+    "text": "Intent: Refund not showing up\n\nRepresentative user requests:\n- Is there a reason my refund isn't showing on my statement?\n- My refund has not shown up on my statement.\n- How come my refund hasn't appeared on my statement?\n- Why isn't my refund shown on my statement?\n- Why isn't a refund showing on my statement?"
+  },
+  {
+    "prototype_id": 155,
+    "intent_id": 51,
+    "intent": "Refund_not_showing_up",
+    "examples": [
+      "The refund on my account hasn't shown up",
+      "The refund doesn't show in my account",
+      "Why isn't my refund showing up?",
+      "The refund isn't appearing in my account",
+      "My refund has not shown up in my account.   Where is it?"
+    ],
+    "text": "Intent: Refund not showing up\n\nRepresentative user requests:\n- The refund on my account hasn't shown up\n- The refund doesn't show in my account\n- Why isn't my refund showing up?\n- The refund isn't appearing in my account\n- My refund has not shown up in my account.   Where is it?"
+  },
+  {
+    "prototype_id": 156,
+    "intent_id": 52,
+    "intent": "request_refund",
+    "examples": [
+      "I need to cancel a purchase?",
+      "I want to cancel a purchase",
+      "I want to cancel my purchase",
+      "I would like to cancel a purchase.",
+      "How do I cancel a purchase?"
+    ],
+    "text": "Intent: request refund\n\nRepresentative user requests:\n- I need to cancel a purchase?\n- I want to cancel a purchase\n- I want to cancel my purchase\n- I would like to cancel a purchase.\n- How do I cancel a purchase?"
+  },
+  {
+    "prototype_id": 157,
+    "intent_id": 52,
+    "intent": "request_refund",
+    "examples": [
+      "I bought an item and now I want a refund.",
+      "I bought something and now I want a refund.",
+      "tell me how to get a refund for something I bought.",
+      "Please tell me how to get a refund for something I bought.",
+      "How do I get a refund for an item I bought?"
+    ],
+    "text": "Intent: request refund\n\nRepresentative user requests:\n- I bought an item and now I want a refund.\n- I bought something and now I want a refund.\n- tell me how to get a refund for something I bought.\n- Please tell me how to get a refund for something I bought.\n- How do I get a refund for an item I bought?"
+  },
+  {
+    "prototype_id": 158,
+    "intent_id": 52,
+    "intent": "request_refund",
+    "examples": [
+      "I ordered something online a while ago and I haven't gotten it. I would like a refund.",
+      "I am quite aggravated that I ordered online almost a month ago and I never got my package and I paid for it. I would really appreciate it if I could get a full refund back now.",
+      "My product hasn't arrived even though I ordered it a while ago. I want a refund!",
+      "i haven't received my order and want a refund",
+      "I ordered online weeks ago and I never received my package in the mail and I don't want to wait any more. So if I could get my money back now that would be great."
+    ],
+    "text": "Intent: request refund\n\nRepresentative user requests:\n- I ordered something online a while ago and I haven't gotten it. I would like a refund.\n- I am quite aggravated that I ordered online almost a month ago and I never got my package and I paid for it. I would really appreciate it if I could get a full refund back now.\n- My product hasn't arrived even though I ordered it a while ago. I want a refund!\n- i haven't received my order and want a refund\n- I ordered online weeks ago and I never received my package in the mail and I don't want to wait any more. So if I could get my money back now that would be great."
+  },
+  {
+    "prototype_id": 159,
+    "intent_id": 53,
+    "intent": "reverted_card_payment?",
+    "examples": [
+      "My card payment was cancelled.  Why?",
+      "I think my card payment was reverted",
+      "My card payment was reverted, why?",
+      "My card payment was cancelled it seems.",
+      "Why is my card payment cancelled?"
+    ],
+    "text": "Intent: reverted card payment?\n\nRepresentative user requests:\n- My card payment was cancelled.  Why?\n- I think my card payment was reverted\n- My card payment was reverted, why?\n- My card payment was cancelled it seems.\n- Why is my card payment cancelled?"
+  },
+  {
+    "prototype_id": 160,
+    "intent_id": 53,
+    "intent": "reverted_card_payment?",
+    "examples": [
+      "There's a problem - I bought something about a week or two ago but just today the payment somehow came back into my account! I already received the item though, what's going on here?",
+      "I seem to have a problem here, I bought something about a 2 weeks ago and just now received the payment back into my account and I've already received the item. Can you tell me what is going on here?",
+      "I'm not sure what is going on here. I've received payment back into my account  for an item I've already received, from about 2 weeks ago.",
+      "I purchased something about one to two weeks ago but for some reason the payment was returned to my account today even though I've already received one of the items. Can you tell me what's going on?",
+      "Around one or two weeks ago I purchased something but there's seems to be an issue. I have already received one of the items, but today the money was placed back into my account. What is happening?"
+    ],
+    "text": "Intent: reverted card payment?\n\nRepresentative user requests:\n- There's a problem - I bought something about a week or two ago but just today the payment somehow came back into my account! I already received the item though, what's going on here?\n- I seem to have a problem here, I bought something about a 2 weeks ago and just now received the payment back into my account and I've already received the item. Can you tell me what is going on here?\n- I'm not sure what is going on here. I've received payment back into my account  for an item I've already received, from about 2 weeks ago.\n- I purchased something about one to two weeks ago but for some reason the payment was returned to my account today even though I've already received one of the items. Can you tell me what's going on?\n- Around one or two weeks ago I purchased something but there's seems to be an issue. I have already received one of the items, but today the money was placed back into my account. What is happening?"
+  },
+  {
+    "prototype_id": 161,
+    "intent_id": 53,
+    "intent": "reverted_card_payment?",
+    "examples": [
+      "why did my payment revert",
+      "I made a payment and it was reverted and wanted to know why?",
+      "What does it mean if my payment was reverted?",
+      "Why was a payment I made reverted?",
+      "My payment was cancelled"
+    ],
+    "text": "Intent: reverted card payment?\n\nRepresentative user requests:\n- why did my payment revert\n- I made a payment and it was reverted and wanted to know why?\n- What does it mean if my payment was reverted?\n- Why was a payment I made reverted?\n- My payment was cancelled"
+  },
+  {
+    "prototype_id": 162,
+    "intent_id": 54,
+    "intent": "supported_cards_and_currencies",
+    "examples": [
+      "What cards do you accept to top up my account?",
+      "I would like to top up via credit card, which credit cards do you support?",
+      "Which credit card top-ups do you accept?",
+      "I want to top up by using a credit card, which ones do you support?",
+      "What type of card can I use to top up?"
+    ],
+    "text": "Intent: supported cards and currencies\n\nRepresentative user requests:\n- What cards do you accept to top up my account?\n- I would like to top up via credit card, which credit cards do you support?\n- Which credit card top-ups do you accept?\n- I want to top up by using a credit card, which ones do you support?\n- What type of card can I use to top up?"
+  },
+  {
+    "prototype_id": 163,
+    "intent_id": 54,
+    "intent": "supported_cards_and_currencies",
+    "examples": [
+      "What cards and currencies can I use?",
+      "What currencies and cards do you support?",
+      "What currencies do you accept for adding money?",
+      "What currencies do you accept for adding money to my account?",
+      "What currencies do you accept to add money?"
+    ],
+    "text": "Intent: supported cards and currencies\n\nRepresentative user requests:\n- What cards and currencies can I use?\n- What currencies and cards do you support?\n- What currencies do you accept for adding money?\n- What currencies do you accept for adding money to my account?\n- What currencies do you accept to add money?"
+  },
+  {
+    "prototype_id": 164,
+    "intent_id": 54,
+    "intent": "supported_cards_and_currencies",
+    "examples": [
+      "Can I use my American Express card to add money into my account?",
+      "Am I able to add money into my account using my American Express?",
+      "Is American Express supported for adding money into my account?",
+      "I want to use my American Express for adding money into my account.",
+      "Am I able to use my American Express to add money to my account balance?"
+    ],
+    "text": "Intent: supported cards and currencies\n\nRepresentative user requests:\n- Can I use my American Express card to add money into my account?\n- Am I able to add money into my account using my American Express?\n- Is American Express supported for adding money into my account?\n- I want to use my American Express for adding money into my account.\n- Am I able to use my American Express to add money to my account balance?"
+  },
+  {
+    "prototype_id": 165,
+    "intent_id": 55,
+    "intent": "terminate_account",
+    "examples": [
+      "I need to delete my account.",
+      "I want to delete my account.",
+      "Tell me how to delete my account.",
+      "I need to delete my account, please.",
+      "How can I delete my account?"
+    ],
+    "text": "Intent: terminate account\n\nRepresentative user requests:\n- I need to delete my account.\n- I want to delete my account.\n- Tell me how to delete my account.\n- I need to delete my account, please.\n- How can I delete my account?"
+  },
+  {
+    "prototype_id": 166,
+    "intent_id": 55,
+    "intent": "terminate_account",
+    "examples": [
+      "How can I close my account?",
+      "How to I close my account?",
+      "How do I close my account?",
+      "Help me terminate and close my account.",
+      "I want to close my account now."
+    ],
+    "text": "Intent: terminate account\n\nRepresentative user requests:\n- How can I close my account?\n- How to I close my account?\n- How do I close my account?\n- Help me terminate and close my account.\n- I want to close my account now."
+  },
+  {
+    "prototype_id": 167,
+    "intent_id": 55,
+    "intent": "terminate_account",
+    "examples": [
+      "I'm not happy with the services I'm getting with this company. Can you please delete my account?",
+      "I would like to delete my account. I'm not happy with the service you're providing",
+      "Help me delete my account.  I am not satisfied with the service.",
+      "I'm not satisfied with the services that you are providing.  I would like to end my services and delete my account.",
+      "I am looking to delete my account. I'm not happy with the service provided by you."
+    ],
+    "text": "Intent: terminate account\n\nRepresentative user requests:\n- I'm not happy with the services I'm getting with this company. Can you please delete my account?\n- I would like to delete my account. I'm not happy with the service you're providing\n- Help me delete my account.  I am not satisfied with the service.\n- I'm not satisfied with the services that you are providing.  I would like to end my services and delete my account.\n- I am looking to delete my account. I'm not happy with the service provided by you."
+  },
+  {
+    "prototype_id": 168,
+    "intent_id": 56,
+    "intent": "top_up_by_bank_transfer_charge",
+    "examples": [
+      "Can I use SWIFT transfers?",
+      "Would I be able to use SWIFT transfers?",
+      "Can I do a SWIFT transfer?",
+      "are SWIFT transfers an option?",
+      "Are SWIFT transfers supported?"
+    ],
+    "text": "Intent: top up by bank transfer charge\n\nRepresentative user requests:\n- Can I use SWIFT transfers?\n- Would I be able to use SWIFT transfers?\n- Can I do a SWIFT transfer?\n- are SWIFT transfers an option?\n- Are SWIFT transfers supported?"
+  },
+  {
+    "prototype_id": 169,
+    "intent_id": 56,
+    "intent": "top_up_by_bank_transfer_charge",
+    "examples": [
+      "Are there fees for receiving a SEPA transfer?",
+      "how much will I be charged for making a transfer?",
+      "Will I be charged a fee for a SEPA transfer?",
+      "Is there a fee for a SEPA transfer",
+      "What is the handling fee for transfer?"
+    ],
+    "text": "Intent: top up by bank transfer charge\n\nRepresentative user requests:\n- Are there fees for receiving a SEPA transfer?\n- how much will I be charged for making a transfer?\n- Will I be charged a fee for a SEPA transfer?\n- Is there a fee for a SEPA transfer\n- What is the handling fee for transfer?"
+  },
+  {
+    "prototype_id": 170,
+    "intent_id": 56,
+    "intent": "top_up_by_bank_transfer_charge",
+    "examples": [
+      "Will I be charged any fee for receiving money?",
+      "Will I be charged for receiving money?",
+      "Will I be charged for topping up my account using a bank transfer?",
+      "Is there a charge for receiving money?",
+      "Am I going to be charged for receiving  money?"
+    ],
+    "text": "Intent: top up by bank transfer charge\n\nRepresentative user requests:\n- Will I be charged any fee for receiving money?\n- Will I be charged for receiving money?\n- Will I be charged for topping up my account using a bank transfer?\n- Is there a charge for receiving money?\n- Am I going to be charged for receiving  money?"
+  },
+  {
+    "prototype_id": 171,
+    "intent_id": 57,
+    "intent": "top_up_by_card_charge",
+    "examples": [
+      "Is there any fees for top ups?",
+      "Will there be any fees for top ups?",
+      "Will you charge an extra fee for top ups?",
+      "What fees to you have for top ups?",
+      "Are their fee's for top ups?"
+    ],
+    "text": "Intent: top up by card charge\n\nRepresentative user requests:\n- Is there any fees for top ups?\n- Will there be any fees for top ups?\n- Will you charge an extra fee for top ups?\n- What fees to you have for top ups?\n- Are their fee's for top ups?"
+  },
+  {
+    "prototype_id": 172,
+    "intent_id": 57,
+    "intent": "top_up_by_card_charge",
+    "examples": [
+      "how much do you charge to top up US cards?",
+      "What are the charges for topping up US card?",
+      "Is there a charge to use a Top up card in the US?",
+      "What do you charge to top up US cards?",
+      "What is the fee for topping up a US card?"
+    ],
+    "text": "Intent: top up by card charge\n\nRepresentative user requests:\n- how much do you charge to top up US cards?\n- What are the charges for topping up US card?\n- Is there a charge to use a Top up card in the US?\n- What do you charge to top up US cards?\n- What is the fee for topping up a US card?"
+  },
+  {
+    "prototype_id": 173,
+    "intent_id": 57,
+    "intent": "top_up_by_card_charge",
+    "examples": [
+      "If I add money with an international card, are there any fees?",
+      "Are there any fees if I want to add money using an international card?",
+      "Are there fees for adding money with an International card?",
+      "Is there a fee when I add money to my international card?",
+      "Is there a fee to add money to an international card?"
+    ],
+    "text": "Intent: top up by card charge\n\nRepresentative user requests:\n- If I add money with an international card, are there any fees?\n- Are there any fees if I want to add money using an international card?\n- Are there fees for adding money with an International card?\n- Is there a fee when I add money to my international card?\n- Is there a fee to add money to an international card?"
+  },
+  {
+    "prototype_id": 174,
+    "intent_id": 58,
+    "intent": "top_up_by_cash_or_cheque",
+    "examples": [
+      "Can I top up my account with a check?",
+      "Can I use a check to top up?",
+      "can i top up with check?",
+      "I want to deposit my check to top up my account",
+      "Help, I need to top up my account. Where do I send a check?"
+    ],
+    "text": "Intent: top up by cash or cheque\n\nRepresentative user requests:\n- Can I top up my account with a check?\n- Can I use a check to top up?\n- can i top up with check?\n- I want to deposit my check to top up my account\n- Help, I need to top up my account. Where do I send a check?"
+  },
+  {
+    "prototype_id": 175,
+    "intent_id": 58,
+    "intent": "top_up_by_cash_or_cheque",
+    "examples": [
+      "Is there an option to top up with a cheque?",
+      "Is there anyway to use a cheque to top up?",
+      "How do I top up with a cheque?",
+      "How can I top up with a cheque?",
+      "Can I top up using my cheque?"
+    ],
+    "text": "Intent: top up by cash or cheque\n\nRepresentative user requests:\n- Is there an option to top up with a cheque?\n- Is there anyway to use a cheque to top up?\n- How do I top up with a cheque?\n- How can I top up with a cheque?\n- Can I top up using my cheque?"
+  },
+  {
+    "prototype_id": 176,
+    "intent_id": 58,
+    "intent": "top_up_by_cash_or_cheque",
+    "examples": [
+      "I want to use cash to top up.",
+      "How do you top-up using cash?",
+      "How do I use cash to top up my account?",
+      "Can I top up using cash?",
+      "How do I top up with cash?"
+    ],
+    "text": "Intent: top up by cash or cheque\n\nRepresentative user requests:\n- I want to use cash to top up.\n- How do you top-up using cash?\n- How do I use cash to top up my account?\n- Can I top up using cash?\n- How do I top up with cash?"
+  },
+  {
+    "prototype_id": 177,
+    "intent_id": 59,
+    "intent": "top_up_failed",
+    "examples": [
+      "Why did my top-up not work?",
+      "Why has my top up failed?",
+      "Why has my top-up not worked?",
+      "My top-up does not seem to have worked, what  went wrong?",
+      "Why has my top-up failed?"
+    ],
+    "text": "Intent: top up failed\n\nRepresentative user requests:\n- Why did my top-up not work?\n- Why has my top up failed?\n- Why has my top-up not worked?\n- My top-up does not seem to have worked, what  went wrong?\n- Why has my top-up failed?"
+  },
+  {
+    "prototype_id": 178,
+    "intent_id": 59,
+    "intent": "top_up_failed",
+    "examples": [
+      "What's the problem? My card keeps getting declined for top up. I need to know what is going on.",
+      "Could you please recommend what I should do if my card keeps getting declined?  I planned to top-up today but I am unable to get it to work.  I need a fast solution to this problem.",
+      "My card keeps getting declined when I try to use it.  I would like to top-up, but it is not going though.",
+      "I need assistance finding out why I am unable to top-up my card, it keeps getting refused.  It is extremely imperative I get this resolved quickly.",
+      "I tried to top up with my card but it was declined. I was able to a couple days ago and it worked. Is something wrong? Can you check it for me please?"
+    ],
+    "text": "Intent: top up failed\n\nRepresentative user requests:\n- What's the problem? My card keeps getting declined for top up. I need to know what is going on.\n- Could you please recommend what I should do if my card keeps getting declined?  I planned to top-up today but I am unable to get it to work.  I need a fast solution to this problem.\n- My card keeps getting declined when I try to use it.  I would like to top-up, but it is not going though.\n- I need assistance finding out why I am unable to top-up my card, it keeps getting refused.  It is extremely imperative I get this resolved quickly.\n- I tried to top up with my card but it was declined. I was able to a couple days ago and it worked. Is something wrong? Can you check it for me please?"
+  },
+  {
+    "prototype_id": 179,
+    "intent_id": 59,
+    "intent": "top_up_failed",
+    "examples": [
+      "I tried to top up but the app rejected it.",
+      "The app has rejected my top up.",
+      "The app rejected my top up",
+      "My top-up was rejected by an app.",
+      "I tried to top up my account and it didn't work"
+    ],
+    "text": "Intent: top up failed\n\nRepresentative user requests:\n- I tried to top up but the app rejected it.\n- The app has rejected my top up.\n- The app rejected my top up\n- My top-up was rejected by an app.\n- I tried to top up my account and it didn't work"
+  },
+  {
+    "prototype_id": 180,
+    "intent_id": 60,
+    "intent": "top_up_limits",
+    "examples": [
+      "what is the limit for top-ups?",
+      "Is there a top-up limit?",
+      "Do top-ups have limits?",
+      "is there a limit for top up?",
+      "Do top-ups have a limit?"
+    ],
+    "text": "Intent: top up limits\n\nRepresentative user requests:\n- what is the limit for top-ups?\n- Is there a top-up limit?\n- Do top-ups have limits?\n- is there a limit for top up?\n- Do top-ups have a limit?"
+  },
+  {
+    "prototype_id": 181,
+    "intent_id": 60,
+    "intent": "top_up_limits",
+    "examples": [
+      "Is there a limit to how much I can top-up?",
+      "What's the limit to how much I can top up?",
+      "What's the amount that I can top-up?",
+      "What is the highest amount I can top-up?",
+      "Is there a limit to how much I can top up?"
+    ],
+    "text": "Intent: top up limits\n\nRepresentative user requests:\n- Is there a limit to how much I can top-up?\n- What's the limit to how much I can top up?\n- What's the amount that I can top-up?\n- What is the highest amount I can top-up?\n- Is there a limit to how much I can top up?"
+  },
+  {
+    "prototype_id": 182,
+    "intent_id": 60,
+    "intent": "top_up_limits",
+    "examples": [
+      "What's the maximum amount I can top up my card with please?",
+      "How much can I top up on my card?",
+      "What is the top-up limit for my card?",
+      "What is the top-up limit on my cards?",
+      "What is the most that I can top-up to a card?"
+    ],
+    "text": "Intent: top up limits\n\nRepresentative user requests:\n- What's the maximum amount I can top up my card with please?\n- How much can I top up on my card?\n- What is the top-up limit for my card?\n- What is the top-up limit on my cards?\n- What is the most that I can top-up to a card?"
+  },
+  {
+    "prototype_id": 183,
+    "intent_id": 61,
+    "intent": "top_up_reverted",
+    "examples": [
+      "Why has my top up been cancelled",
+      "Is there a reason my top-up has been cancelled?",
+      "Why was my top up cancelled?",
+      "For what reason did my top-up get cancelled?",
+      "Seems like my top-up has been cancelled"
+    ],
+    "text": "Intent: top up reverted\n\nRepresentative user requests:\n- Why has my top up been cancelled\n- Is there a reason my top-up has been cancelled?\n- Why was my top up cancelled?\n- For what reason did my top-up get cancelled?\n- Seems like my top-up has been cancelled"
+  },
+  {
+    "prototype_id": 184,
+    "intent_id": 61,
+    "intent": "top_up_reverted",
+    "examples": [
+      "What's the problem? I thought you offered crypto top up. This doesn't appear to be working at all. My money has now vanished from my account.",
+      "Something is wrong, my top-up is gone and I don't know what happened to my money.",
+      "My money is gone. I had topped up recently and saw it was there and went through, but now it's disappeared, what's going on?",
+      "My money is gone :( I had topped up recently and saw it was there and went through, but now it's disappeared, what's going on?",
+      "So, I was under the impression that you have an offer for crypto top up. This doesn't seem to be working. Now, the money has just disappeared from my account. What is the deal?"
+    ],
+    "text": "Intent: top up reverted\n\nRepresentative user requests:\n- What's the problem? I thought you offered crypto top up. This doesn't appear to be working at all. My money has now vanished from my account.\n- Something is wrong, my top-up is gone and I don't know what happened to my money.\n- My money is gone. I had topped up recently and saw it was there and went through, but now it's disappeared, what's going on?\n- My money is gone :( I had topped up recently and saw it was there and went through, but now it's disappeared, what's going on?\n- So, I was under the impression that you have an offer for crypto top up. This doesn't seem to be working. Now, the money has just disappeared from my account. What is the deal?"
+  },
+  {
+    "prototype_id": 185,
+    "intent_id": 61,
+    "intent": "top_up_reverted",
+    "examples": [
+      "Why was my top up reverted?",
+      "Why did my top up get reverted?",
+      "Why would my top up be reverted?",
+      "My top up may have been reverted",
+      "Why has my top-up been reverted?"
+    ],
+    "text": "Intent: top up reverted\n\nRepresentative user requests:\n- Why was my top up reverted?\n- Why did my top up get reverted?\n- Why would my top up be reverted?\n- My top up may have been reverted\n- Why has my top-up been reverted?"
+  },
+  {
+    "prototype_id": 186,
+    "intent_id": 62,
+    "intent": "topping_up_by_card",
+    "examples": [
+      "Can my friends top up my account?",
+      "Is it possible for friends to top up my account?",
+      "Can friends I have top-up my account?",
+      "Can other people top up my account?",
+      "Will my friends be able to top up my account?"
+    ],
+    "text": "Intent: topping up by card\n\nRepresentative user requests:\n- Can my friends top up my account?\n- Is it possible for friends to top up my account?\n- Can friends I have top-up my account?\n- Can other people top up my account?\n- Will my friends be able to top up my account?"
+  },
+  {
+    "prototype_id": 187,
+    "intent_id": 62,
+    "intent": "topping_up_by_card",
+    "examples": [
+      "I used my card to top up, but the money is not there!",
+      "I wasn't able to use my top up card because the money I put on there wasn't there anymore",
+      "How do I top up on my card?",
+      "Can you tell me how to top up on my card?",
+      "When I tried to top up using my card, all of the money disappeared."
+    ],
+    "text": "Intent: topping up by card\n\nRepresentative user requests:\n- I used my card to top up, but the money is not there!\n- I wasn't able to use my top up card because the money I put on there wasn't there anymore\n- How do I top up on my card?\n- Can you tell me how to top up on my card?\n- When I tried to top up using my card, all of the money disappeared."
+  },
+  {
+    "prototype_id": 188,
+    "intent_id": 62,
+    "intent": "topping_up_by_card",
+    "examples": [
+      "How can I transfer money using my credit card?",
+      "How can I use my credit card to transfer money?",
+      "How do I go about transferring money using my credit card?",
+      "I want to know how to transfer money with my credit card",
+      "I want to transfer money with my credit card."
+    ],
+    "text": "Intent: topping up by card\n\nRepresentative user requests:\n- How can I transfer money using my credit card?\n- How can I use my credit card to transfer money?\n- How do I go about transferring money using my credit card?\n- I want to know how to transfer money with my credit card\n- I want to transfer money with my credit card."
+  },
+  {
+    "prototype_id": 189,
+    "intent_id": 63,
+    "intent": "transaction_charged_twice",
+    "examples": [
+      "I have a transaction showing up multiple times.",
+      "I have a transaction showing multiple times.",
+      "A transaction is showing more than once.",
+      "I have a transaction that shows multiple times.",
+      "I have a transaction showing up more than once."
+    ],
+    "text": "Intent: transaction charged twice\n\nRepresentative user requests:\n- I have a transaction showing up multiple times.\n- I have a transaction showing multiple times.\n- A transaction is showing more than once.\n- I have a transaction that shows multiple times.\n- I have a transaction showing up more than once."
+  },
+  {
+    "prototype_id": 190,
+    "intent_id": 63,
+    "intent": "transaction_charged_twice",
+    "examples": [
+      "I was charged for the same thing twice",
+      "I was charged twice for the same thing.",
+      "I think I got charged twice for the same thing",
+      "Why was I charged twice for the same thing?",
+      "Why did I get charged twice for the same thing"
+    ],
+    "text": "Intent: transaction charged twice\n\nRepresentative user requests:\n- I was charged for the same thing twice\n- I was charged twice for the same thing.\n- I think I got charged twice for the same thing\n- Why was I charged twice for the same thing?\n- Why did I get charged twice for the same thing"
+  },
+  {
+    "prototype_id": 191,
+    "intent_id": 63,
+    "intent": "transaction_charged_twice",
+    "examples": [
+      "The first payment I attempted for my card at the store earlier did not process so I had to make a second attempt. The second time it worked. It now appears I was charged twice. After looking at the app I see a pending charge. Please remove the pending amount because it is clearly not accurate and was declined.",
+      "I have a payment that shows twice",
+      "It seems my card payment was completed twice. I paid at the store previously and the first one did not seem to go through. After a second attempt, it did go through. I now see within the app that I have been charged twice with one of them pending. Can you please remove the pending amount because it is clearly something that was declined?",
+      "I have a duplicate payment on my card.",
+      "There is a duplicate payment on my card. Why?"
+    ],
+    "text": "Intent: transaction charged twice\n\nRepresentative user requests:\n- The first payment I attempted for my card at the store earlier did not process so I had to make a second attempt. The second time it worked. It now appears I was charged twice. After looking at the app I see a pending charge. Please remove the pending amount because it is clearly not accurate and was declined.\n- I have a payment that shows twice\n- It seems my card payment was completed twice. I paid at the store previously and the first one did not seem to go through. After a second attempt, it did go through. I now see within the app that I have been charged twice with one of them pending. Can you please remove the pending amount because it is clearly something that was declined?\n- I have a duplicate payment on my card.\n- There is a duplicate payment on my card. Why?"
+  },
+  {
+    "prototype_id": 192,
+    "intent_id": 64,
+    "intent": "transfer_fee_charged",
+    "examples": [
+      "I have used my account abroad for a while without any fees, why am I being charged additional fees all of a sudden?",
+      "I've been using my account while abroad for a while but only recently I've been charged a fee. Why am I only being charged a fee now.",
+      "I've use this account all the time, including over this past month, to pay for things from my new place abroad. I'm a really good customer, so why do I suddenly have new fees? I should be rewarded instead of charged more fees.",
+      "I've use my accounts all the time to manage my payments for my place abroad that I just got. I now see that I suddenly have new fees.I'm a frequent customer, so why are you charging me new fees instead of rewarding me?",
+      "I noticed that there was an extra charge fee on my account. Could You explain to me why?"
+    ],
+    "text": "Intent: transfer fee charged\n\nRepresentative user requests:\n- I have used my account abroad for a while without any fees, why am I being charged additional fees all of a sudden?\n- I've been using my account while abroad for a while but only recently I've been charged a fee. Why am I only being charged a fee now.\n- I've use this account all the time, including over this past month, to pay for things from my new place abroad. I'm a really good customer, so why do I suddenly have new fees? I should be rewarded instead of charged more fees.\n- I've use my accounts all the time to manage my payments for my place abroad that I just got. I now see that I suddenly have new fees.I'm a frequent customer, so why are you charging me new fees instead of rewarding me?\n- I noticed that there was an extra charge fee on my account. Could You explain to me why?"
+  },
+  {
+    "prototype_id": 193,
+    "intent_id": 64,
+    "intent": "transfer_fee_charged",
+    "examples": [
+      "I was charged a transfer fee, why is that?",
+      "Why did I get charged a fee for my transfer?",
+      "Why was my transfer charged a fee?",
+      "why was i charged a fee to transfer",
+      "Why was I charged an extra fee when doing a transfer?"
+    ],
+    "text": "Intent: transfer fee charged\n\nRepresentative user requests:\n- I was charged a transfer fee, why is that?\n- Why did I get charged a fee for my transfer?\n- Why was my transfer charged a fee?\n- why was i charged a fee to transfer\n- Why was I charged an extra fee when doing a transfer?"
+  },
+  {
+    "prototype_id": 194,
+    "intent_id": 64,
+    "intent": "transfer_fee_charged",
+    "examples": [
+      "I made a transfer and according to the receiver \"they haven't received the right amount\" Its lesser than it should be.Now I have to transfer more money to make up for the missing amount . Can you please help me about this,what should be done",
+      "I made a transfer and according to the receiver \"they haven't received the right amount\" Its lesser than it should be.Now I have to transfer more money to make up for the missing amount . Can you please help me about this, what should be done ?",
+      "I made a transfer and the receiver said they haven't actually received the right amount, but it's a bit less. Now I have to transfer more money to make up for the missing bit. Can you please alert me about this, what has been going on?",
+      "I made a transfer and the receiver did not get the right amount its lesser than what it should be,Now I have to transfer more money to make up for the missing amount . Can you please help me about this, what should be done",
+      "A receiver let me know that they didn't receive the full transfer I completed and that it was actually a bit less than what I sent. At this point I have to make another transfer to make up for the amount missing. Can you please follow up with what's going  on here?"
+    ],
+    "text": "Intent: transfer fee charged\n\nRepresentative user requests:\n- I made a transfer and according to the receiver \"they haven't received the right amount\" Its lesser than it should be.Now I have to transfer more money to make up for the missing amount . Can you please help me about this,what should be done\n- I made a transfer and according to the receiver \"they haven't received the right amount\" Its lesser than it should be.Now I have to transfer more money to make up for the missing amount . Can you please help me about this, what should be done ?\n- I made a transfer and the receiver said they haven't actually received the right amount, but it's a bit less. Now I have to transfer more money to make up for the missing bit. Can you please alert me about this, what has been going on?\n- I made a transfer and the receiver did not get the right amount its lesser than what it should be,Now I have to transfer more money to make up for the missing amount . Can you please help me about this, what should be done\n- A receiver let me know that they didn't receive the full transfer I completed and that it was actually a bit less than what I sent. At this point I have to make another transfer to make up for the amount missing. Can you please follow up with what's going  on here?"
+  },
+  {
+    "prototype_id": 195,
+    "intent_id": 65,
+    "intent": "transfer_into_account",
+    "examples": [
+      "How do I top up my account with a bank transfer?",
+      "How do I use bank transfer to top up my account?",
+      "How can I top up my account by bank transfer?",
+      "Tell me how to top up my account using bank transfer.",
+      "How do I go forth with bank transfers for top up accounts?"
+    ],
+    "text": "Intent: transfer into account\n\nRepresentative user requests:\n- How do I top up my account with a bank transfer?\n- How do I use bank transfer to top up my account?\n- How can I top up my account by bank transfer?\n- Tell me how to top up my account using bank transfer.\n- How do I go forth with bank transfers for top up accounts?"
+  },
+  {
+    "prototype_id": 196,
+    "intent_id": 65,
+    "intent": "transfer_into_account",
+    "examples": [
+      "How can I transfer money into my account?",
+      "How do I transfer money into my account?",
+      "I need to transfer money into my account, HOW?",
+      "I would like to know how to transfer money into my account.",
+      "For my account, how do I transfer money in?"
+    ],
+    "text": "Intent: transfer into account\n\nRepresentative user requests:\n- How can I transfer money into my account?\n- How do I transfer money into my account?\n- I need to transfer money into my account, HOW?\n- I would like to know how to transfer money into my account.\n- For my account, how do I transfer money in?"
+  },
+  {
+    "prototype_id": 197,
+    "intent_id": 65,
+    "intent": "transfer_into_account",
+    "examples": [
+      "I need to add money to my account. Can I do so via bank transfer?",
+      "Can I add money to my account via bank transfer?",
+      "Can I use a bank transfer to add money to my account?",
+      "I have no more money in my account.  Is there a way to do a bank transfer to put money into my account?",
+      "I am out of money in my account and I was wondering if I could do a bank transfer is put more in it?"
+    ],
+    "text": "Intent: transfer into account\n\nRepresentative user requests:\n- I need to add money to my account. Can I do so via bank transfer?\n- Can I add money to my account via bank transfer?\n- Can I use a bank transfer to add money to my account?\n- I have no more money in my account.  Is there a way to do a bank transfer to put money into my account?\n- I am out of money in my account and I was wondering if I could do a bank transfer is put more in it?"
+  },
+  {
+    "prototype_id": 198,
+    "intent_id": 66,
+    "intent": "transfer_not_received_by_recipient",
+    "examples": [
+      "How long should it take for a transfer to go through? I have been waiting a while.",
+      "How long will it take for my transfer to arrive?",
+      "My transfer hasn't arrived",
+      "I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number is the right one, I've checked that several times already.",
+      "How long does it take for the transfer to go through?"
+    ],
+    "text": "Intent: transfer not received by recipient\n\nRepresentative user requests:\n- How long should it take for a transfer to go through? I have been waiting a while.\n- How long will it take for my transfer to arrive?\n- My transfer hasn't arrived\n- I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number is the right one, I've checked that several times already.\n- How long does it take for the transfer to go through?"
+  },
+  {
+    "prototype_id": 199,
+    "intent_id": 66,
+    "intent": "transfer_not_received_by_recipient",
+    "examples": [
+      "I just sent money but the person I sent it to doesn't see it. What happened?",
+      "I transferred some money but it hasn't arrived.",
+      "I did a money transaction and the recipient doesn't see it",
+      "I haven't received money from a transfer?",
+      "the money i transferred didnt arrive"
+    ],
+    "text": "Intent: transfer not received by recipient\n\nRepresentative user requests:\n- I just sent money but the person I sent it to doesn't see it. What happened?\n- I transferred some money but it hasn't arrived.\n- I did a money transaction and the recipient doesn't see it\n- I haven't received money from a transfer?\n- the money i transferred didnt arrive"
+  },
+  {
+    "prototype_id": 200,
+    "intent_id": 66,
+    "intent": "transfer_not_received_by_recipient",
+    "examples": [
+      "Why hasn't my transaction arrived to my friend yet?",
+      "Why hasn't my friend's transaction arrive yet?",
+      "Why hasn't the transaction I did to my friend arrive yet?",
+      "Why didn't my friend's transaction arrive yet?",
+      "Why hasn't the transaction I did to my friend arrived yet?"
+    ],
+    "text": "Intent: transfer not received by recipient\n\nRepresentative user requests:\n- Why hasn't my transaction arrived to my friend yet?\n- Why hasn't my friend's transaction arrive yet?\n- Why hasn't the transaction I did to my friend arrive yet?\n- Why didn't my friend's transaction arrive yet?\n- Why hasn't the transaction I did to my friend arrived yet?"
+  },
+  {
+    "prototype_id": 201,
+    "intent_id": 67,
+    "intent": "transfer_timing",
+    "examples": [
+      "I need to transfer something from China, How long will it take?",
+      "I need to urgently transfer something from China. How long will it approximately take?",
+      "I need quickly transfer something from China. About how long will it take?",
+      "How long will it take to transfer something from China?",
+      "If I need to transfer something quick from China, how long does that take?"
+    ],
+    "text": "Intent: transfer timing\n\nRepresentative user requests:\n- I need to transfer something from China, How long will it take?\n- I need to urgently transfer something from China. How long will it approximately take?\n- I need quickly transfer something from China. About how long will it take?\n- How long will it take to transfer something from China?\n- If I need to transfer something quick from China, how long does that take?"
+  },
+  {
+    "prototype_id": 202,
+    "intent_id": 67,
+    "intent": "transfer_timing",
+    "examples": [
+      "How long will a transfer take from Europe?",
+      "How long will a transfer from Europe take?",
+      "how long does it take for a transfer from Europe to go through?",
+      "How long does it take in Europe to do a transfer?",
+      "How long will this transfer from europe take?"
+    ],
+    "text": "Intent: transfer timing\n\nRepresentative user requests:\n- How long will a transfer take from Europe?\n- How long will a transfer from Europe take?\n- how long does it take for a transfer from Europe to go through?\n- How long does it take in Europe to do a transfer?\n- How long will this transfer from europe take?"
+  },
+  {
+    "prototype_id": 203,
+    "intent_id": 67,
+    "intent": "transfer_timing",
+    "examples": [
+      "I've made a transfer, how long until the money reaches my account?",
+      "How long does it take for a transfer to reach my account?",
+      "How long will it take for the money to reach my account?",
+      "How long does it take for a transfer to be in my account?",
+      "When will the money from a transfer be made available on my account?"
+    ],
+    "text": "Intent: transfer timing\n\nRepresentative user requests:\n- I've made a transfer, how long until the money reaches my account?\n- How long does it take for a transfer to reach my account?\n- How long will it take for the money to reach my account?\n- How long does it take for a transfer to be in my account?\n- When will the money from a transfer be made available on my account?"
+  },
+  {
+    "prototype_id": 204,
+    "intent_id": 68,
+    "intent": "unable_to_verify_identity",
+    "examples": [
+      "The app does not recognize who I am.",
+      "The app is not able to realize that it is me.",
+      "The app is telling me that I am not me.",
+      "The app does not believe that I am myself",
+      "The app doesn't believe that I am myself"
+    ],
+    "text": "Intent: unable to verify identity\n\nRepresentative user requests:\n- The app does not recognize who I am.\n- The app is not able to realize that it is me.\n- The app is telling me that I am not me.\n- The app does not believe that I am myself\n- The app doesn't believe that I am myself"
+  },
+  {
+    "prototype_id": 205,
+    "intent_id": 68,
+    "intent": "unable_to_verify_identity",
+    "examples": [
+      "Help me verify my identity.",
+      "I don't have a way to prove my identity.",
+      "I am having trouble to verify my identity",
+      "I'm having difficulty verifying my identity.",
+      "What do I have to do to prove my identity?"
+    ],
+    "text": "Intent: unable to verify identity\n\nRepresentative user requests:\n- Help me verify my identity.\n- I don't have a way to prove my identity.\n- I am having trouble to verify my identity\n- I'm having difficulty verifying my identity.\n- What do I have to do to prove my identity?"
+  },
+  {
+    "prototype_id": 206,
+    "intent_id": 68,
+    "intent": "unable_to_verify_identity",
+    "examples": [
+      "Why am I unable verify my id?",
+      "How come I can't seem to verify my id?",
+      "Why am I unable to verify my id?",
+      "Why isn't my id verifying?",
+      "Why can't my ID be verified?"
+    ],
+    "text": "Intent: unable to verify identity\n\nRepresentative user requests:\n- Why am I unable verify my id?\n- How come I can't seem to verify my id?\n- Why am I unable to verify my id?\n- Why isn't my id verifying?\n- Why can't my ID be verified?"
+  },
+  {
+    "prototype_id": 207,
+    "intent_id": 69,
+    "intent": "verify_my_identity",
+    "examples": [
+      "What forms of ID do you need for identity verification?",
+      "What ID do I need to verify my identity?",
+      "What forms of ID work for verification?",
+      "What forms of ID should I use for verification?",
+      "What do you require for identification verification?"
+    ],
+    "text": "Intent: verify my identity\n\nRepresentative user requests:\n- What forms of ID do you need for identity verification?\n- What ID do I need to verify my identity?\n- What forms of ID work for verification?\n- What forms of ID should I use for verification?\n- What do you require for identification verification?"
+  },
+  {
+    "prototype_id": 208,
+    "intent_id": 69,
+    "intent": "verify_my_identity",
+    "examples": [
+      "What do I need for the identity check?",
+      "What is needed for the identity verification?",
+      "What do I need for the identity verification?",
+      "What do you need for the identity verification",
+      "Can you tell me what i need for the identity check?"
+    ],
+    "text": "Intent: verify my identity\n\nRepresentative user requests:\n- What do I need for the identity check?\n- What is needed for the identity verification?\n- What do I need for the identity verification?\n- What do you need for the identity verification\n- Can you tell me what i need for the identity check?"
+  },
+  {
+    "prototype_id": 209,
+    "intent_id": 69,
+    "intent": "verify_my_identity",
+    "examples": [
+      "How do I verify my identity?",
+      "How can I verify my identity?",
+      "How do I go about verifying my identity?",
+      "I need to verify my identity. How do I do that?",
+      "What can I use to verify my identity?"
+    ],
+    "text": "Intent: verify my identity\n\nRepresentative user requests:\n- How do I verify my identity?\n- How can I verify my identity?\n- How do I go about verifying my identity?\n- I need to verify my identity. How do I do that?\n- What can I use to verify my identity?"
+  },
+  {
+    "prototype_id": 210,
+    "intent_id": 70,
+    "intent": "verify_source_of_funds",
+    "examples": [
+      "I have to verify my source of funds.",
+      "What do I do to verify my source of funds?",
+      "How do I verify my source of funds?",
+      "How can I verify my source of funds?",
+      "How do I verify the source of my funds?"
+    ],
+    "text": "Intent: verify source of funds\n\nRepresentative user requests:\n- I have to verify my source of funds.\n- What do I do to verify my source of funds?\n- How do I verify my source of funds?\n- How can I verify my source of funds?\n- How do I verify the source of my funds?"
+  },
+  {
+    "prototype_id": 211,
+    "intent_id": 70,
+    "intent": "verify_source_of_funds",
+    "examples": [
+      "How do I see the source of my money?",
+      "How can I tell where the money came from?",
+      "How do I know where my money comes from?",
+      "Where do I go to see the source of my available money?",
+      "Can I see where my money came from?"
+    ],
+    "text": "Intent: verify source of funds\n\nRepresentative user requests:\n- How do I see the source of my money?\n- How can I tell where the money came from?\n- How do I know where my money comes from?\n- Where do I go to see the source of my available money?\n- Can I see where my money came from?"
+  },
+  {
+    "prototype_id": 212,
+    "intent_id": 70,
+    "intent": "verify_source_of_funds",
+    "examples": [
+      "Where can I see where my funds came from?",
+      "How can I know where did my funds come from?",
+      "How do I know where my funds come from?",
+      "Where can I find out where my funds came from?",
+      "Can you tell me how to tell where my funds come from?"
+    ],
+    "text": "Intent: verify source of funds\n\nRepresentative user requests:\n- Where can I see where my funds came from?\n- How can I know where did my funds come from?\n- How do I know where my funds come from?\n- Where can I find out where my funds came from?\n- Can you tell me how to tell where my funds come from?"
+  },
+  {
+    "prototype_id": 213,
+    "intent_id": 71,
+    "intent": "verify_top_up",
+    "examples": [
+      "Why do I need to verify the top-up?",
+      "Why do I need to verify a top-up?",
+      "Why should I verify the top-up?",
+      "What's the deal with verifying the top-up?",
+      "why do i have to verify top up?"
+    ],
+    "text": "Intent: verify top up\n\nRepresentative user requests:\n- Why do I need to verify the top-up?\n- Why do I need to verify a top-up?\n- Why should I verify the top-up?\n- What's the deal with verifying the top-up?\n- why do i have to verify top up?"
+  },
+  {
+    "prototype_id": 214,
+    "intent_id": 71,
+    "intent": "verify_top_up",
+    "examples": [
+      "How do I verify the top-up card?",
+      "How do I go about verifying the top-up card?",
+      "How can I verify the top-up card?",
+      "Can you show me how to verify the top-up card?",
+      "How can I verify my top-up card?"
+    ],
+    "text": "Intent: verify top up\n\nRepresentative user requests:\n- How do I verify the top-up card?\n- How do I go about verifying the top-up card?\n- How can I verify the top-up card?\n- Can you show me how to verify the top-up card?\n- How can I verify my top-up card?"
+  },
+  {
+    "prototype_id": 215,
+    "intent_id": 71,
+    "intent": "verify_top_up",
+    "examples": [
+      "Where is the top-up verification code?",
+      "Where is my top-up verification code?",
+      "can you tell me where to find the top-up verification code?",
+      "I CAN NOT FIND THE TOP-UP VERIFICATION CODE.",
+      "Where can I find the top up verification code?"
+    ],
+    "text": "Intent: verify top up\n\nRepresentative user requests:\n- Where is the top-up verification code?\n- Where is my top-up verification code?\n- can you tell me where to find the top-up verification code?\n- I CAN NOT FIND THE TOP-UP VERIFICATION CODE.\n- Where can I find the top up verification code?"
+  },
+  {
+    "prototype_id": 216,
+    "intent_id": 72,
+    "intent": "virtual_card_not_working",
+    "examples": [
+      "I tried paying with my disposable virtual card earlier but it was rejected. What can I do to fix this?",
+      "My disposable virtual card was rejected.",
+      "My disposable virtual card got rejected",
+      "Why was my virtual card rejected?",
+      "I can't make purchases with my virtual card."
+    ],
+    "text": "Intent: virtual card not working\n\nRepresentative user requests:\n- I tried paying with my disposable virtual card earlier but it was rejected. What can I do to fix this?\n- My disposable virtual card was rejected.\n- My disposable virtual card got rejected\n- Why was my virtual card rejected?\n- I can't make purchases with my virtual card."
+  },
+  {
+    "prototype_id": 217,
+    "intent_id": 72,
+    "intent": "virtual_card_not_working",
+    "examples": [
+      "I can't get my virtual card to work.",
+      "I can't get the virtual card to work",
+      "I can't seem to get my virtual card to work.",
+      "I can't get my virtual card to work at all",
+      "i cannot get virtual card to work"
+    ],
+    "text": "Intent: virtual card not working\n\nRepresentative user requests:\n- I can't get my virtual card to work.\n- I can't get the virtual card to work\n- I can't seem to get my virtual card to work.\n- I can't get my virtual card to work at all\n- i cannot get virtual card to work"
+  },
+  {
+    "prototype_id": 218,
+    "intent_id": 72,
+    "intent": "virtual_card_not_working",
+    "examples": [
+      "My disposable virtual card isn't working.",
+      "My disposable virtual card won't work.",
+      "I cannot get my disposable virtual card to work",
+      "I can't use my virtual disposable card",
+      "Why isn't my disposable virtual card working?"
+    ],
+    "text": "Intent: virtual card not working\n\nRepresentative user requests:\n- My disposable virtual card isn't working.\n- My disposable virtual card won't work.\n- I cannot get my disposable virtual card to work\n- I can't use my virtual disposable card\n- Why isn't my disposable virtual card working?"
+  },
+  {
+    "prototype_id": 219,
+    "intent_id": 73,
+    "intent": "visa_or_mastercard",
+    "examples": [
+      "Do I have a choice for a Mastercard?",
+      "I want a Mastercard, instead.",
+      "I'd prefer Mastercard.",
+      "I would prefer a Mastercard.",
+      "I'd prefer a Mastercard."
+    ],
+    "text": "Intent: visa or mastercard\n\nRepresentative user requests:\n- Do I have a choice for a Mastercard?\n- I want a Mastercard, instead.\n- I'd prefer Mastercard.\n- I would prefer a Mastercard.\n- I'd prefer a Mastercard."
+  },
+  {
+    "prototype_id": 220,
+    "intent_id": 73,
+    "intent": "visa_or_mastercard",
+    "examples": [
+      "I would like to get both a Visa and MasterCard?",
+      "Can I get both a Visa and a Mastercard from you?",
+      "Can I get a Visa or Mastercard?",
+      "Do I get Visa or Mastercard?",
+      "Can I choose between Visa and Mastercard?"
+    ],
+    "text": "Intent: visa or mastercard\n\nRepresentative user requests:\n- I would like to get both a Visa and MasterCard?\n- Can I get both a Visa and a Mastercard from you?\n- Can I get a Visa or Mastercard?\n- Do I get Visa or Mastercard?\n- Can I choose between Visa and Mastercard?"
+  },
+  {
+    "prototype_id": 221,
+    "intent_id": 73,
+    "intent": "visa_or_mastercard",
+    "examples": [
+      "I would like to get a Visa card",
+      "I want to get a Visa card",
+      "Please help me get a Visa card.",
+      "How can get a Visa card?",
+      "Can I get a Visa card?"
+    ],
+    "text": "Intent: visa or mastercard\n\nRepresentative user requests:\n- I would like to get a Visa card\n- I want to get a Visa card\n- Please help me get a Visa card.\n- How can get a Visa card?\n- Can I get a Visa card?"
+  },
+  {
+    "prototype_id": 222,
+    "intent_id": 74,
+    "intent": "why_verify_identity",
+    "examples": [
+      "Can I use my account even though the identity verification has not passed yet?",
+      "Can I already use my account although the identity verification has not passed yet?",
+      "Can I use my account although the identity verification has not been accepted yet?",
+      "Can I use my account before the identity verification is complete?",
+      "Can I use my account although my identity verification has yet to pass?"
+    ],
+    "text": "Intent: why verify identity\n\nRepresentative user requests:\n- Can I use my account even though the identity verification has not passed yet?\n- Can I already use my account although the identity verification has not passed yet?\n- Can I use my account although the identity verification has not been accepted yet?\n- Can I use my account before the identity verification is complete?\n- Can I use my account although my identity verification has yet to pass?"
+  },
+  {
+    "prototype_id": 223,
+    "intent_id": 74,
+    "intent": "why_verify_identity",
+    "examples": [
+      "Why do you need to verify my identity?",
+      "Why do I need to verify my identity?",
+      "Why is it required to verify my identity?",
+      "Why does my identity need verification?",
+      "Why do you need verification for my identity?"
+    ],
+    "text": "Intent: why verify identity\n\nRepresentative user requests:\n- Why do you need to verify my identity?\n- Why do I need to verify my identity?\n- Why is it required to verify my identity?\n- Why does my identity need verification?\n- Why do you need verification for my identity?"
+  },
+  {
+    "prototype_id": 224,
+    "intent_id": 74,
+    "intent": "why_verify_identity",
+    "examples": [
+      "Why do you need so much information about my identity?",
+      "Why on earth do you need so much personal id info from me?",
+      "Why do you need so much id info from me?",
+      "Why do you need all these details about my identity?",
+      "I answered so many questions about my identity. Why do you need this info?"
+    ],
+    "text": "Intent: why verify identity\n\nRepresentative user requests:\n- Why do you need so much information about my identity?\n- Why on earth do you need so much personal id info from me?\n- Why do you need so much id info from me?\n- Why do you need all these details about my identity?\n- I answered so many questions about my identity. Why do you need this info?"
+  },
+  {
+    "prototype_id": 225,
+    "intent_id": 75,
+    "intent": "wrong_amount_of_cash_received",
+    "examples": [
+      "I was only given $20 when I tried to get $100",
+      "I wanted to take out $100 but I only got $20.",
+      "Why did I only get $20 when I asked for $100?",
+      "I wanted $100 but only got $20",
+      "Got only $20 when I tried to withdraw $100."
+    ],
+    "text": "Intent: wrong amount of cash received\n\nRepresentative user requests:\n- I was only given $20 when I tried to get $100\n- I wanted to take out $100 but I only got $20.\n- Why did I only get $20 when I asked for $100?\n- I wanted $100 but only got $20\n- Got only $20 when I tried to withdraw $100."
+  },
+  {
+    "prototype_id": 226,
+    "intent_id": 75,
+    "intent": "wrong_amount_of_cash_received",
+    "examples": [
+      "The ATM gave me less cash than requested",
+      "The ATM did not give me as much cash as I requested.",
+      "The atm didn't give me all my cash",
+      "Help, the ATM didn't give me all the money I requested",
+      "I requested money from the ATM and it didn't give me as much as I requested."
+    ],
+    "text": "Intent: wrong amount of cash received\n\nRepresentative user requests:\n- The ATM gave me less cash than requested\n- The ATM did not give me as much cash as I requested.\n- The atm didn't give me all my cash\n- Help, the ATM didn't give me all the money I requested\n- I requested money from the ATM and it didn't give me as much as I requested."
+  },
+  {
+    "prototype_id": 227,
+    "intent_id": 75,
+    "intent": "wrong_amount_of_cash_received",
+    "examples": [
+      "I didn't receive the correct amount of cash",
+      "I did not receive the right amount of cash I requested",
+      "I did not receive the correct amount of cash.",
+      "I did not receive the right amount of cash.",
+      "I was given the wrong amount of cash"
+    ],
+    "text": "Intent: wrong amount of cash received\n\nRepresentative user requests:\n- I didn't receive the correct amount of cash\n- I did not receive the right amount of cash I requested\n- I did not receive the correct amount of cash.\n- I did not receive the right amount of cash.\n- I was given the wrong amount of cash"
+  },
+  {
+    "prototype_id": 228,
+    "intent_id": 76,
+    "intent": "wrong_exchange_rate_for_cash_withdrawal",
+    "examples": [
+      "The exchange rate was wrong in the foreign country I got cash in.",
+      "The exchange rate for the money I took out in a foreign country is wrong.",
+      "While abroad, I got cash, and the exchange rate applied is wrong.",
+      "The applied exchange rate is wrong for the cash I got abroad.",
+      "I believe a wrong exchange rate was applied towards a cash transaction I made abroad."
+    ],
+    "text": "Intent: wrong exchange rate for cash withdrawal\n\nRepresentative user requests:\n- The exchange rate was wrong in the foreign country I got cash in.\n- The exchange rate for the money I took out in a foreign country is wrong.\n- While abroad, I got cash, and the exchange rate applied is wrong.\n- The applied exchange rate is wrong for the cash I got abroad.\n- I believe a wrong exchange rate was applied towards a cash transaction I made abroad."
+  },
+  {
+    "prototype_id": 229,
+    "intent_id": 76,
+    "intent": "wrong_exchange_rate_for_cash_withdrawal",
+    "examples": [
+      "I withdrew cash and I think the exchange rate is wrong.",
+      "I found the exchange rate for my cash withdrawal is wrong",
+      "The exchange rate for my cash withdrawal was incorrect",
+      "I withdrew some cash and the exchange rate seems to be wrong.",
+      "When I received my cash, the exchange rate was wrong."
+    ],
+    "text": "Intent: wrong exchange rate for cash withdrawal\n\nRepresentative user requests:\n- I withdrew cash and I think the exchange rate is wrong.\n- I found the exchange rate for my cash withdrawal is wrong\n- The exchange rate for my cash withdrawal was incorrect\n- I withdrew some cash and the exchange rate seems to be wrong.\n- When I received my cash, the exchange rate was wrong."
+  },
+  {
+    "prototype_id": 230,
+    "intent_id": 76,
+    "intent": "wrong_exchange_rate_for_cash_withdrawal",
+    "examples": [
+      "Over the holiday I withdrew cash from the ATM and it seems that I was severely overcharged. Had I known that I would be charged those fees, I would not have used the ATM!",
+      "Can I make a withdraw in my home currency at an ATM? I'm on vacation and don't have cash with me. This is cause for a bit of concern. Is it possible to withdraw here without additional fees?",
+      "Can I make a withdraw in my home currency at an ATM? I'm on vacation and am a bit worried because I don't have cash with me. Is it possible to withdraw here without any additional costs or fees?",
+      "Can i get money in my home currency at my ATM ?I am on holiday and bit concerned because i do not have any cash with me .Is it possible to withdraw without any additional cost.",
+      "Can I get money in my home currency at an ATM? I'm on vacation and don't have cash with me. This is cause for a bit of concern. Is it possible to withdraw here without additional cost?"
+    ],
+    "text": "Intent: wrong exchange rate for cash withdrawal\n\nRepresentative user requests:\n- Over the holiday I withdrew cash from the ATM and it seems that I was severely overcharged. Had I known that I would be charged those fees, I would not have used the ATM!\n- Can I make a withdraw in my home currency at an ATM? I'm on vacation and don't have cash with me. This is cause for a bit of concern. Is it possible to withdraw here without additional fees?\n- Can I make a withdraw in my home currency at an ATM? I'm on vacation and am a bit worried because I don't have cash with me. Is it possible to withdraw here without any additional costs or fees?\n- Can i get money in my home currency at my ATM ?I am on holiday and bit concerned because i do not have any cash with me .Is it possible to withdraw without any additional cost.\n- Can I get money in my home currency at an ATM? I'm on vacation and don't have cash with me. This is cause for a bit of concern. Is it possible to withdraw here without additional cost?"
+  }
+]

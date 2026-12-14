@@ -1,0 +1,41 @@
+{
+  "provider_unavailable": {
+    "error": "llm_unavailable",
+    "request_id": "2f7ee6c3-6a55-47eb-9a72-c1bd3990df93",
+    "requires_human_review": true,
+    "auto_response_allowed": false
+  },
+  "readiness_when_down": {
+    "status": "not_ready",
+    "stage": 4,
+    "ready_for": null,
+    "answer_ready": false,
+    "auto_response_allowed": false,
+    "llm_probe": "model_listing_only",
+    "model_version": "banking77-ensemble-3ec7270231735ea3",
+    "kb_version": "demo-kb-6b827b70c709d24f",
+    "components": {
+      "classifier": "ready",
+      "retrieval": "ready",
+      "llm": "unavailable"
+    }
+  },
+  "classifier_available": true,
+  "passed": true,
+  "recovered_health": {
+    "status": "ready",
+    "stage": 4,
+    "ready_for": "rag_drafts",
+    "answer_ready": true,
+    "auto_response_allowed": false,
+    "llm_probe": "model_listing_only",
+    "model_version": "banking77-ensemble-3ec7270231735ea3",
+    "kb_version": "demo-kb-6b827b70c709d24f",
+    "components": {
+      "classifier": "ready",
+      "retrieval": "ready",
+      "llm": "reachable"
+    }
+  },
+  "checked_utc": "2026-12-11T16:20:10.037618+00:00"
+}

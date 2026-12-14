@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "image_digest": "ghcr.io/ggml-org/llama.cpp@sha256:9dcc280118c4cf888cf9cdcf9c6ddfbcab19ef53593d5da451ee5f83c3b2437a",
+  "model_sha256": "f9ede8ad7e690863ca90cbdf062373c3c288e121421a7206f3a775c045ec268d",
+  "runtime_config": {
+    "model_file": "~/.lmstudio/models/InferenceIllusionist/Mistral-Nemo-Instruct-12B-iMat-GGUF/Mistral-Nemo-Instruct-12B-iMat-Q3_K_M.gguf",
+    "image": "ghcr.io/ggml-org/llama.cpp:server-cuda",
+    "gpu_layers": 28,
+    "context_size": 4096,
+    "threads": 6
+  },
+  "gpu_probe": "NVIDIA GeForce RTX 3060 Ti, 596.21, 8192 MiB, 1102 MiB",
+  "model_bytes": 6083090336,
+  "gpu_offloaded_layers": 28,
+  "total_layers": 41,
+  "read_only_model_mount": true,
+  "llm_port_published": false,
+  "rag_report": "reports\\rag\\20261210T143742Z.json",
+  "failure_check": {
+    "health_status": 503,
+    "answer_status": 503,
+    "answer": {
+      "error": "llm_unavailable",
+      "request_id": "7194d5aa-7aec-410c-be68-8f707434a473",
+      "requires_human_review": true,
+      "auto_response_allowed": false
+    },
+    "classifier_intent": "declined_card_payment"
+  },
+  "recovered_health": {
+    "status": "ready",
+    "stage": 4,
+    "ready_for": "rag_drafts",
+    "answer_ready": true,
+    "auto_response_allowed": false,
+    "llm_probe": "model_listing_only",
+    "model_version": "banking77-ensemble-3ec7270231735ea3",
+    "kb_version": "demo-kb-6b827b70c709d24f",
+    "components": {
+      "classifier": "ready",
+      "retrieval": "ready",
+      "llm": "reachable"
+    }
+  },
+  "limitation": "Development smoke checks only; semantic quality and production readiness not established."
+}

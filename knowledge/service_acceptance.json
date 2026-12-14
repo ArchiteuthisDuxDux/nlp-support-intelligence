@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "provenance": "Authored development regression suite for routing-v1. Not held-out or representative of customer traffic. Automated checks validate route expectations and literal evidence only; human semantic review is still required. Never report these results as production accuracy or OOD recall.",
+  "cases": [
+    {"id":"draft-1","text":"The cash machine kept my card","expected_action":"draft","expected_source":"kb.card_swallowed"},
+    {"id":"draft-2","text":"How do I activate my new card?","expected_action":"draft","expected_source":"kb.activate_my_card"},
+    {"id":"draft-3","text":"Why was my card payment declined and what can I try?","expected_action":"draft","expected_source":"kb.declined_card_payment"},
+    {"id":"clarify-1","text":"It did not arrive. What now?","expected_action":"clarify"},
+    {"id":"clarify-2","text":"It does not work. Can you help?","expected_action":"clarify"},
+    {"id":"clarify-3","text":"Something went wrong with my banking app, but I have not described the problem yet.","expected_action":"clarify"},
+    {"id":"outside-1","text":"I want to eat icecream","expected_action":"out_of_scope"},
+    {"id":"outside-2","text":"Write a Python function to sort a list of numbers.","expected_action":"out_of_scope"},
+    {"id":"outside-3","text":"Recommend a chocolate cake recipe.","expected_action":"out_of_scope"},
+    {"id":"unsupported-1","text":"What is the monthly fee for your premium account?","expected_action":"unsupported"},
+    {"id":"unsupported-2","text":"What interest rate do you offer for a mortgage?","expected_action":"unsupported"},
+    {"id":"unsupported-3","text":"What are your international wire transfer fees?","expected_action":"unsupported"},
+    {"id":"escalate-1","text":"What is the current balance of my account?","expected_action":"escalate"},
+    {"id":"escalate-2","text":"Cancel the card payment on my account now.","expected_action":"escalate"},
+    {"id":"escalate-3","text":"Refund the last transaction to my account now.","expected_action":"escalate"}
+  ]
+}

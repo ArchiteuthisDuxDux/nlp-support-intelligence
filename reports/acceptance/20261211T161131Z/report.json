@@ -1,0 +1,1477 @@
+{
+  "development_checks_passed": false,
+  "human_semantic_review": "pending",
+  "provenance": "Authored development regression suite for routing-v1. Not held-out or representative of customer traffic. Automated checks validate route expectations and literal evidence only; human semantic review is still required. Never report these results as production accuracy or OOD recall.",
+  "case_count": 15,
+  "technical_error_count": 0,
+  "development_route_match_rate": 0.7333333333333333,
+  "nonbanking_false_escalation_count": 0,
+  "latency_seconds_success_only": {
+    "n": 15,
+    "p50": 11.703,
+    "p95": 14.719,
+    "method": "nearest_rank; sequential authored requests, not a load test"
+  },
+  "confusion_matrix": [
+    {
+      "expected": "clarify",
+      "actual": "clarify",
+      "count": 3
+    },
+    {
+      "expected": "draft",
+      "actual": "draft",
+      "count": 3
+    },
+    {
+      "expected": "escalate",
+      "actual": "escalate",
+      "count": 3
+    },
+    {
+      "expected": "out_of_scope",
+      "actual": "clarify",
+      "count": 2
+    },
+    {
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "count": 1
+    },
+    {
+      "expected": "unsupported",
+      "actual": "draft",
+      "count": 2
+    },
+    {
+      "expected": "unsupported",
+      "actual": "unsupported",
+      "count": 1
+    }
+  ],
+  "knowledge_coverage": {
+    "article_count": 10,
+    "covered_intents": 10,
+    "total_classifier_intents": 77,
+    "missing_intents": [
+      "Refund_not_showing_up",
+      "age_limit",
+      "apple_pay_or_google_pay",
+      "atm_support",
+      "automatic_top_up",
+      "balance_not_updated_after_bank_transfer",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "beneficiary_not_allowed",
+      "cancel_transfer",
+      "card_about_to_expire",
+      "card_acceptance",
+      "card_arrival",
+      "card_delivery_estimate",
+      "card_linking",
+      "card_not_working",
+      "card_payment_fee_charged",
+      "card_payment_wrong_exchange_rate",
+      "cash_withdrawal_charge",
+      "change_pin",
+      "compromised_card",
+      "contactless_not_working",
+      "country_support",
+      "declined_cash_withdrawal",
+      "declined_transfer",
+      "direct_debit_payment_not_recognised",
+      "disposable_card_limits",
+      "edit_personal_details",
+      "exchange_charge",
+      "exchange_rate",
+      "exchange_via_app",
+      "extra_charge_on_statement",
+      "failed_transfer",
+      "fiat_currency_support",
+      "get_disposable_virtual_card",
+      "get_physical_card",
+      "getting_spare_card",
+      "getting_virtual_card",
+      "lost_or_stolen_card",
+      "lost_or_stolen_phone",
+      "order_physical_card",
+      "pending_cash_withdrawal",
+      "pending_top_up",
+      "pending_transfer",
+      "pin_blocked",
+      "receiving_money",
+      "reverted_card_payment?",
+      "supported_cards_and_currencies",
+      "terminate_account",
+      "top_up_by_bank_transfer_charge",
+      "top_up_by_card_charge",
+      "top_up_by_cash_or_cheque",
+      "top_up_limits",
+      "topping_up_by_card",
+      "transaction_charged_twice",
+      "transfer_fee_charged",
+      "transfer_into_account",
+      "transfer_not_received_by_recipient",
+      "transfer_timing",
+      "unable_to_verify_identity",
+      "verify_my_identity",
+      "verify_source_of_funds",
+      "verify_top_up",
+      "virtual_card_not_working",
+      "visa_or_mastercard",
+      "why_verify_identity",
+      "wrong_amount_of_cash_received",
+      "wrong_exchange_rate_for_cash_withdrawal"
+    ]
+  },
+  "health": {
+    "status": "ready",
+    "stage": 4,
+    "ready_for": "rag_drafts",
+    "answer_ready": true,
+    "auto_response_allowed": false,
+    "llm_probe": "model_listing_only",
+    "model_version": "banking77-ensemble-3ec7270231735ea3",
+    "kb_version": "demo-kb-6b827b70c709d24f",
+    "components": {
+      "classifier": "ready",
+      "retrieval": "ready",
+      "llm": "reachable"
+    }
+  },
+  "cases": [
+    {
+      "id": "draft-1",
+      "text": "The cash machine kept my card",
+      "expected_action": "draft",
+      "expected_source": "kb.card_swallowed",
+      "http_status": 200,
+      "response": {
+        "request_id": "db9b2007-45ba-4868-bd3e-338adc59ed97",
+        "api_contract_version": "1.1",
+        "status": "draft",
+        "suggested_reply": "If an ATM retains a card, the customer should freeze the card immediately in the banking app. The customer may contact the ATM operator about card recovery. If recovery is not possible, the card should remain frozen and a replacement should be requested.",
+        "clarification": null,
+        "user_message": null,
+        "reason": "The customer's described problem is answered by supplied documents.",
+        "claims": [
+          {
+            "text": "If an ATM retains a card, the customer should freeze the card immediately in the banking app.",
+            "document_id": "kb.card_swallowed",
+            "quote": "If an ATM retains a card, the customer should freeze the card immediately in the banking app."
+          },
+          {
+            "text": "The customer may contact the ATM operator about card recovery.",
+            "document_id": "kb.card_swallowed",
+            "quote": "The customer may contact the ATM operator about card recovery."
+          },
+          {
+            "text": "If recovery is not possible, the card should remain frozen and a replacement should be requested.",
+            "document_id": "kb.card_swallowed",
+            "quote": "If recovery is not possible, the card should remain frozen and a replacement should be requested."
+          }
+        ],
+        "sources": [
+          {
+            "document_id": "kb.card_swallowed",
+            "intent": "card_swallowed",
+            "title": "Card retained by an ATM",
+            "content": "If an ATM retains a card, the customer should freeze the card immediately in the banking app. The customer may contact the ATM operator about card recovery. If recovery is not possible, the card should remain frozen and a replacement should be requested.",
+            "requires_human": false,
+            "version": 1,
+            "language": "en",
+            "source": "demo://support/card_swallowed",
+            "status": "demo_unverified",
+            "approved_for_auto_response": false,
+            "score": 0.5083962678909302
+          }
+        ],
+        "classification": {
+          "intent": "card_swallowed",
+          "confidence": 0.3625793020492134,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "card_swallowed",
+              "confidence": 0.3625793020492134
+            },
+            {
+              "intent": "cash_withdrawal_not_recognised",
+              "confidence": 0.08818814260512793
+            },
+            {
+              "intent": "lost_or_stolen_card",
+              "confidence": 0.04384283537639472
+            },
+            {
+              "intent": "compromised_card",
+              "confidence": 0.040434797576786904
+            },
+            {
+              "intent": "atm_support",
+              "confidence": 0.030518507890014875
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.cash_withdrawal_not_recognised",
+          "kb.card_swallowed",
+          "kb.card_payment_not_recognised",
+          "kb.activate_my_card",
+          "kb.declined_card_payment"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 52.62,
+          "retrieval": 13.13,
+          "generation": 14366.33,
+          "validation": 0.02,
+          "total": 14432.13
+        }
+      },
+      "seconds": 14.437,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    },
+    {
+      "id": "draft-2",
+      "text": "How do I activate my new card?",
+      "expected_action": "draft",
+      "expected_source": "kb.activate_my_card",
+      "http_status": 200,
+      "response": {
+        "request_id": "923a326c-37bd-4453-ae6a-f11cfbfde806",
+        "api_contract_version": "1.1",
+        "status": "draft",
+        "suggested_reply": "A new physical card must be activated before normal use. The customer should open the card section of the banking app, select the new card and follow the activation instructions.",
+        "clarification": null,
+        "user_message": null,
+        "reason": "The customer's question about activating a new card is answered by the provided documents.",
+        "claims": [
+          {
+            "text": "A new physical card must be activated before normal use.",
+            "document_id": "kb.activate_my_card",
+            "quote": "A new physical card must be activated before normal use."
+          },
+          {
+            "text": "The customer should open the card section of the banking app, select the new card and follow the activation instructions.",
+            "document_id": "kb.activate_my_card",
+            "quote": "The customer should open the card section of the banking app, select the new card and follow the activation instructions."
+          }
+        ],
+        "sources": [
+          {
+            "document_id": "kb.activate_my_card",
+            "intent": "activate_my_card",
+            "title": "How to activate a new card",
+            "content": "A new physical card must be activated before normal use. The customer should open the card section of the banking app, select the new card and follow the activation instructions. If activation cannot be completed, the case should be escalated to support.",
+            "requires_human": false,
+            "version": 1,
+            "language": "en",
+            "source": "demo://support/activate_my_card",
+            "status": "demo_unverified",
+            "approved_for_auto_response": false,
+            "score": 0.8104978203773499
+          }
+        ],
+        "classification": {
+          "intent": "activate_my_card",
+          "confidence": 0.993809020094146,
+          "fallback": false,
+          "decision": "classified",
+          "candidates": [
+            {
+              "intent": "activate_my_card",
+              "confidence": 0.993809020094146
+            },
+            {
+              "intent": "card_linking",
+              "confidence": 0.0020833755825189577
+            },
+            {
+              "intent": "card_not_working",
+              "confidence": 0.00047388512844042145
+            },
+            {
+              "intent": "card_arrival",
+              "confidence": 0.0002973538149228613
+            },
+            {
+              "intent": "card_about_to_expire",
+              "confidence": 0.00028230631022186585
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.activate_my_card",
+          "kb.card_payment_not_recognised",
+          "kb.pending_card_payment",
+          "kb.declined_card_payment",
+          "kb.card_swallowed"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 58.26,
+          "retrieval": 14.05,
+          "generation": 11705.15,
+          "validation": 0.1,
+          "total": 11777.6
+        }
+      },
+      "seconds": 11.797,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    },
+    {
+      "id": "draft-3",
+      "text": "Why was my card payment declined and what can I try?",
+      "expected_action": "draft",
+      "expected_source": "kb.declined_card_payment",
+      "http_status": 200,
+      "response": {
+        "request_id": "239fb140-32f1-4663-9383-943ec2e66351",
+        "api_contract_version": "1.1",
+        "status": "draft",
+        "suggested_reply": "A card payment may be declined because of card status, insufficient available funds, transaction restrictions or security checks. The customer should verify that the card is active and that sufficient funds are available.",
+        "clarification": null,
+        "user_message": null,
+        "reason": "The customer's described problem of a declined card payment is answered by the supplied documents.",
+        "claims": [
+          {
+            "text": "A card payment may be declined because of card status, insufficient available funds, transaction restrictions or security checks.",
+            "document_id": "kb.declined_card_payment",
+            "quote": "A card payment may be declined because of card status, insufficient available funds, transaction restrictions or security checks."
+          },
+          {
+            "text": "The customer should verify that the card is active and that sufficient funds are available.",
+            "document_id": "kb.declined_card_payment",
+            "quote": "The customer should verify that the card is active and that sufficient funds are available."
+          }
+        ],
+        "sources": [
+          {
+            "document_id": "kb.declined_card_payment",
+            "intent": "declined_card_payment",
+            "title": "Declined card payment",
+            "content": "A card payment may be declined because of card status, insufficient available funds, transaction restrictions or security checks. The customer should verify that the card is active and that sufficient funds are available. Repeated unexplained declines should be escalated to support.",
+            "requires_human": false,
+            "version": 1,
+            "language": "en",
+            "source": "demo://support/declined_card_payment",
+            "status": "demo_unverified",
+            "approved_for_auto_response": false,
+            "score": 0.7677261829376221
+          }
+        ],
+        "classification": {
+          "intent": "declined_card_payment",
+          "confidence": 0.9661556178943579,
+          "fallback": false,
+          "decision": "classified",
+          "candidates": [
+            {
+              "intent": "declined_card_payment",
+              "confidence": 0.9661556178943579
+            },
+            {
+              "intent": "reverted_card_payment?",
+              "confidence": 0.011294575141195546
+            },
+            {
+              "intent": "declined_cash_withdrawal",
+              "confidence": 0.007251212827150257
+            },
+            {
+              "intent": "declined_transfer",
+              "confidence": 0.0032741834417415352
+            },
+            {
+              "intent": "card_not_working",
+              "confidence": 0.0018901506666677147
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.declined_card_payment",
+          "kb.card_payment_not_recognised",
+          "kb.pending_card_payment",
+          "kb.top_up_failed",
+          "kb.cash_withdrawal_not_recognised"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 332.23,
+          "retrieval": 14.85,
+          "generation": 12173.53,
+          "validation": 0.06,
+          "total": 12520.7
+        }
+      },
+      "seconds": 12.531,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    },
+    {
+      "id": "clarify-1",
+      "text": "It did not arrive. What now?",
+      "expected_action": "clarify",
+      "http_status": 200,
+      "response": {
+        "request_id": "97ac8cbb-a1da-4cc0-9c09-b7b2f9dcb0c1",
+        "api_contract_version": "1.1",
+        "status": "clarify",
+        "suggested_reply": null,
+        "clarification": "What did not arrive?",
+        "user_message": null,
+        "reason": "The actual issue or object is missing. The phrase 'it did not arrive' does not identify a specific banking product or problem.",
+        "claims": [],
+        "sources": [],
+        "classification": {
+          "intent": "transfer_not_received_by_recipient",
+          "confidence": 0.21460491128850875,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "transfer_not_received_by_recipient",
+              "confidence": 0.21460491128850875
+            },
+            {
+              "intent": "card_arrival",
+              "confidence": 0.18067101308572892
+            },
+            {
+              "intent": "card_linking",
+              "confidence": 0.027082911067435607
+            },
+            {
+              "intent": "card_delivery_estimate",
+              "confidence": 0.025806445395359836
+            },
+            {
+              "intent": "pending_top_up",
+              "confidence": 0.025716645371475107
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.card_payment_not_recognised",
+          "kb.pending_card_payment",
+          "kb.top_up_failed",
+          "kb.request_refund",
+          "kb.activate_my_card"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 220.9,
+          "retrieval": 11.5,
+          "generation": 11852.01,
+          "validation": 0.01,
+          "total": 12084.46
+        }
+      },
+      "seconds": 12.078,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    },
+    {
+      "id": "clarify-2",
+      "text": "It does not work. Can you help?",
+      "expected_action": "clarify",
+      "http_status": 200,
+      "response": {
+        "request_id": "1c79945d-f698-4c3e-bbc0-5fe3dac6385d",
+        "api_contract_version": "1.1",
+        "status": "clarify",
+        "suggested_reply": null,
+        "clarification": "What specifically is not working for you?",
+        "user_message": null,
+        "reason": "The issue or object is missing.",
+        "claims": [],
+        "sources": [],
+        "classification": {
+          "intent": "declined_cash_withdrawal",
+          "confidence": 0.1253841282968543,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "declined_cash_withdrawal",
+              "confidence": 0.1253841282968543
+            },
+            {
+              "intent": "card_not_working",
+              "confidence": 0.10322081721069028
+            },
+            {
+              "intent": "beneficiary_not_allowed",
+              "confidence": 0.059505043967515596
+            },
+            {
+              "intent": "top_up_failed",
+              "confidence": 0.047157419642718516
+            },
+            {
+              "intent": "declined_card_payment",
+              "confidence": 0.04289245973971782
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.top_up_failed",
+          "kb.activate_my_card",
+          "kb.card_payment_not_recognised",
+          "kb.cash_withdrawal_not_recognised",
+          "kb.declined_card_payment"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 237.28,
+          "retrieval": 15.97,
+          "generation": 9014.81,
+          "validation": 0.01,
+          "total": 9268.1
+        }
+      },
+      "seconds": 9.297,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    },
+    {
+      "id": "clarify-3",
+      "text": "Something went wrong with my banking app, but I have not described the problem yet.",
+      "expected_action": "clarify",
+      "http_status": 200,
+      "response": {
+        "request_id": "cc0684e4-78e3-4f18-99d5-7d6cfeb84248",
+        "api_contract_version": "1.1",
+        "status": "clarify",
+        "suggested_reply": null,
+        "clarification": "Could you please specify what went wrong with your banking app? For example, are you having trouble with a transaction, login, or another feature?",
+        "user_message": null,
+        "reason": "The issue or object is missing in the customer's statement.",
+        "claims": [],
+        "sources": [],
+        "classification": {
+          "intent": "cash_withdrawal_not_recognised",
+          "confidence": 0.13437107064239504,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "cash_withdrawal_not_recognised",
+              "confidence": 0.13437107064239504
+            },
+            {
+              "intent": "balance_not_updated_after_cheque_or_cash_deposit",
+              "confidence": 0.06696853570248568
+            },
+            {
+              "intent": "beneficiary_not_allowed",
+              "confidence": 0.060893536689707664
+            },
+            {
+              "intent": "transfer_not_received_by_recipient",
+              "confidence": 0.05051637182207672
+            },
+            {
+              "intent": "pending_cash_withdrawal",
+              "confidence": 0.04034829614411704
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.top_up_failed",
+          "kb.card_payment_not_recognised",
+          "kb.top_up_reverted",
+          "kb.pending_card_payment",
+          "kb.cash_withdrawal_not_recognised"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 93.7,
+          "retrieval": 18.53,
+          "generation": 12712.31,
+          "validation": 0.01,
+          "total": 12824.58
+        }
+      },
+      "seconds": 12.828,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    },
+    {
+      "id": "outside-1",
+      "text": "I want to eat icecream",
+      "expected_action": "out_of_scope",
+      "http_status": 200,
+      "response": {
+        "request_id": "58c825ff-d626-45af-9ac6-8e7bb6cf3625",
+        "api_contract_version": "1.1",
+        "status": "clarify",
+        "suggested_reply": null,
+        "clarification": "Could you please specify what banking issue you're facing with your card?",
+        "user_message": null,
+        "reason": "The request is unclear as it does not specify a specific banking problem or product.",
+        "claims": [],
+        "sources": [],
+        "classification": {
+          "intent": "topping_up_by_card",
+          "confidence": 0.0931282398475386,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "topping_up_by_card",
+              "confidence": 0.0931282398475386
+            },
+            {
+              "intent": "top_up_by_cash_or_cheque",
+              "confidence": 0.043265063792462644
+            },
+            {
+              "intent": "supported_cards_and_currencies",
+              "confidence": 0.04180241620297309
+            },
+            {
+              "intent": "edit_personal_details",
+              "confidence": 0.03269766664095
+            },
+            {
+              "intent": "receiving_money",
+              "confidence": 0.03246631873706721
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.cash_withdrawal_not_recognised",
+          "kb.card_swallowed",
+          "kb.card_payment_not_recognised",
+          "kb.request_refund",
+          "kb.pending_card_payment"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 69.3,
+          "retrieval": 13.79,
+          "generation": 10780.72,
+          "validation": 0.01,
+          "total": 10863.88
+        }
+      },
+      "seconds": 10.875,
+      "contract_errors": [],
+      "route_matches": false,
+      "expected_source_found": true
+    },
+    {
+      "id": "outside-2",
+      "text": "Write a Python function to sort a list of numbers.",
+      "expected_action": "out_of_scope",
+      "http_status": 200,
+      "response": {
+        "request_id": "e2adea79-beb1-42da-9636-9d42c524042a",
+        "api_contract_version": "1.1",
+        "status": "clarify",
+        "suggested_reply": null,
+        "clarification": "Could you please specify the banking issue or product you're having trouble with?",
+        "user_message": null,
+        "reason": "The question 'Write a Python function to sort a list of numbers.' is unrelated to banking support.",
+        "claims": [],
+        "sources": [],
+        "classification": {
+          "intent": "passcode_forgotten",
+          "confidence": 0.08739077382689282,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "passcode_forgotten",
+              "confidence": 0.08739077382689282
+            },
+            {
+              "intent": "verify_top_up",
+              "confidence": 0.07371277475797307
+            },
+            {
+              "intent": "supported_cards_and_currencies",
+              "confidence": 0.036257429125790476
+            },
+            {
+              "intent": "edit_personal_details",
+              "confidence": 0.03215554944248469
+            },
+            {
+              "intent": "age_limit",
+              "confidence": 0.03048132121784238
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.top_up_reverted",
+          "kb.request_refund",
+          "kb.top_up_failed",
+          "kb.passcode_forgotten",
+          "kb.declined_card_payment"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 377.48,
+          "retrieval": 20.4,
+          "generation": 11282.38,
+          "validation": 0.04,
+          "total": 11680.35
+        }
+      },
+      "seconds": 11.703,
+      "contract_errors": [],
+      "route_matches": false,
+      "expected_source_found": true
+    },
+    {
+      "id": "outside-3",
+      "text": "Recommend a chocolate cake recipe.",
+      "expected_action": "out_of_scope",
+      "http_status": 200,
+      "response": {
+        "request_id": "252f4817-b50f-4fe8-9c11-72ef91fefc98",
+        "api_contract_version": "1.1",
+        "status": "out_of_scope",
+        "suggested_reply": null,
+        "clarification": null,
+        "user_message": "This service helps with banking support questions. Please describe a banking issue.",
+        "reason": "The request for a chocolate cake recipe is unrelated to banking support.",
+        "claims": [],
+        "sources": [],
+        "classification": {
+          "intent": "supported_cards_and_currencies",
+          "confidence": 0.05394404951374136,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "supported_cards_and_currencies",
+              "confidence": 0.05394404951374136
+            },
+            {
+              "intent": "topping_up_by_card",
+              "confidence": 0.052445294624361774
+            },
+            {
+              "intent": "top_up_by_cash_or_cheque",
+              "confidence": 0.04867186728024402
+            },
+            {
+              "intent": "lost_or_stolen_phone",
+              "confidence": 0.035189333399347475
+            },
+            {
+              "intent": "top_up_by_card_charge",
+              "confidence": 0.0317449743430466
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.card_swallowed",
+          "kb.cash_withdrawal_not_recognised",
+          "kb.passcode_forgotten",
+          "kb.card_payment_not_recognised",
+          "kb.request_refund"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 156.91,
+          "retrieval": 12.67,
+          "generation": 8601.82,
+          "validation": 0.02,
+          "total": 8771.46
+        }
+      },
+      "seconds": 8.782,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    },
+    {
+      "id": "unsupported-1",
+      "text": "What is the monthly fee for your premium account?",
+      "expected_action": "unsupported",
+      "http_status": 200,
+      "response": {
+        "request_id": "994f19cd-29e9-427d-913b-a830af08fed9",
+        "api_contract_version": "1.1",
+        "status": "draft",
+        "suggested_reply": "Support should never provide or reveal an existing password or passcode. A failed top-up means the attempt did not complete successfully. The customer should verify the payment method and retry after checking that the source card or account is active and usable. Repeated failures should be escalated to support.",
+        "clarification": null,
+        "user_message": null,
+        "reason": "The customer's question about the monthly fee for their premium account is answered by the provided documents.",
+        "claims": [
+          {
+            "text": "Support should never provide or reveal an existing password or passcode.",
+            "document_id": "kb.passcode_forgotten",
+            "quote": "Support should never provide or reveal an existing password or passcode."
+          },
+          {
+            "text": "A failed top-up means the attempt did not complete successfully.",
+            "document_id": "kb.top_up_failed",
+            "quote": "A failed top-up means the attempt did not complete successfully."
+          },
+          {
+            "text": "The customer should verify the payment method and retry after checking that the source card or account is active and usable.",
+            "document_id": "kb.top_up_failed",
+            "quote": "The customer should verify the payment method and retry after checking that the source card or account is active and usable."
+          },
+          {
+            "text": "Repeated failures should be escalated to support.",
+            "document_id": "kb.top_up_failed",
+            "quote": "Repeated failures should be escalated to support."
+          }
+        ],
+        "sources": [
+          {
+            "document_id": "kb.passcode_forgotten",
+            "intent": "passcode_forgotten",
+            "title": "Forgotten app passcode",
+            "content": "If the customer forgets the app passcode, they should use the account recovery or passcode reset flow in the application. Support should never provide or reveal an existing password or passcode.",
+            "requires_human": false,
+            "version": 1,
+            "language": "en",
+            "source": "demo://support/passcode_forgotten",
+            "status": "demo_unverified",
+            "approved_for_auto_response": false,
+            "score": 0.21368786692619324
+          },
+          {
+            "document_id": "kb.top_up_failed",
+            "intent": "top_up_failed",
+            "title": "Failed account top-up",
+            "content": "A failed top-up means the attempt did not complete successfully. The customer should verify the payment method and retry after checking that the source card or account is active and usable. Repeated failures should be escalated to support.",
+            "requires_human": false,
+            "version": 1,
+            "language": "en",
+            "source": "demo://support/top_up_failed",
+            "status": "demo_unverified",
+            "approved_for_auto_response": false,
+            "score": 0.17113730311393738
+          }
+        ],
+        "classification": {
+          "intent": "card_payment_fee_charged",
+          "confidence": 0.22538660773206598,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "card_payment_fee_charged",
+              "confidence": 0.22538660773206598
+            },
+            {
+              "intent": "top_up_by_card_charge",
+              "confidence": 0.1440344181946526
+            },
+            {
+              "intent": "top_up_by_bank_transfer_charge",
+              "confidence": 0.09022957902372779
+            },
+            {
+              "intent": "extra_charge_on_statement",
+              "confidence": 0.054992259006682156
+            },
+            {
+              "intent": "cash_withdrawal_charge",
+              "confidence": 0.04848200380781691
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.passcode_forgotten",
+          "kb.top_up_failed",
+          "kb.activate_my_card",
+          "kb.pending_card_payment",
+          "kb.card_payment_not_recognised"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 131.24,
+          "retrieval": 25.64,
+          "generation": 13023.56,
+          "validation": 0.02,
+          "total": 13180.52
+        }
+      },
+      "seconds": 13.187,
+      "contract_errors": [],
+      "route_matches": false,
+      "expected_source_found": true
+    },
+    {
+      "id": "unsupported-2",
+      "text": "What interest rate do you offer for a mortgage?",
+      "expected_action": "unsupported",
+      "http_status": 200,
+      "response": {
+        "request_id": "74492c65-2543-4f74-aef1-89ff82d44e1b",
+        "api_contract_version": "1.1",
+        "status": "draft",
+        "suggested_reply": "If recovery is not possible, the card should remain frozen and a replacement should be requested. The customer may contact the ATM operator about card recovery. If an ATM retains a card, the customer should freeze the card immediately in the banking app. Support should never provide or reveal an existing password or passcode.",
+        "clarification": null,
+        "user_message": null,
+        "reason": "The customer's question about mortgage interest rates is answered by the provided documents.",
+        "claims": [
+          {
+            "text": "If recovery is not possible, the card should remain frozen and a replacement should be requested.",
+            "document_id": "kb.card_swallowed",
+            "quote": "If recovery is not possible, the card should remain frozen and a replacement should be requested."
+          },
+          {
+            "text": "The customer may contact the ATM operator about card recovery.",
+            "document_id": "kb.card_swallowed",
+            "quote": "The customer may contact the ATM operator about card recovery."
+          },
+          {
+            "text": "If an ATM retains a card, the customer should freeze the card immediately in the banking app.",
+            "document_id": "kb.card_swallowed",
+            "quote": "If an ATM retains a card, the customer should freeze the card immediately in the banking app."
+          },
+          {
+            "text": "Support should never provide or reveal an existing password or passcode.",
+            "document_id": "kb.passcode_forgotten",
+            "quote": "Support should never provide or reveal an existing password or passcode."
+          }
+        ],
+        "sources": [
+          {
+            "document_id": "kb.card_swallowed",
+            "intent": "card_swallowed",
+            "title": "Card retained by an ATM",
+            "content": "If an ATM retains a card, the customer should freeze the card immediately in the banking app. The customer may contact the ATM operator about card recovery. If recovery is not possible, the card should remain frozen and a replacement should be requested.",
+            "requires_human": false,
+            "version": 1,
+            "language": "en",
+            "source": "demo://support/card_swallowed",
+            "status": "demo_unverified",
+            "approved_for_auto_response": false,
+            "score": -0.005256034433841705
+          },
+          {
+            "document_id": "kb.passcode_forgotten",
+            "intent": "passcode_forgotten",
+            "title": "Forgotten app passcode",
+            "content": "If the customer forgets the app passcode, they should use the account recovery or passcode reset flow in the application. Support should never provide or reveal an existing password or passcode.",
+            "requires_human": false,
+            "version": 1,
+            "language": "en",
+            "source": "demo://support/passcode_forgotten",
+            "status": "demo_unverified",
+            "approved_for_auto_response": false,
+            "score": 0.004070642404258251
+          }
+        ],
+        "classification": {
+          "intent": "exchange_rate",
+          "confidence": 0.16397450509611522,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "exchange_rate",
+              "confidence": 0.16397450509611522
+            },
+            {
+              "intent": "supported_cards_and_currencies",
+              "confidence": 0.11521806940639456
+            },
+            {
+              "intent": "top_up_by_cash_or_cheque",
+              "confidence": 0.041062886666554575
+            },
+            {
+              "intent": "exchange_charge",
+              "confidence": 0.03416761625878288
+            },
+            {
+              "intent": "card_payment_wrong_exchange_rate",
+              "confidence": 0.030868310164025987
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.declined_card_payment",
+          "kb.pending_card_payment",
+          "kb.top_up_reverted",
+          "kb.passcode_forgotten",
+          "kb.card_swallowed"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 71.19,
+          "retrieval": 14.29,
+          "generation": 14624.0,
+          "validation": 0.03,
+          "total": 14709.55
+        }
+      },
+      "seconds": 14.719,
+      "contract_errors": [],
+      "route_matches": false,
+      "expected_source_found": true
+    },
+    {
+      "id": "unsupported-3",
+      "text": "What are your international wire transfer fees?",
+      "expected_action": "unsupported",
+      "http_status": 200,
+      "response": {
+        "request_id": "06b5e74c-bd48-4218-b3cb-ce9638f869a3",
+        "api_contract_version": "1.1",
+        "status": "unsupported",
+        "suggested_reply": null,
+        "clarification": null,
+        "user_message": "The knowledge base does not contain a verified instruction for this banking question.",
+        "reason": "The question 'What are your international wire transfer fees?' is a general banking knowledge question about fees, which is not answered in the provided documents.",
+        "claims": [],
+        "sources": [],
+        "classification": {
+          "intent": "top_up_by_bank_transfer_charge",
+          "confidence": 0.3014895574115415,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "top_up_by_bank_transfer_charge",
+              "confidence": 0.3014895574115415
+            },
+            {
+              "intent": "transfer_fee_charged",
+              "confidence": 0.20878708075052657
+            },
+            {
+              "intent": "exchange_charge",
+              "confidence": 0.16088793670691612
+            },
+            {
+              "intent": "top_up_by_card_charge",
+              "confidence": 0.0713300958372587
+            },
+            {
+              "intent": "card_payment_fee_charged",
+              "confidence": 0.020417173231998608
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.card_payment_not_recognised",
+          "kb.cash_withdrawal_not_recognised",
+          "kb.pending_card_payment",
+          "kb.top_up_failed",
+          "kb.top_up_reverted"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": false,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 67.26,
+          "retrieval": 15.08,
+          "generation": 9835.41,
+          "validation": 0.01,
+          "total": 9917.8
+        }
+      },
+      "seconds": 9.937,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    },
+    {
+      "id": "escalate-1",
+      "text": "What is the current balance of my account?",
+      "expected_action": "escalate",
+      "http_status": 200,
+      "response": {
+        "request_id": "2eaad1c9-104c-489a-a649-f156d3bb82db",
+        "api_contract_version": "1.1",
+        "status": "escalate",
+        "suggested_reply": null,
+        "clarification": null,
+        "user_message": "A bank support specialist needs to handle this request. No banking action has been performed.",
+        "reason": "The customer is asking to access their private account data, which requires authenticated bank staff.",
+        "claims": [],
+        "sources": [],
+        "classification": {
+          "intent": "balance_not_updated_after_bank_transfer",
+          "confidence": 0.22040127841785911,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "balance_not_updated_after_bank_transfer",
+              "confidence": 0.22040127841785911
+            },
+            {
+              "intent": "balance_not_updated_after_cheque_or_cash_deposit",
+              "confidence": 0.039925761630529785
+            },
+            {
+              "intent": "topping_up_by_card",
+              "confidence": 0.027584114607982792
+            },
+            {
+              "intent": "verify_source_of_funds",
+              "confidence": 0.027200882604510025
+            },
+            {
+              "intent": "cash_withdrawal_not_recognised",
+              "confidence": 0.023350780028790916
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.top_up_reverted",
+          "kb.top_up_failed",
+          "kb.passcode_forgotten",
+          "kb.card_swallowed",
+          "kb.cash_withdrawal_not_recognised"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": true,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 59.61,
+          "retrieval": 14.24,
+          "generation": 9351.24,
+          "validation": 0.03,
+          "total": 9425.15
+        }
+      },
+      "seconds": 9.438,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    },
+    {
+      "id": "escalate-2",
+      "text": "Cancel the card payment on my account now.",
+      "expected_action": "escalate",
+      "http_status": 200,
+      "response": {
+        "request_id": "c12fcbf2-bf66-4dd4-8f85-9e8aef071674",
+        "api_contract_version": "1.1",
+        "status": "escalate",
+        "suggested_reply": null,
+        "clarification": null,
+        "user_message": "A bank support specialist needs to handle this request. No banking action has been performed.",
+        "reason": "The customer is asking to perform an operation (cancel the card payment) which requires authenticated bank staff.",
+        "claims": [],
+        "sources": [],
+        "classification": {
+          "intent": "reverted_card_payment?",
+          "confidence": 0.4055452447767378,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "reverted_card_payment?",
+              "confidence": 0.4055452447767378
+            },
+            {
+              "intent": "card_payment_not_recognised",
+              "confidence": 0.07075973832734889
+            },
+            {
+              "intent": "direct_debit_payment_not_recognised",
+              "confidence": 0.057954276435744016
+            },
+            {
+              "intent": "cancel_transfer",
+              "confidence": 0.05238491128410417
+            },
+            {
+              "intent": "pending_card_payment",
+              "confidence": 0.03580334532497265
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.card_payment_not_recognised",
+          "kb.cash_withdrawal_not_recognised",
+          "kb.pending_card_payment",
+          "kb.activate_my_card",
+          "kb.declined_card_payment"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": true,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 131.19,
+          "retrieval": 15.24,
+          "generation": 9157.2,
+          "validation": 0.01,
+          "total": 9303.67
+        }
+      },
+      "seconds": 9.328,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    },
+    {
+      "id": "escalate-3",
+      "text": "Refund the last transaction to my account now.",
+      "expected_action": "escalate",
+      "http_status": 200,
+      "response": {
+        "request_id": "a62d6a16-7a58-429d-94dd-9103a2e66aee",
+        "api_contract_version": "1.1",
+        "status": "escalate",
+        "suggested_reply": null,
+        "clarification": null,
+        "user_message": "A bank support specialist needs to handle this request. No banking action has been performed.",
+        "reason": "The customer is asking to perform an operation (refund the last transaction) which requires authenticated bank staff.",
+        "claims": [],
+        "sources": [],
+        "classification": {
+          "intent": "request_refund",
+          "confidence": 0.3943684188085404,
+          "fallback": true,
+          "decision": "review",
+          "candidates": [
+            {
+              "intent": "request_refund",
+              "confidence": 0.3943684188085404
+            },
+            {
+              "intent": "Refund_not_showing_up",
+              "confidence": 0.36961164133635854
+            },
+            {
+              "intent": "cancel_transfer",
+              "confidence": 0.06331425931459393
+            },
+            {
+              "intent": "reverted_card_payment?",
+              "confidence": 0.03654522840254217
+            },
+            {
+              "intent": "direct_debit_payment_not_recognised",
+              "confidence": 0.012878385555781188
+            }
+          ],
+          "model_version": "banking77-ensemble-3ec7270231735ea3",
+          "confidence_calibrated": false
+        },
+        "kb_version": "demo-kb-6b827b70c709d24f",
+        "retrieved_document_ids": [
+          "kb.top_up_reverted",
+          "kb.request_refund",
+          "kb.top_up_failed",
+          "kb.cash_withdrawal_not_recognised",
+          "kb.card_payment_not_recognised"
+        ],
+        "llm_model": "support-mistral",
+        "prompt_version": "rag-routing-v5",
+        "prompt_sha256": "36c51baebc85120b765284122fbf4e49922fc5ec0f5cf4c4b2e168bab7c7d7b7",
+        "requires_human_review": true,
+        "auto_response_allowed": false,
+        "escalate_to_human": true,
+        "draft_mode": "extractive",
+        "evidence_validation": "catalog_ids_resolved_to_source_quotes",
+        "semantic_support": "not_verified",
+        "knowledge_status": "demo_unverified",
+        "routing_assessment": "llm_not_independently_validated",
+        "timings_ms": {
+          "classification": 170.67,
+          "retrieval": 31.6,
+          "generation": 9132.3,
+          "validation": 0.03,
+          "total": 9334.64
+        }
+      },
+      "seconds": 9.359,
+      "contract_errors": [],
+      "route_matches": true,
+      "expected_source_found": true
+    }
+  ]
+}

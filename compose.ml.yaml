@@ -1,0 +1,28 @@
+services:
+  api:
+    build:
+      target: classifier
+    environment:
+      SERVICE_MODE: classifier
+      HF_HUB_CACHE: /artifacts/hub
+      HF_HOME: /tmp/hf
+      HF_HUB_OFFLINE: "1"
+      OMP_NUM_THREADS: "1"
+      TOKENIZERS_PARALLELISM: "false"
+    volumes:
+      - type: bind
+        source: ./models
+        target: /app/models
+        read_only: true
+      - type: bind
+        source: ./data/dataset_infos.json
+        target: /app/data/dataset_infos.json
+        read_only: true
+      - type: bind
+        source: ./.artifacts/classifier_manifest.json
+        target: /app/classifier_manifest.json
+        read_only: true
+      - type: bind
+        source: ${HF_HUB_CACHE_DIR:?Run run_09_ml_prepare.py first}
+        target: /artifacts/hub
+        read_only: true

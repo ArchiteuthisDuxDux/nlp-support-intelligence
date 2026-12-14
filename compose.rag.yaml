@@ -1,0 +1,7 @@
+# Optional local provider: LM Studio runs on Windows, not inside this container.
+services:
+  api:
+    environment:
+      SERVICE_MODE: rag
+      LLM_BASE_URL: http://host.docker.internal:1234/v1
+      LLM_MODEL_ID: support-mistral

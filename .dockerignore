@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!requirements-service.txt
+!requirements-service.lock.txt
+!service/
+!service/**
+!requirements-inference.txt
+!run_config.json
+!src/
+!src/**
+src/**/__pycache__/
+service/**/__pycache__/

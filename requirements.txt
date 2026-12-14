@@ -1,0 +1,14 @@
+# Runtime/training dependencies; this is a compatibility range, not a tested lock file.
+# Install the CUDA-enabled torch build separately before this file (see README).
+numpy>=1.26,<3
+pandas>=2.2,<4
+scikit-learn>=1.4,<2
+torch>=2.6,<3
+datasets>=3,<6
+transformers>=4.51,<6
+sentence-transformers>=3,<7
+catboost>=1.2,<2
+accelerate>=1,<2
+rank-bm25>=0.2.2,<1
+safetensors>=0.4
+# Optional for LLM_LOAD_IN_4BIT=1: install bitsandbytes separately.

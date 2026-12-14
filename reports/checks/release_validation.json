@@ -1,0 +1,16 @@
+{
+  "core_tests_linux": 39,
+  "full_suite_study": {
+    "discovered": 75,
+    "passed": 59,
+    "skipped_http_tests": 16
+  },
+  "http_tests_covered_in_linux": 16,
+  "acceptance_report": "reports/acceptance/20261211T161524Z/report.json",
+  "legacy_rag_report": "reports/rag/20261211T161741Z.json",
+  "browser_recheck": "not_performed: browser localhost permission was declined",
+  "github_actions": "workflow_created; hosted run not performed",
+  "human_semantic_review": "pending",
+  "provider_failure_and_recovery_report": "reports/checks/provider_recovery.json",
+  "docker_services": "api and llm healthy after recovery"
+}

@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "model_version": "banking77-ensemble-3ec7270231735ea3",
+  "samples": [
+    {
+      "request_id": "32e75a46-5b5a-4231-93dd-54ccf18115ff",
+      "intent": "declined_card_payment",
+      "confidence": 0.877744198255491,
+      "fallback": false,
+      "decision": "classified",
+      "candidates": [
+        {
+          "intent": "declined_card_payment",
+          "confidence": 0.877744198255491
+        },
+        {
+          "intent": "declined_cash_withdrawal",
+          "confidence": 0.04209553628826334
+        },
+        {
+          "intent": "declined_transfer",
+          "confidence": 0.017620667283633124
+        },
+        {
+          "intent": "card_not_working",
+          "confidence": 0.012183891299491349
+        },
+        {
+          "intent": "top_up_failed",
+          "confidence": 0.010952712477707339
+        }
+      ],
+      "model_version": "banking77-ensemble-3ec7270231735ea3",
+      "confidence_calibrated": false
+    },
+    {
+      "request_id": "663e8c16-5bc4-44d0-8717-65d580f9639d",
+      "intent": "balance_not_updated_after_bank_transfer",
+      "confidence": 0.41164858450121683,
+      "fallback": true,
+      "decision": "review",
+      "candidates": [
+        {
+          "intent": "balance_not_updated_after_bank_transfer",
+          "confidence": 0.41164858450121683
+        },
+        {
+          "intent": "transfer_not_received_by_recipient",
+          "confidence": 0.259521319186313
+        },
+        {
+          "intent": "pending_transfer",
+          "confidence": 0.12150779879484999
+        },
+        {
+          "intent": "transfer_timing",
+          "confidence": 0.10957742474932747
+        },
+        {
+          "intent": "failed_transfer",
+          "confidence": 0.01087894716308567
+        }
+      ],
+      "model_version": "banking77-ensemble-3ec7270231735ea3",
+      "confidence_calibrated": false
+    },
+    {
+      "request_id": "b17bf8db-59f2-46ae-9438-55a20aa86636",
+      "intent": "change_pin",
+      "confidence": 0.9886447506090534,
+      "fallback": false,
+      "decision": "classified",
+      "candidates": [
+        {
+          "intent": "change_pin",
+          "confidence": 0.9886447506090534
+        },
+        {
+          "intent": "get_physical_card",
+          "confidence": 0.0037356411586128365
+        },
+        {
+          "intent": "pin_blocked",
+          "confidence": 0.0024273985204293315
+        },
+        {
+          "intent": "edit_personal_details",
+          "confidence": 0.0010607263896352747
+        },
+        {
+          "intent": "top_up_reverted",
+          "confidence": 0.00019107060106796563
+        }
+      ],
+      "model_version": "banking77-ensemble-3ec7270231735ea3",
+      "confidence_calibrated": false
+    }
+  ]
+}

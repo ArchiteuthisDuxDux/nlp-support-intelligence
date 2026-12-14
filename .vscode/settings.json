@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "D:\\Dev\\envs\\study\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.testing.unittestEnabled": true,
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestArgs": ["-v", "-s", "tests"],
+  "python.terminal.executeInFileDir": false
+}

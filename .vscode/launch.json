@@ -1,0 +1,245 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "01 - Check environment and classifier",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_01_check.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "02 - Build clean validation index",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_02_build_validation.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "03 - Test cached LLM",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_03_test_llm.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "04 - Compare LLM candidate modes",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_04_compare_llm.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_05_docker_check",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_05_docker_check.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_06_docker_start",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_06_docker_start.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_07_docker_verify",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_07_docker_verify.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_08_docker_stop",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_08_docker_stop.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_09_ml_prepare",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_09_ml_prepare.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_10_ml_start",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_10_ml_start.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_11_ml_verify",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_11_ml_verify.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_12_kb_build",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_12_kb_build.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_13_kb_start",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_13_kb_start.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_14_kb_verify",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_14_kb_verify.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_15_llm_start",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_15_llm_start.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_16_rag_start",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_16_rag_start.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_17_rag_verify",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_17_rag_verify.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_18_llm_stop",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_18_llm_stop.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_19_llm_docker_prepare",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_19_llm_docker_prepare.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_20_llm_docker_start",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_20_llm_docker_start.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_21_llm_docker_verify",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_21_llm_docker_verify.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_22_ui_start",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_22_ui_start.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_23_ui_verify",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_23_ui_verify.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "run_24_service_acceptance",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\Dev\\envs\\study\\python.exe",
+      "program": "${workspaceFolder}/run_24_service_acceptance.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

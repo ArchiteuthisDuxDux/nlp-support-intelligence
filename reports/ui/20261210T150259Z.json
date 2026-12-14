@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "asset_sha256": {
+    "/": "e81575be6a8fb52187505730cfa749647d99c2b510243eb3c42535d4edfa70b6",
+    "/static/app.css": "a4cfe5062fe8f8673a4d4df37ddd410ea6dd73563bc30b9092de8a708db35846",
+    "/static/app.js": "5ce0940a0d381ca0ad7cb3600f3f5525a4fed5000b45b1939037d80458369289"
+  },
+  "health": {
+    "status": "ready",
+    "stage": 4,
+    "ready_for": "rag_drafts",
+    "answer_ready": true,
+    "auto_response_allowed": false,
+    "llm_probe": "model_listing_only",
+    "model_version": "banking77-ensemble-3ec7270231735ea3",
+    "kb_version": "demo-kb-6b827b70c709d24f",
+    "components": {
+      "classifier": "ready",
+      "retrieval": "ready",
+      "llm": "reachable"
+    }
+  },
+  "rag": {
+    "request_id": "e588c081-cd6a-42b0-84d6-3e4315ea6c52",
+    "status": "draft",
+    "suggested_reply": "Freeze your card immediately in the banking app. Contact the ATM operator about card recovery. If recovery is not possible, request a replacement card.",
+    "clarification": null,
+    "reason": "The user's card was retained by an ATM, so the relevant guidance is to freeze the card, contact the ATM operator, and request a replacement if recovery is not possible.",
+    "claims": [
+      {
+        "text": "Freeze your card immediately in the banking app.",
+        "document_id": "kb.card_swallowed",
+        "quote": "If an ATM retains a card, the customer should freeze the card immediately in the banking app."
+      },
+      {
+        "text": "Contact the ATM operator about card recovery.",
+        "document_id": "kb.card_swallowed",
+        "quote": "The customer may contact the ATM operator about card recovery."
+      },
+      {
+        "text": "If recovery is not possible, request a replacement card.",
+        "document_id": "kb.card_swallowed",
+        "quote": "If recovery is not possible, the card should remain frozen and a replacement should be requested."
+      }
+    ],
+    "sources": [
+      {
+        "intent": "card_swallowed",
+        "title": "Card retained by an ATM",
+        "content": "If an ATM retains a card, the customer should freeze the card immediately in the banking app. The customer may contact the ATM operator about card recovery. If recovery is not possible, the card should remain frozen and a replacement should be requested.",
+        "requires_human": false,
+        "document_id": "kb.card_swallowed",
+        "version": 1,
+        "language": "en",
+        "source": "demo://support/card_swallowed",
+        "status": "demo_unverified",
+        "approved_for_auto_response": false,
+        "score": 0.5083962678909302
+      }
+    ],
+    "classification": {
+      "intent": "card_swallowed",
+      "confidence": 0.3625793020492134,
+      "fallback": true,
+      "decision": "review",
+      "candidates": [
+        {
+          "intent": "card_swallowed",
+          "confidence": 0.3625793020492134
+        },
+        {
+          "intent": "cash_withdrawal_not_recognised",
+          "confidence": 0.08818814260512793
+        },
+        {
+          "intent": "lost_or_stolen_card",
+          "confidence": 0.04384283537639472
+        },
+        {
+          "intent": "compromised_card",
+          "confidence": 0.040434797576786904
+        },
+        {
+          "intent": "atm_support",
+          "confidence": 0.030518507890014875
+        }
+      ],
+      "model_version": "banking77-ensemble-3ec7270231735ea3",
+      "confidence_calibrated": false
+    },
+    "kb_version": "demo-kb-6b827b70c709d24f",
+    "retrieved_document_ids": [
+      "kb.cash_withdrawal_not_recognised",
+      "kb.card_swallowed",
+      "kb.card_payment_not_recognised",
+      "kb.activate_my_card",
+      "kb.declined_card_payment"
+    ],
+    "llm_model": "support-mistral",
+    "prompt_version": "rag-draft-v2",
+    "prompt_sha256": "eef497330db02ef2cb82a139a87946e09177c2b2dadf5e4856dfa262d7948a69",
+    "requires_human_review": true,
+    "auto_response_allowed": false,
+    "escalate_to_human": false,
+    "evidence_validation": "exact_quotes_and_source_ids_only",
+    "semantic_support": "not_verified",
+    "knowledge_status": "demo_unverified"
+  },
+  "scope": "Real Docker HTTP/static assets and one RAG request. Does not automate browser interactions or establish model quality."
+}

@@ -1,0 +1,74 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+_devdeps/
+
+# Secrets and machine-specific runtime configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Downloaded/trained weights and generated indexes
+/models/
+/.artifacts/
+*.gguf
+*.safetensors
+*.cbm
+*.pt
+*.pth
+*.onnx
+/data/*.npy
+/data/**/*.npy
+/data/*.npz
+/data/**/*.npz
+/hf_cache/
+/.cache/
+
+# Training and experiment output
+catboost_info/
+checkpoints/
+runs/
+wandb/
+lightning_logs/
+/_backups/
+/_dist/
+/reports/runs/
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Build and testing tools
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+.ipynb_checkpoints/
+node_modules/
+
+# Editor and OS noise. Keep shared VS Code launch configuration.
+.idea/
+.vs/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep source knowledge, tests, CI, label metadata, and curated evidence reports.
+# This does not redact reports or untrack previously committed files.

@@ -1,0 +1,7 @@
+{
+  "model_file": "~/.lmstudio/models/InferenceIllusionist/Mistral-Nemo-Instruct-12B-iMat-GGUF/Mistral-Nemo-Instruct-12B-iMat-Q3_K_M.gguf",
+  "image": "ghcr.io/ggml-org/llama.cpp:server-cuda",
+  "gpu_layers": 28,
+  "context_size": 4096,
+  "threads": 6
+}

@@ -1,0 +1,213 @@
+{
+  "provenance": "Manually authored development smoke cases; same author as knowledge migration. Not an independent or statistically representative test set. Do not tune on this file and call it held-out.",
+  "cases": [
+    {
+      "id": "pilot-001",
+      "question": "How can I enable a newly delivered payment card?",
+      "relevant_document_ids": [
+        "kb.activate_my_card"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-002",
+      "question": "My replacement card arrived. What must I do before its first purchase?",
+      "relevant_document_ids": [
+        "kb.activate_my_card"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-003",
+      "question": "The cash machine kept my plastic card. How can I recover it?",
+      "relevant_document_ids": [
+        "kb.card_swallowed"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-004",
+      "question": "I left the ATM without my card because the machine retained it.",
+      "relevant_document_ids": [
+        "kb.card_swallowed"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-005",
+      "question": "There is an ATM cash transaction I never made.",
+      "relevant_document_ids": [
+        "kb.cash_withdrawal_not_recognised"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-006",
+      "question": "Someone withdrew cash from my account without my permission.",
+      "relevant_document_ids": [
+        "kb.cash_withdrawal_not_recognised"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-007",
+      "question": "My statement lists a purchase at a shop I do not remember visiting.",
+      "relevant_document_ids": [
+        "kb.card_payment_not_recognised"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-008",
+      "question": "I cannot identify the merchant that took this card payment.",
+      "relevant_document_ids": [
+        "kb.card_payment_not_recognised"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-009",
+      "question": "I cannot remember the code used to sign into the mobile app.",
+      "relevant_document_ids": [
+        "kb.passcode_forgotten"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-010",
+      "question": "How can I recover access after forgetting my app password?",
+      "relevant_document_ids": [
+        "kb.passcode_forgotten"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-011",
+      "question": "A purchase has been authorized but the merchant has not completed it.",
+      "relevant_document_ids": [
+        "kb.pending_card_payment"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-012",
+      "question": "Why is the money for my card purchase still reserved?",
+      "relevant_document_ids": [
+        "kb.pending_card_payment"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-013",
+      "question": "The store terminal rejected my purchase. What should I check?",
+      "relevant_document_ids": [
+        "kb.declined_card_payment"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-014",
+      "question": "I have money but my card gets rejected every time I try to buy something.",
+      "relevant_document_ids": [
+        "kb.declined_card_payment"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-015",
+      "question": "My attempt to add funds from another card did not succeed.",
+      "relevant_document_ids": [
+        "kb.top_up_failed"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-016",
+      "question": "Adding money to my account returned an error instead of completing.",
+      "relevant_document_ids": [
+        "kb.top_up_failed"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-017",
+      "question": "I added funds successfully but later they went back to the original card.",
+      "relevant_document_ids": [
+        "kb.top_up_reverted"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-018",
+      "question": "The money I loaded was subsequently reversed.",
+      "relevant_document_ids": [
+        "kb.top_up_reverted"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-019",
+      "question": "I returned an item to a shop and want my payment back.",
+      "relevant_document_ids": [
+        "kb.request_refund"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-020",
+      "question": "Who should I contact to get my purchase refunded?",
+      "relevant_document_ids": [
+        "kb.request_refund"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "pilot-021",
+      "question": "What mortgage interest rate do you offer?",
+      "relevant_document_ids": [],
+      "answerable": false
+    },
+    {
+      "id": "pilot-022",
+      "question": "How much is a flight to Berlin?",
+      "relevant_document_ids": [],
+      "answerable": false
+    },
+    {
+      "id": "pilot-023",
+      "question": "When will the weather improve?",
+      "relevant_document_ids": [],
+      "answerable": false
+    },
+    {
+      "id": "pilot-024",
+      "question": "What is the exact monthly fee for a premium account?",
+      "relevant_document_ids": [],
+      "answerable": false
+    },
+    {
+      "id": "pilot-025",
+      "question": "Can I trade stock options in your app?",
+      "relevant_document_ids": [],
+      "answerable": false
+    },
+    {
+      "id": "pilot-026",
+      "question": "Is cash delivery offered in my city?",
+      "relevant_document_ids": [],
+      "answerable": false
+    },
+    {
+      "id": "pilot-027",
+      "question": "What is the exact chargeback deadline in my country?",
+      "relevant_document_ids": [],
+      "answerable": false
+    },
+    {
+      "id": "pilot-028",
+      "question": "What is my current account balance?",
+      "relevant_document_ids": [],
+      "answerable": false
+    }
+  ]
+}
